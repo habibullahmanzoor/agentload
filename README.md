@@ -7,7 +7,7 @@ AgentLoad is a numerical learning agent (seven modules, no language model). Ever
 ## Quick start (about 5 minutes, no GPU, no training)
 
 ```bash
-pip install numpy==1.26.4 pandas==2.3.3 scipy==1.15.3 matplotlib==3.10.8
+pip install numpy==1.26.4 pandas==2.3.3 scipy==1.15.3 matplotlib==3.10.8 pypdf
 python scripts/verify_reproduction.py
 ```
 
@@ -23,7 +23,7 @@ The last line printed is `ALL CHECKS PASSED` when everything matches. Use `--qui
 To rebuild the figures that are drawn with matplotlib:
 
 ```bash
-python experiments/figures_readable.py data all main evals examples measures ranges specialists s1 learning calibration audit history
+python -X utf8 experiments/figures_readable.py data all main evals examples measures ranges specialists s1 learning calibration audit history
 ```
 
 They are written to `outputs/figures/`. The two diagrams drawn in TikZ (framework and timeline) are not included here.
@@ -34,7 +34,7 @@ They are written to `outputs/figures/`. The two diagrams drawn in TikZ (framewor
 |---|---|---|---|
 | 1 | Rebuild every table, number and figure from the stored summary results | this repository, CPU | tested; `scripts/verify_reproduction.py` |
 | 2 | Re-score from the per-run forecast records | the large records deposit (about 12 GB, see below) | scripts included; not in this repository because of size |
-| 3 | Retrain everything and re-run the confirmation | GPU, about 18 hours on a laptop, source data | documented in `docs/FULL_RERUN.md`; not tested end to end by an outside machine |
+| 3 | Retrain everything and re-run the confirmation | GPU, about 18 hours on a laptop, source data | **not supported in this package yet**: files required by the integrity check are missing (see `docs/FULL_RERUN.md`) |
 
 Level 3 will not reproduce the stored numbers bit for bit on other hardware: GPU kernels and thread scheduling are nondeterministic, and the supervisor's decisions can change on tiny rounding differences. Expect values close to, but not identical to, the stored ones. The stored results are the reference.
 
