@@ -1,0 +1,25 @@
+{
+  "status": "development adapter check",
+  "development_only": true,
+  "seeds": [
+    7
+  ],
+  "files": {
+    "EUR": [
+      "confirm4/opsd_load_6countries.tsf",
+      6
+    ]
+  },
+  "periods": [
+    {
+      "name": "p1",
+      "records": "results\\v8_confirm",
+      "refit_set": "test4",
+      "origin": "_earlier"
+    }
+  ],
+  "refit_root": "results/v10_refit_lgbm",
+  "treecap_root": "results/v11_treecap",
+  "global_root": "results\\v14_week_models",
+  "local_root": "results\\v15_local_week"
+}

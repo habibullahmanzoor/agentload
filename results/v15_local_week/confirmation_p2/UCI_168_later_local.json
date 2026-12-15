@@ -1,0 +1,185 @@
+{
+  "audit": [
+    {
+      "refit_time": "2014-04-05 00:00:00",
+      "train_last_target": "2014-01-05 00:00:00",
+      "validation_last_target": "2014-04-05 00:00:00",
+      "known_last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "trees": 871,
+      "validation_mae": 0.0335787342011805,
+      "series": 0
+    },
+    {
+      "refit_time": "2014-05-05 00:00:00",
+      "train_last_target": "2014-02-04 00:00:00",
+      "validation_last_target": "2014-05-05 00:00:00",
+      "known_last_target": "2014-05-05 00:00:00",
+      "first_issue": "2014-05-05 00:00:00",
+      "trees": 164,
+      "validation_mae": 0.04026470303832912,
+      "series": 0
+    },
+    {
+      "refit_time": "2014-06-04 00:00:00",
+      "train_last_target": "2014-03-06 00:00:00",
+      "validation_last_target": "2014-06-04 00:00:00",
+      "known_last_target": "2014-06-04 00:00:00",
+      "first_issue": "2014-06-04 00:00:00",
+      "trees": 135,
+      "validation_mae": 0.0428877418745056,
+      "series": 0
+    },
+    {
+      "refit_time": "2014-04-05 00:00:00",
+      "train_last_target": "2014-01-05 00:00:00",
+      "validation_last_target": "2014-04-05 00:00:00",
+      "known_last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "trees": 161,
+      "validation_mae": 0.03194693283663287,
+      "series": 1
+    },
+    {
+      "refit_time": "2014-05-05 00:00:00",
+      "train_last_target": "2014-02-04 00:00:00",
+      "validation_last_target": "2014-05-05 00:00:00",
+      "known_last_target": "2014-05-05 00:00:00",
+      "first_issue": "2014-05-05 00:00:00",
+      "trees": 178,
+      "validation_mae": 0.047130416717447526,
+      "series": 1
+    },
+    {
+      "refit_time": "2014-06-04 00:00:00",
+      "train_last_target": "2014-03-06 00:00:00",
+      "validation_last_target": "2014-06-04 00:00:00",
+      "known_last_target": "2014-06-04 00:00:00",
+      "first_issue": "2014-06-04 00:00:00",
+      "trees": 164,
+      "validation_mae": 0.07537027882685422,
+      "series": 1
+    },
+    {
+      "refit_time": "2014-04-05 00:00:00",
+      "train_last_target": "2014-01-05 00:00:00",
+      "validation_last_target": "2014-04-05 00:00:00",
+      "known_last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "trees": 167,
+      "validation_mae": 0.05854468170455244,
+      "series": 2
+    },
+    {
+      "refit_time": "2014-05-05 00:00:00",
+      "train_last_target": "2014-02-04 00:00:00",
+      "validation_last_target": "2014-05-05 00:00:00",
+      "known_last_target": "2014-05-05 00:00:00",
+      "first_issue": "2014-05-05 00:00:00",
+      "trees": 297,
+      "validation_mae": 0.06079804499834498,
+      "series": 2
+    },
+    {
+      "refit_time": "2014-06-04 00:00:00",
+      "train_last_target": "2014-03-06 00:00:00",
+      "validation_last_target": "2014-06-04 00:00:00",
+      "known_last_target": "2014-06-04 00:00:00",
+      "first_issue": "2014-06-04 00:00:00",
+      "trees": 218,
+      "validation_mae": 0.0680866146677976,
+      "series": 2
+    },
+    {
+      "refit_time": "2014-04-05 00:00:00",
+      "train_last_target": "2014-01-05 00:00:00",
+      "validation_last_target": "2014-04-05 00:00:00",
+      "known_last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "trees": 131,
+      "validation_mae": 0.043141266746266095,
+      "series": 3
+    },
+    {
+      "refit_time": "2014-05-05 00:00:00",
+      "train_last_target": "2014-02-04 00:00:00",
+      "validation_last_target": "2014-05-05 00:00:00",
+      "known_last_target": "2014-05-05 00:00:00",
+      "first_issue": "2014-05-05 00:00:00",
+      "trees": 188,
+      "validation_mae": 0.044081117351121614,
+      "series": 3
+    },
+    {
+      "refit_time": "2014-06-04 00:00:00",
+      "train_last_target": "2014-03-06 00:00:00",
+      "validation_last_target": "2014-06-04 00:00:00",
+      "known_last_target": "2014-06-04 00:00:00",
+      "first_issue": "2014-06-04 00:00:00",
+      "trees": 151,
+      "validation_mae": 0.05963361119575691,
+      "series": 3
+    },
+    {
+      "refit_time": "2014-04-05 00:00:00",
+      "train_last_target": "2014-01-05 00:00:00",
+      "validation_last_target": "2014-04-05 00:00:00",
+      "known_last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "trees": 149,
+      "validation_mae": 0.02633663832033873,
+      "series": 4
+    },
+    {
+      "refit_time": "2014-05-05 00:00:00",
+      "train_last_target": "2014-02-04 00:00:00",
+      "validation_last_target": "2014-05-05 00:00:00",
+      "known_last_target": "2014-05-05 00:00:00",
+      "first_issue": "2014-05-05 00:00:00",
+      "trees": 149,
+      "validation_mae": 0.0354336607983558,
+      "series": 4
+    },
+    {
+      "refit_time": "2014-06-04 00:00:00",
+      "train_last_target": "2014-03-06 00:00:00",
+      "validation_last_target": "2014-06-04 00:00:00",
+      "known_last_target": "2014-06-04 00:00:00",
+      "first_issue": "2014-06-04 00:00:00",
+      "trees": 122,
+      "validation_mae": 0.05797001355995011,
+      "series": 4
+    },
+    {
+      "refit_time": "2014-04-05 00:00:00",
+      "train_last_target": "2014-01-05 00:00:00",
+      "validation_last_target": "2014-04-05 00:00:00",
+      "known_last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "trees": 265,
+      "validation_mae": 0.057915705759926266,
+      "series": 5
+    },
+    {
+      "refit_time": "2014-05-05 00:00:00",
+      "train_last_target": "2014-02-04 00:00:00",
+      "validation_last_target": "2014-05-05 00:00:00",
+      "known_last_target": "2014-05-05 00:00:00",
+      "first_issue": "2014-05-05 00:00:00",
+      "trees": 629,
+      "validation_mae": 0.052080507764395,
+      "series": 5
+    },
+    {
+      "refit_time": "2014-06-04 00:00:00",
+      "train_last_target": "2014-03-06 00:00:00",
+      "validation_last_target": "2014-06-04 00:00:00",
+      "known_last_target": "2014-06-04 00:00:00",
+      "first_issue": "2014-06-04 00:00:00",
+      "trees": 463,
+      "validation_mae": 0.0574271863156256,
+      "series": 5
+    }
+  ],
+  "seconds": 154.9792182445526
+}

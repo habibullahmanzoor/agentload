@@ -1,0 +1,8 @@
+{
+  "experiments/agentload_horizon_specialists.py": "93913be8b8fdadb57198985d917c379f1d8eef6046fa04928fe7e1b05a3eb101",
+  "experiments/agentload_week_specialist.py": "4a1ab92a176b1c3e4ecaf5494554ee37f7ef21ab53b7cee45206d91c8029e10c",
+  "experiments/residual_pilot.py": "17ea3d3d40cacc30be61bdf9fb6fce8cbb7468c7d46c0392564e6e8c8bb79baf",
+  "experiments/week_models.py": "94407513380ee1a9fab53fda21af36deef29c1b4f3c6c6130cf52512fe5aea42",
+  "experiments/local_week_models.py": "002c1bc1b4fe62a627a957f21329e57c89858a46bb12457d35d0442dbfb4debd",
+  "results/v19_horizon_specialists/DEVELOPMENT_RULE.md": "ac0f4db39e73db1478484fbabcc49a8b169f64c974b7e5ce4228410d8b23c8fc"
+}

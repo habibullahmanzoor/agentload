@@ -1,0 +1,180 @@
+loaded 90 cases
+reproduction of stored AgentLoad-6: max difference 8.88e-16
+reproduction of stored ML-Poly: max difference 8.88e-16
+BOA done
+Fixed-share done
+DORM+ done
+
+nMAE change of AgentLoad against each method (negative = AgentLoad better)
+BOA                                          all  -2.70%  h1  -4.96  h24  -1.28  h168  -1.80  W/L 16/2  beats at all leads: True
+BOA+residual                                 all  -1.67%  h1  -1.96  h24  -1.10  h168  -1.95  W/L 16/2  beats at all leads: True
+BOA per hour                                 all  -2.66%  h1  -4.62  h24  -2.07  h168  -1.27  W/L 16/2  beats at all leads: True
+Fixed-share                                  all  -3.00%  h1  -5.03  h24  -2.21  h168  -1.73  W/L 17/1  beats at all leads: True
+Fixed-share+residual                         all  -2.26%  h1  -2.13  h24  -2.30  h168  -2.36  W/L 17/1  beats at all leads: True
+Fixed-share per hour                         all  -2.48%  h1  -4.33  h24  -1.77  h168  -1.30  W/L 16/2  beats at all leads: True
+DORM+                                        all  -3.08%  h1  -5.42  h24  -2.72  h168  -1.04  W/L 16/2  beats at all leads: True
+DORM++residual                               all  -2.28%  h1  -2.28  h24  -2.80  h168  -1.76  W/L 16/2  beats at all leads: True
+DORM+ per hour                               all  -3.71%  h1  -7.80  h24  -2.29  h168  -0.90  W/L 15/3  beats at all leads: True
+
+DM cells (of 9) significant for / against AgentLoad
+              method  dm_better  dm_worse
+                 BOA          5         0
+        BOA+residual          5         0
+        BOA per hour          6         0
+         Fixed-share          7         0
+Fixed-share+residual          6         0
+Fixed-share per hour          6         0
+               DORM+          5         0
+      DORM++residual          6         0
+      DORM+ per hour          5         0
+
+mean level per lead
+                               nMAE   MAPE  nRMSE  coverage   width  winkler
+method               horizon                                                
+AgentLoad            1        1.661  2.395  2.366    90.076   7.261   10.020
+                     24       3.541  4.429  5.099    89.939  16.233   22.769
+                     168      4.996  5.650  6.940    87.339  21.943   32.822
+ML-Poly              1        1.715  2.416  2.431    90.101   7.494   10.253
+                     24       3.567  4.436  5.106    89.954  16.322   22.749
+                     168      5.045  5.814  6.976    87.125  22.006   32.984
+BOA                  1        1.717  2.428  2.435    90.092   7.509   10.280
+                     24       3.579  4.428  5.108    89.991  16.356   22.739
+                     168      5.086  5.846  7.036    87.314  22.159   33.034
+BOA+residual         1        1.686  2.389  2.391    90.075   7.344   10.109
+                     24       3.581  4.423  5.124    89.977  16.360   22.805
+                     168      5.091  5.691  7.063    87.371  22.386   33.408
+BOA per hour         1        1.716  2.561  2.446    90.095   7.508   10.349
+                     24       3.605  4.560  5.180    89.943  16.501   23.065
+                     168      5.054  5.847  6.979    87.279  22.161   33.029
+Fixed-share          1        1.719  2.422  2.434    90.094   7.496   10.264
+                     24       3.607  4.464  5.188    89.953  16.599   23.200
+                     168      5.083  5.772  7.048    87.211  22.291   33.423
+Fixed-share+residual 1        1.689  2.386  2.392    90.081   7.357   10.115
+                     24       3.614  4.466  5.206    89.931  16.634   23.272
+                     168      5.105  5.715  7.080    87.259  22.536   33.662
+Fixed-share per hour 1        1.710  2.513  2.440    90.103   7.476   10.303
+                     24       3.594  4.514  5.178    89.963  16.520   23.112
+                     168      5.057  5.780  7.032    87.136  22.268   33.446
+DORM+                1        1.724  2.451  2.440    90.096   7.520   10.296
+                     24       3.623  4.608  5.217    89.929  16.631   23.325
+                     168      5.043  5.791  7.002    86.990  22.364   33.523
+DORM++residual       1        1.692  2.411  2.396    90.081   7.357   10.138
+                     24       3.629  4.609  5.235    89.939  16.629   23.376
+                     168      5.066  5.704  7.038    87.044  22.382   33.801
+DORM+ per hour       1        1.750  2.581  2.492    90.108   7.630   10.521
+                     24       3.610  4.611  5.200    89.911  16.520   23.217
+                     168      5.040  5.776  7.007    87.048  22.294   33.440
+
+% change by measure (negative = AgentLoad better)
+             against  metric  overall     h1   h24  h168
+             ML-Poly    nMAE    -2.28  -4.82 -0.89 -1.08
+             ML-Poly   nRMSE    -1.73  -4.40 -0.18 -0.56
+             ML-Poly    MAPE    -2.35  -4.13 -0.70 -2.19
+             ML-Poly   sMAPE    -2.35  -4.82 -0.99 -1.19
+             ML-Poly    WAPE    -2.29  -4.80 -0.88 -1.13
+             ML-Poly    MASE    -2.34  -4.88 -0.86 -1.24
+             ML-Poly PeakAPE    -2.19  -4.51 -0.31 -1.72
+             ML-Poly     P95    -1.97  -5.16 -0.20 -0.48
+             ML-Poly winkler    -1.62  -4.03  0.02 -0.80
+             ML-Poly pinball    -1.62  -4.03  0.02 -0.80
+                 BOA    nMAE    -2.70  -4.96 -1.28 -1.80
+                 BOA   nRMSE    -2.07  -4.59 -0.22 -1.35
+                 BOA    MAPE    -2.67  -4.38 -0.83 -2.76
+                 BOA   sMAPE    -2.78  -4.97 -1.37 -1.95
+                 BOA    WAPE    -2.72  -4.95 -1.28 -1.90
+                 BOA    MASE    -2.77  -5.03 -1.28 -1.95
+                 BOA PeakAPE    -2.46  -4.93 -0.20 -2.19
+                 BOA     P95    -1.93  -5.28 -0.02 -0.41
+                 BOA winkler    -1.63  -4.24  0.21 -0.79
+                 BOA pinball    -1.63  -4.24  0.21 -0.79
+        BOA+residual    nMAE    -1.67  -1.96 -1.10 -1.95
+        BOA+residual   nRMSE    -1.23  -1.57 -0.33 -1.79
+        BOA+residual    MAPE    -1.11  -1.45 -0.50 -1.36
+        BOA+residual   sMAPE    -1.80  -2.15 -1.13 -2.10
+        BOA+residual    WAPE    -1.67  -1.95 -1.12 -1.94
+        BOA+residual    MASE    -1.76  -2.02 -1.14 -2.11
+        BOA+residual PeakAPE    -0.90  -0.95  0.05 -1.79
+        BOA+residual     P95    -1.22  -1.59 -0.22 -1.85
+        BOA+residual winkler    -1.08  -1.48  0.11 -1.87
+        BOA+residual pinball    -1.08  -1.48  0.11 -1.87
+        BOA per hour    nMAE    -2.66  -4.62 -2.07 -1.27
+        BOA per hour   nRMSE    -2.43  -4.69 -1.90 -0.64
+        BOA per hour    MAPE    -3.65  -5.64 -2.56 -2.72
+        BOA per hour   sMAPE    -2.61  -4.34 -2.06 -1.42
+        BOA per hour    WAPE    -2.68  -4.60 -2.07 -1.35
+        BOA per hour    MASE    -2.75  -4.66 -2.07 -1.47
+        BOA per hour PeakAPE    -3.23  -5.57 -2.52 -1.54
+        BOA per hour     P95    -2.41  -5.47 -1.82  0.15
+        BOA per hour winkler    -2.34  -4.37 -1.72 -0.90
+        BOA per hour pinball    -2.34  -4.37 -1.72 -0.90
+         Fixed-share    nMAE    -3.00  -5.03 -2.21 -1.73
+         Fixed-share   nRMSE    -2.85  -4.58 -2.27 -1.68
+         Fixed-share    MAPE    -2.78  -4.36 -1.85 -2.13
+         Fixed-share   sMAPE    -3.07  -5.03 -2.27 -1.88
+         Fixed-share    WAPE    -3.00  -5.01 -2.19 -1.77
+         Fixed-share    MASE    -3.07  -5.08 -2.11 -2.00
+         Fixed-share PeakAPE    -3.20  -4.72 -1.82 -3.03
+         Fixed-share     P95    -2.94  -5.30 -2.09 -1.39
+         Fixed-share winkler    -3.06  -4.15 -2.60 -2.43
+         Fixed-share pinball    -3.06  -4.15 -2.60 -2.43
+Fixed-share+residual    nMAE    -2.26  -2.13 -2.30 -2.36
+Fixed-share+residual   nRMSE    -2.16  -1.67 -2.52 -2.29
+Fixed-share+residual    MAPE    -1.79  -1.56 -1.84 -1.98
+Fixed-share+residual   sMAPE    -2.43  -2.33 -2.35 -2.60
+Fixed-share+residual    WAPE    -2.25  -2.12 -2.30 -2.34
+Fixed-share+residual    MASE    -2.38  -2.18 -2.23 -2.74
+Fixed-share+residual PeakAPE    -1.92  -1.12 -1.83 -2.80
+Fixed-share+residual     P95    -2.41  -1.78 -2.61 -2.85
+Fixed-share+residual winkler    -2.47  -1.61 -2.74 -3.06
+Fixed-share+residual pinball    -2.47  -1.61 -2.74 -3.06
+Fixed-share per hour    nMAE    -2.48  -4.33 -1.77 -1.30
+Fixed-share per hour   nRMSE    -2.61  -4.55 -1.87 -1.39
+Fixed-share per hour    MAPE    -3.00  -4.90 -2.01 -2.05
+Fixed-share per hour   sMAPE    -2.37  -4.00 -1.72 -1.35
+Fixed-share per hour    WAPE    -2.48  -4.31 -1.76 -1.35
+Fixed-share per hour    MASE    -2.53  -4.35 -1.75 -1.49
+Fixed-share per hour PeakAPE    -3.58  -5.70 -1.88 -3.12
+Fixed-share per hour     P95    -2.61  -4.95 -1.85 -0.98
+Fixed-share per hour winkler    -2.87  -4.20 -1.94 -2.46
+Fixed-share per hour pinball    -2.87  -4.20 -1.94 -2.46
+               DORM+    nMAE    -3.08  -5.42 -2.72 -1.04
+               DORM+   nRMSE    -2.92  -4.71 -2.85 -1.16
+               DORM+    MAPE    -3.61  -5.05 -3.52 -2.22
+               DORM+   sMAPE    -3.19  -5.43 -2.77 -1.31
+               DORM+    WAPE    -3.09  -5.40 -2.71 -1.11
+               DORM+    MASE    -3.17  -5.49 -2.71 -1.24
+               DORM+ PeakAPE    -3.75  -5.76 -3.06 -2.40
+               DORM+     P95    -3.19  -5.67 -2.81 -1.04
+               DORM+ winkler    -3.54  -4.42 -3.21 -2.99
+               DORM+ pinball    -3.54  -4.42 -3.21 -2.99
+      DORM++residual    nMAE    -2.28  -2.28 -2.80 -1.76
+      DORM++residual   nRMSE    -2.22  -1.65 -3.15 -1.86
+      DORM++residual    MAPE    -2.49  -1.98 -3.55 -1.94
+      DORM++residual   sMAPE    -2.50  -2.44 -2.87 -2.20
+      DORM++residual    WAPE    -2.29  -2.27 -2.82 -1.79
+      DORM++residual    MASE    -2.40  -2.32 -2.82 -2.07
+      DORM++residual PeakAPE    -2.40  -2.10 -3.10 -1.99
+      DORM++residual     P95    -2.39  -1.73 -3.29 -2.15
+      DORM++residual winkler    -2.86  -1.66 -3.38 -3.53
+      DORM++residual pinball    -2.86  -1.66 -3.38 -3.53
+      DORM+ per hour    nMAE    -3.71  -7.80 -2.29 -0.90
+      DORM+ per hour   nRMSE    -3.80  -7.71 -2.45 -1.11
+      DORM+ per hour    MAPE    -4.63  -8.56 -3.29 -1.91
+      DORM+ per hour   sMAPE    -3.67  -7.53 -2.32 -1.05
+      DORM+ per hour    WAPE    -3.71  -7.75 -2.29 -0.96
+      DORM+ per hour    MASE    -3.73  -7.83 -2.23 -1.00
+      DORM+ per hour PeakAPE    -4.95 -10.08 -2.57 -2.00
+      DORM+ per hour     P95    -4.03  -8.36 -2.53 -1.05
+      DORM+ per hour winkler    -4.24  -7.48 -2.61 -2.55
+      DORM+ per hour pinball    -4.24  -7.48 -2.61 -2.55
+
+fixed-share: share of test forecasts using a grid edge, and typical settings
+                  eta_low  eta_high  alpha_low  alpha_high  median_eta  median_alpha
+per_hour horizon                                                                    
+False    1          0.000     0.000      0.955       0.001       5.600         0.000
+         24         0.014     0.000      0.821       0.031       2.000         0.000
+         168        0.237     0.001      0.491       0.249       2.433         0.038
+True     1          0.000     0.000      0.770       0.000      15.467         0.000
+         24         0.001     0.000      0.615       0.040      17.600         0.000
+         168        0.202     0.003      0.381       0.260       8.950         0.028
+EXTRA COMPARISONS FINISHED

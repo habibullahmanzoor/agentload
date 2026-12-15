@@ -1,0 +1,90 @@
+{
+  "anchor": [
+    {
+      "fit": "2019-01-05 00:00:00",
+      "train": "2018-10-07 00:00:00",
+      "valid": "2019-01-05 00:00:00",
+      "full": "2019-01-05 00:00:00"
+    }
+  ],
+  "day": [
+    {
+      "issue": 429624,
+      "last_target": 429624,
+      "training_rows": 7686,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 429792,
+      "last_target": 429792,
+      "training_rows": 8556,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 429960,
+      "last_target": 429960,
+      "training_rows": 9564,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 430128,
+      "last_target": 430128,
+      "training_rows": 10572,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 430296,
+      "last_target": 430296,
+      "training_rows": 11580,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 430464,
+      "last_target": 430464,
+      "training_rows": 12588,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 430632,
+      "last_target": 430632,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 430800,
+      "last_target": 430800,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 430968,
+      "last_target": 430968,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 431136,
+      "last_target": 431136,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 431304,
+      "last_target": 431304,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 431472,
+      "last_target": 431472,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 431640,
+      "last_target": 431640,
+      "training_rows": 12822,
+      "issued_rows": 726
+    }
+  ]
+}

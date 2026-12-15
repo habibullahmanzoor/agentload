@@ -1,0 +1,38 @@
+{
+  "updated_utc": "2026-12-02T01:29:18+00:00",
+  "controller_pid": 704,
+  "controller_alive": false,
+  "completed_base_jobs": 180,
+  "total_base_jobs": 180,
+  "extra_stages_complete": 4,
+  "chronos_stages_complete": 4,
+  "specialists_complete": true,
+  "final_scoring_complete": true,
+  "state": "completed",
+  "criterion_passed": true,
+  "result": {
+    "passed": true,
+    "summary": [
+      {
+        "horizon": 1,
+        "limiting_benchmark": "original panel / ML-Poly+residual",
+        "change_pct": -1.6406632389537026,
+        "better_than_all": true
+      },
+      {
+        "horizon": 24,
+        "limiting_benchmark": "original panel / ML-Poly",
+        "change_pct": -1.1547288057683474,
+        "better_than_all": true
+      },
+      {
+        "horizon": 168,
+        "limiting_benchmark": "refit, raw",
+        "change_pct": -2.2236103502267937,
+        "better_than_all": true
+      }
+    ],
+    "source_losses": 0,
+    "period_losses": 10
+  }
+}

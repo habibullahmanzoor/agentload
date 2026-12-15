@@ -1,0 +1,144 @@
+% change in each measure, AgentLoad against each method (negative = AgentLoad better)
+             against   measure  overall     h1    h24  h168
+             ML-Poly   reserve    -1.94  -4.64  -0.71 -0.39
+             ML-Poly shortfall    -0.33  -4.41   3.18  0.39
+             ML-Poly   cost_r5    -1.88  -4.62  -0.54 -0.41
+             ML-Poly  cost_r10    -1.82  -4.61  -0.38 -0.41
+             ML-Poly  cost_r20    -1.71  -4.58  -0.09 -0.40
+    ML-Poly+residual   reserve    -1.19  -1.54  -0.90 -1.11
+    ML-Poly+residual shortfall    -1.10  -1.54   0.69 -2.42
+    ML-Poly+residual   cost_r5    -1.21  -1.54  -0.84 -1.23
+    ML-Poly+residual  cost_r10    -1.21  -1.54  -0.78 -1.32
+    ML-Poly+residual  cost_r20    -1.21  -1.54  -0.66 -1.44
+    ML-Poly per hour   reserve    -1.70  -3.73  -0.95 -0.39
+    ML-Poly per hour shortfall     0.30  -4.32   1.61  3.80
+    ML-Poly per hour   cost_r5    -1.62  -3.81  -0.87 -0.14
+    ML-Poly per hour  cost_r10    -1.55  -3.87  -0.79  0.06
+    ML-Poly per hour  cost_r20    -1.43  -3.96  -0.63  0.37
+     Static ensemble   reserve    -9.34 -11.28 -10.05 -6.63
+     Static ensemble shortfall    -2.19  -7.49  -4.55  5.98
+     Static ensemble   cost_r5    -8.86 -11.08  -9.42 -6.01
+     Static ensemble  cost_r10    -8.45 -10.89  -8.91 -5.46
+     Static ensemble  cost_r20    -7.78 -10.56  -8.15 -4.52
+            LightGBM   reserve    -5.53 -12.25  -2.97 -0.97
+            LightGBM shortfall    -4.03  -8.89  -5.53  2.69
+            LightGBM   cost_r5    -5.63 -11.97  -3.45 -1.11
+            LightGBM  cost_r10    -5.70 -11.74  -3.81 -1.23
+            LightGBM  cost_r20    -5.78 -11.36  -4.32 -1.39
+                 BOA   reserve    -2.27  -4.84  -0.96 -0.96
+                 BOA shortfall    -2.03  -4.98   2.80 -3.73
+                 BOA   cost_r5    -2.29  -4.87  -0.84 -1.10
+                 BOA  cost_r10    -2.29  -4.89  -0.72 -1.22
+                 BOA  cost_r20    -2.29  -4.92  -0.48 -1.43
+        BOA+residual   reserve    -1.43  -1.53  -0.73 -2.03
+        BOA+residual shortfall    -2.99  -1.95   0.44 -7.29
+        BOA+residual   cost_r5    -1.56  -1.58  -0.72 -2.36
+        BOA+residual  cost_r10    -1.66  -1.62  -0.70 -2.64
+        BOA+residual  cost_r20    -1.80  -1.68  -0.63 -3.09
+        BOA per hour   reserve    -2.55  -4.47  -1.99 -1.16
+        BOA per hour shortfall    -1.25  -6.07  -0.33  2.85
+        BOA per hour   cost_r5    -2.50  -4.65  -1.94 -0.89
+        BOA per hour  cost_r10    -2.46  -4.79  -1.88 -0.67
+        BOA per hour  cost_r20    -2.39  -5.01  -1.77 -0.33
+         Fixed-share   reserve    -2.93  -4.62  -2.70 -1.45
+         Fixed-share shortfall     0.92  -4.49   1.91  5.59
+         Fixed-share   cost_r5    -2.68  -4.61  -2.38 -1.01
+         Fixed-share  cost_r10    -2.48  -4.61  -2.12 -0.67
+         Fixed-share  cost_r20    -2.17  -4.60  -1.69 -0.16
+Fixed-share+residual   reserve    -2.47  -1.73  -2.79 -2.87
+Fixed-share+residual shortfall     0.87  -1.48  -0.67  4.88
+Fixed-share+residual   cost_r5    -2.27  -1.72  -2.60 -2.48
+Fixed-share+residual  cost_r10    -2.10  -1.70  -2.44 -2.16
+Fixed-share+residual  cost_r20    -1.83  -1.68  -2.20 -1.63
+Fixed-share per hour   reserve    -2.64  -4.11  -2.19 -1.60
+Fixed-share per hour shortfall     0.04  -5.24   2.34  3.25
+Fixed-share per hour   cost_r5    -2.55  -4.25  -1.95 -1.42
+Fixed-share per hour  cost_r10    -2.46  -4.35  -1.75 -1.26
+Fixed-share per hour  cost_r20    -2.31  -4.51  -1.39 -1.00
+               DORM+   reserve    -3.40  -5.06  -2.98 -2.13
+               DORM+ shortfall    -0.04  -4.97   0.54  4.56
+               DORM+   cost_r5    -3.20  -5.10  -2.81 -1.66
+               DORM+  cost_r10    -3.04  -5.13  -2.66 -1.30
+               DORM+  cost_r20    -2.79  -5.16  -2.40 -0.75
+      DORM++residual   reserve    -2.32  -1.69  -3.01 -2.25
+      DORM++residual shortfall    -0.51  -2.53  -3.35  4.53
+      DORM++residual   cost_r5    -2.32  -1.79  -3.05 -2.10
+      DORM++residual  cost_r10    -2.30  -1.87  -3.08 -1.94
+      DORM++residual  cost_r20    -2.25  -1.99  -3.13 -1.62
+      DORM+ per hour   reserve    -3.83  -7.42  -2.26 -1.69
+      DORM+ per hour shortfall    -1.89  -8.34  -0.31  3.36
+      DORM+ per hour   cost_r5    -3.76  -7.64  -2.18 -1.33
+      DORM+ per hour  cost_r10    -3.71  -7.80  -2.11 -1.06
+      DORM+ per hour  cost_r20    -3.61  -8.02  -1.98 -0.67
+
+mean levels (% of series median; shortfall_hours in %)
+                              reserve  shortfall  shortfall_hours  cost_r5  cost_r10  cost_r20
+method               horizon                                                                  
+AgentLoad            1          3.631      0.076            5.229    4.010     4.390     5.150
+                     24         8.117      0.188            5.343    9.054     9.992    11.868
+                     168       10.972      0.338            6.470   12.660    14.348    17.723
+ML-Poly              1          3.747      0.077            5.272    4.132     4.517     5.286
+                     24         8.161      0.187            5.237    9.094    10.027    11.893
+                     168       11.003      0.341            6.497   12.706    14.409    17.814
+ML-Poly+residual     1          3.672      0.076            5.230    4.053     4.435     5.197
+                     24         8.189      0.189            5.221    9.133    10.076    11.963
+                     168       11.081      0.345            6.636   12.804    14.527    17.974
+ML-Poly per hour     1          3.724      0.078            5.266    4.114     4.504     5.284
+                     24         8.169      0.188            5.271    9.111    10.053    11.937
+                     168       11.008      0.335            6.256   12.685    14.362    17.716
+Static ensemble      1          3.987      0.082            5.361    4.395     4.803     5.619
+                     24         8.868      0.185            5.334    9.796    10.723    12.578
+                     168       11.702      0.337            6.217   13.386    15.070    18.437
+LightGBM             1          4.019      0.083            5.263    4.432     4.845     5.672
+                     24         8.417      0.206            5.633    9.447    10.478    12.539
+                     168       11.122      0.351            6.563   12.879    14.636    18.150
+BOA                  1          3.755      0.078            5.263    4.143     4.532     5.310
+                     24         8.178      0.188            5.210    9.116    10.053    11.929
+                     168       11.079      0.343            6.500   12.794    14.509    17.938
+BOA+residual         1          3.672      0.077            5.249    4.057     4.442     5.212
+                     24         8.180      0.189            5.194    9.125    10.069    11.959
+                     168       11.193      0.350            6.666   12.942    14.692    18.191
+BOA per hour         1          3.754      0.080            5.328    4.152     4.550     5.347
+                     24         8.251      0.190            5.341    9.201    10.151    12.051
+                     168       11.081      0.336            6.270   12.758    14.436    17.792
+Fixed-share          1          3.748      0.077            5.269    4.133     4.517     5.286
+                     24         8.299      0.185            5.215    9.226    10.152    12.005
+                     168       11.145      0.330            6.239   12.796    14.447    17.748
+Fixed-share+residual 1          3.679      0.076            5.233    4.059     4.440     5.201
+                     24         8.317      0.187            5.223    9.254    10.191    12.065
+                     168       11.268      0.335            6.395   12.944    14.620    17.972
+Fixed-share per hour 1          3.738      0.078            5.270    4.129     4.520     5.303
+                     24         8.260      0.187            5.237    9.196    10.133    12.006
+                     168       11.134      0.339            6.245   12.830    14.525    17.916
+DORM+                1          3.760      0.078            5.294    4.152     4.544     5.329
+                     24         8.315      0.189            5.386    9.261    10.207    12.098
+                     168       11.182      0.332            6.174   12.844    14.507    17.831
+DORM++residual       1          3.679      0.078            5.269    4.068     4.458     5.238
+                     24         8.315      0.192            5.367    9.275    10.236    12.157
+                     168       11.191      0.342            6.300   12.902    14.614    18.037
+DORM+ per hour       1          3.815      0.082            5.295    4.223     4.631     5.446
+                     24         8.260      0.190            5.363    9.209    10.157    12.055
+                     168       11.147      0.335            6.242   12.821    14.495    17.843
+
+number of the 14 methods AgentLoad beats
+           overall  h1  h24  h168
+measure                          
+reserve         14  14   14    14
+shortfall       10  14    6     3
+cost_r5         14  14   14    14
+cost_r10        14  14   14    13
+cost_r20        14  14   14    13
+
+mean absolute error per series, physical units: AgentLoad, best of the 14, difference
+                 AgentLoad  best_other  reduction  ML_Poly  static
+dataset horizon                                                   
+AUS     1            24.09       24.78       0.69    26.87   29.27
+        24          105.82      106.32       0.51   106.32  114.38
+        168         141.41      143.55       2.14   144.00  159.98
+UCI     1             7.60        7.67       0.08     7.72    8.15
+        24           11.30       11.35       0.05    11.35   12.00
+        168          15.24       15.05      -0.20    15.28   15.81
+EUR     1            20.83       21.29       0.45    21.78   24.34
+        24           64.02       65.09       1.06    65.96   76.06
+        168         121.93      124.88       2.95   130.78  136.22
+COST FINISHED

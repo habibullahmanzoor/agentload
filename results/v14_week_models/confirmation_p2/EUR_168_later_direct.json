@@ -1,0 +1,35 @@
+{
+  "dataset": "EUR",
+  "origin": "",
+  "variant": "direct",
+  "seconds": 98.01154136657715,
+  "audit": [
+    {
+      "refit_time": "2019-04-05 00:00:00",
+      "train_last_target": "2019-01-05 00:00:00",
+      "validation_last_target": "2019-04-05 00:00:00",
+      "known_last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "trees": 126,
+      "validation_mae": 0.044833800132688555
+    },
+    {
+      "refit_time": "2019-05-05 00:00:00",
+      "train_last_target": "2019-02-04 00:00:00",
+      "validation_last_target": "2019-05-05 00:00:00",
+      "known_last_target": "2019-05-05 00:00:00",
+      "first_issue": "2019-05-05 00:00:00",
+      "trees": 747,
+      "validation_mae": 0.04688262411637436
+    },
+    {
+      "refit_time": "2019-06-04 00:00:00",
+      "train_last_target": "2019-03-06 00:00:00",
+      "validation_last_target": "2019-06-04 00:00:00",
+      "known_last_target": "2019-06-04 00:00:00",
+      "first_issue": "2019-06-04 00:00:00",
+      "trees": 293,
+      "validation_mae": 0.039856708501836605
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "status": "DRAFT; no cohort drawn or source prepared",
+  "development_only": false,
+  "external_use_provenance_resolved": false,
+  "selection_sha256": null,
+  "seeds": [
+    7,
+    11,
+    23,
+    42,
+    101
+  ],
+  "files": {
+    "AUS": [
+      "final_confirmation/aemo_completed_hours.tsf",
+      5
+    ],
+    "UCI": [
+      "final_confirmation/uci_completed_hours.tsf",
+      6
+    ],
+    "EUR": [
+      "final_confirmation/europe_completed_hours.tsf",
+      6
+    ]
+  },
+  "periods": [
+    {
+      "name": "p1",
+      "origin": "",
+      "records": "results/v20_confirmation/p1",
+      "refit_set": "confirmation_p1",
+      "windows": {
+        "AUS": {
+          "end": "2025-04-05 00:00:00",
+          "test_start": "2025-01-05 00:00:00",
+          "calib_start": "2024-10-07 00:00:00",
+          "n_hours": 22920
+        },
+        "UCI": {
+          "end": "2014-04-05 00:00:00",
+          "test_start": "2014-01-05 00:00:00",
+          "calib_start": "2013-10-07 00:00:00",
+          "n_hours": 22920
+        },
+        "EUR": {
+          "end": "2019-04-05 00:00:00",
+          "test_start": "2019-01-05 00:00:00",
+          "calib_start": "2018-10-07 00:00:00",
+          "n_hours": 22920
+        }
+      }
+    },
+    {
+      "name": "p2",
+      "origin": "",
+      "records": "results/v20_confirmation/p2",
+      "refit_set": "confirmation_p2",
+      "windows": {
+        "AUS": {
+          "end": "2025-07-04 00:00:00",
+          "test_start": "2025-04-05 00:00:00",
+          "calib_start": "2025-01-05 00:00:00",
+          "n_hours": 22920
+        },
+        "UCI": {
+          "end": "2014-07-04 00:00:00",
+          "test_start": "2014-04-05 00:00:00",
+          "calib_start": "2014-01-05 00:00:00",
+          "n_hours": 22920
+        },
+        "EUR": {
+          "end": "2019-07-04 00:00:00",
+          "test_start": "2019-04-05 00:00:00",
+          "calib_start": "2019-01-05 00:00:00",
+          "n_hours": 22920
+        }
+      }
+    },
+    {
+      "name": "p3",
+      "origin": "",
+      "records": "results/v20_confirmation/p3",
+      "refit_set": "confirmation_p3",
+      "windows": {
+        "AUS": {
+          "end": "2025-10-02 00:00:00",
+          "test_start": "2025-07-04 00:00:00",
+          "calib_start": "2025-04-05 00:00:00",
+          "n_hours": 22920
+        },
+        "UCI": {
+          "end": "2014-10-02 00:00:00",
+          "test_start": "2014-07-04 00:00:00",
+          "calib_start": "2014-04-05 00:00:00",
+          "n_hours": 22920
+        },
+        "EUR": {
+          "end": "2019-10-02 00:00:00",
+          "test_start": "2019-07-04 00:00:00",
+          "calib_start": "2019-04-05 00:00:00",
+          "n_hours": 22920
+        }
+      }
+    },
+    {
+      "name": "p4",
+      "origin": "",
+      "records": "results/v20_confirmation/p4",
+      "refit_set": "confirmation_p4",
+      "windows": {
+        "AUS": {
+          "end": "2025-12-31 00:00:00",
+          "test_start": "2025-10-02 00:00:00",
+          "calib_start": "2025-07-04 00:00:00",
+          "n_hours": 22920
+        },
+        "UCI": {
+          "end": "2014-12-31 00:00:00",
+          "test_start": "2014-10-02 00:00:00",
+          "calib_start": "2014-07-04 00:00:00",
+          "n_hours": 22920
+        },
+        "EUR": {
+          "end": "2019-12-31 00:00:00",
+          "test_start": "2019-10-02 00:00:00",
+          "calib_start": "2019-07-04 00:00:00",
+          "n_hours": 22920
+        }
+      }
+    }
+  ],
+  "refit_root": "results/v10_refit_lgbm",
+  "treecap_root": "results/v11_treecap",
+  "global_root": "results/v14_week_models",
+  "local_root": "results/v15_local_week",
+  "source_audit": {},
+  "forecasts_scored": false
+}

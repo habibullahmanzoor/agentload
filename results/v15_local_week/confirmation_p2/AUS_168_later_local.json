@@ -1,0 +1,155 @@
+{
+  "audit": [
+    {
+      "refit_time": "2025-04-05 00:00:00",
+      "train_last_target": "2025-01-05 00:00:00",
+      "validation_last_target": "2025-04-05 00:00:00",
+      "known_last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "trees": 118,
+      "validation_mae": 0.08265501399789703,
+      "series": 0
+    },
+    {
+      "refit_time": "2025-05-05 00:00:00",
+      "train_last_target": "2025-02-04 00:00:00",
+      "validation_last_target": "2025-05-05 00:00:00",
+      "known_last_target": "2025-05-05 00:00:00",
+      "first_issue": "2025-05-05 00:00:00",
+      "trees": 221,
+      "validation_mae": 0.06811770601047012,
+      "series": 0
+    },
+    {
+      "refit_time": "2025-06-04 00:00:00",
+      "train_last_target": "2025-03-06 00:00:00",
+      "validation_last_target": "2025-06-04 00:00:00",
+      "known_last_target": "2025-06-04 00:00:00",
+      "first_issue": "2025-06-04 00:00:00",
+      "trees": 276,
+      "validation_mae": 0.05517607850457516,
+      "series": 0
+    },
+    {
+      "refit_time": "2025-04-05 00:00:00",
+      "train_last_target": "2025-01-05 00:00:00",
+      "validation_last_target": "2025-04-05 00:00:00",
+      "known_last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "trees": 1034,
+      "validation_mae": 0.13317016448925614,
+      "series": 1
+    },
+    {
+      "refit_time": "2025-05-05 00:00:00",
+      "train_last_target": "2025-02-04 00:00:00",
+      "validation_last_target": "2025-05-05 00:00:00",
+      "known_last_target": "2025-05-05 00:00:00",
+      "first_issue": "2025-05-05 00:00:00",
+      "trees": 331,
+      "validation_mae": 0.10402552480159802,
+      "series": 1
+    },
+    {
+      "refit_time": "2025-06-04 00:00:00",
+      "train_last_target": "2025-03-06 00:00:00",
+      "validation_last_target": "2025-06-04 00:00:00",
+      "known_last_target": "2025-06-04 00:00:00",
+      "first_issue": "2025-06-04 00:00:00",
+      "trees": 184,
+      "validation_mae": 0.08659833963014696,
+      "series": 1
+    },
+    {
+      "refit_time": "2025-04-05 00:00:00",
+      "train_last_target": "2025-01-05 00:00:00",
+      "validation_last_target": "2025-04-05 00:00:00",
+      "known_last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "trees": 388,
+      "validation_mae": 0.05908867781788861,
+      "series": 2
+    },
+    {
+      "refit_time": "2025-05-05 00:00:00",
+      "train_last_target": "2025-02-04 00:00:00",
+      "validation_last_target": "2025-05-05 00:00:00",
+      "known_last_target": "2025-05-05 00:00:00",
+      "first_issue": "2025-05-05 00:00:00",
+      "trees": 650,
+      "validation_mae": 0.04979309032050854,
+      "series": 2
+    },
+    {
+      "refit_time": "2025-06-04 00:00:00",
+      "train_last_target": "2025-03-06 00:00:00",
+      "validation_last_target": "2025-06-04 00:00:00",
+      "known_last_target": "2025-06-04 00:00:00",
+      "first_issue": "2025-06-04 00:00:00",
+      "trees": 879,
+      "validation_mae": 0.04537781742072863,
+      "series": 2
+    },
+    {
+      "refit_time": "2025-04-05 00:00:00",
+      "train_last_target": "2025-01-05 00:00:00",
+      "validation_last_target": "2025-04-05 00:00:00",
+      "known_last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "trees": 1090,
+      "validation_mae": 0.16757697192469723,
+      "series": 3
+    },
+    {
+      "refit_time": "2025-05-05 00:00:00",
+      "train_last_target": "2025-02-04 00:00:00",
+      "validation_last_target": "2025-05-05 00:00:00",
+      "known_last_target": "2025-05-05 00:00:00",
+      "first_issue": "2025-05-05 00:00:00",
+      "trees": 154,
+      "validation_mae": 0.14277472273898237,
+      "series": 3
+    },
+    {
+      "refit_time": "2025-06-04 00:00:00",
+      "train_last_target": "2025-03-06 00:00:00",
+      "validation_last_target": "2025-06-04 00:00:00",
+      "known_last_target": "2025-06-04 00:00:00",
+      "first_issue": "2025-06-04 00:00:00",
+      "trees": 132,
+      "validation_mae": 0.10599148617284444,
+      "series": 3
+    },
+    {
+      "refit_time": "2025-04-05 00:00:00",
+      "train_last_target": "2025-01-05 00:00:00",
+      "validation_last_target": "2025-04-05 00:00:00",
+      "known_last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "trees": 161,
+      "validation_mae": 0.05196933005977033,
+      "series": 4
+    },
+    {
+      "refit_time": "2025-05-05 00:00:00",
+      "train_last_target": "2025-02-04 00:00:00",
+      "validation_last_target": "2025-05-05 00:00:00",
+      "known_last_target": "2025-05-05 00:00:00",
+      "first_issue": "2025-05-05 00:00:00",
+      "trees": 100,
+      "validation_mae": 0.05340672107540656,
+      "series": 4
+    },
+    {
+      "refit_time": "2025-06-04 00:00:00",
+      "train_last_target": "2025-03-06 00:00:00",
+      "validation_last_target": "2025-06-04 00:00:00",
+      "known_last_target": "2025-06-04 00:00:00",
+      "first_issue": "2025-06-04 00:00:00",
+      "trees": 101,
+      "validation_mae": 0.06034492200737275,
+      "series": 4
+    }
+  ],
+  "seconds": 181.88049006462097
+}

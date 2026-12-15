@@ -1,0 +1,13 @@
+{
+  "model": "amazon/chronos-bolt-base",
+  "cached_revision": "5d9f166d69f47aef3401367a7b842e78fe97b121",
+  "weight_bytes": 821203576,
+  "weight_sha256": "31f875483a3215bc6880a0837ea608a13ce55f88ad90538c3cdd0b29aeb60b36",
+  "official_weight_sha256": "31f875483a3215bc6880a0837ea608a13ce55f88ad90538c3cdd0b29aeb60b36",
+  "checksum_matches_official_file": true,
+  "initial_commit": "083dedcc4658bae426028d1bb6cbb940bcde10b9",
+  "initial_commit_date": "2024-11-13",
+  "initial_lfs_pointer_url": "https://huggingface.co/amazon/chronos-bolt-base/raw/083dedcc4658bae426028d1bb6cbb940bcde10b9/model.safetensors",
+  "initial_lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:31f875483a3215bc6880a0837ea608a13ce55f88ad90538c3cdd0b29aeb60b36\nsize 821203576\n",
+  "initial_weight_checksum_matches_local": true
+}

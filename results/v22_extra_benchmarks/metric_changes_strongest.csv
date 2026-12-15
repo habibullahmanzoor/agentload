@@ -1,0 +1,337 @@
+forecaster,form,horizon,metric,change_pct
+ann,adjusted + correction,1,nMAE,-15.51336494192369
+ann,adjusted + correction,1,nRMSE,-13.57091928825641
+ann,adjusted + correction,1,MAPE,-17.8842768385308
+ann,adjusted + correction,1,sMAPE,-15.731143226094668
+ann,adjusted + correction,1,WAPE,-15.477979670012887
+ann,adjusted + correction,1,MASE,-15.990402758209154
+ann,adjusted + correction,1,PeakAPE,-9.907452613473676
+ann,adjusted + correction,1,P95,-13.357085619736797
+ann,unadjusted + correction,24,nMAE,-10.714179522437927
+ann,unadjusted + correction,24,nRMSE,-9.997966476232378
+ann,unadjusted + correction,24,MAPE,-10.605243658041186
+ann,unadjusted + correction,24,sMAPE,-10.709359303889999
+ann,unadjusted + correction,24,WAPE,-10.739056555577765
+ann,unadjusted + correction,24,MASE,-11.157843225362463
+ann,unadjusted + correction,24,PeakAPE,-11.151265884914318
+ann,unadjusted + correction,24,P95,-9.55279300545242
+ann,unadjusted,168,nMAE,-11.483815451692436
+ann,unadjusted,168,nRMSE,-11.085195670539338
+ann,unadjusted,168,MAPE,-11.592078243215575
+ann,unadjusted,168,sMAPE,-11.06029564778136
+ann,unadjusted,168,WAPE,-11.468672110577083
+ann,unadjusted,168,MASE,-11.628267729278786
+ann,unadjusted,168,PeakAPE,-14.977099797400273
+ann,unadjusted,168,P95,-10.387005271768068
+cnn,adjusted + correction,1,nMAE,-22.435901951092863
+cnn,adjusted + correction,1,nRMSE,-19.060718121996146
+cnn,adjusted + correction,1,MAPE,-24.271420127223276
+cnn,adjusted + correction,1,sMAPE,-22.236874544954688
+cnn,adjusted + correction,1,WAPE,-22.431863727355463
+cnn,adjusted + correction,1,MASE,-23.0552249257056
+cnn,adjusted + correction,1,PeakAPE,-15.931619810839859
+cnn,adjusted + correction,1,P95,-19.05341560585515
+cnn,adjusted + correction,24,nMAE,-13.706351481533286
+cnn,adjusted + correction,24,nRMSE,-12.019055555746661
+cnn,adjusted + correction,24,MAPE,-12.322012016493222
+cnn,adjusted + correction,24,sMAPE,-13.810109688199468
+cnn,adjusted + correction,24,WAPE,-13.733745264771013
+cnn,adjusted + correction,24,MASE,-14.20359885657282
+cnn,adjusted + correction,24,PeakAPE,-12.998899815210219
+cnn,adjusted + correction,24,P95,-11.592017333290672
+cnn,unadjusted,168,nMAE,-14.645736681008126
+cnn,unadjusted,168,nRMSE,-13.927873530001023
+cnn,unadjusted,168,MAPE,-14.655288239823406
+cnn,unadjusted,168,sMAPE,-14.369064788642127
+cnn,unadjusted,168,WAPE,-14.670565203210305
+cnn,unadjusted,168,MASE,-14.785247272702485
+cnn,unadjusted,168,PeakAPE,-16.88811868839364
+cnn,unadjusted,168,P95,-13.370736544206952
+rnn,adjusted + correction,1,nMAE,-30.61785033780002
+rnn,adjusted + correction,1,nRMSE,-28.589027172505542
+rnn,adjusted + correction,1,MAPE,-31.55608566569218
+rnn,adjusted + correction,1,sMAPE,-30.808398049017583
+rnn,adjusted + correction,1,WAPE,-30.60951788413383
+rnn,adjusted + correction,1,MASE,-31.218573801736703
+rnn,adjusted + correction,1,PeakAPE,-21.081260043860773
+rnn,adjusted + correction,1,P95,-28.77642992699696
+rnn,adjusted + correction,24,nMAE,-30.54050651257717
+rnn,adjusted + correction,24,nRMSE,-31.72121874682038
+rnn,adjusted + correction,24,MAPE,-31.434203021570028
+rnn,adjusted + correction,24,sMAPE,-30.643012423126148
+rnn,adjusted + correction,24,WAPE,-30.62272981012969
+rnn,adjusted + correction,24,MASE,-32.08236296047258
+rnn,adjusted + correction,24,PeakAPE,-30.763773789311145
+rnn,adjusted + correction,24,P95,-34.36101185829875
+rnn,unadjusted + correction,168,nMAE,-16.828542342685214
+rnn,unadjusted + correction,168,nRMSE,-16.391284565435615
+rnn,unadjusted + correction,168,MAPE,-18.51616934884811
+rnn,unadjusted + correction,168,sMAPE,-16.165408473039612
+rnn,unadjusted + correction,168,WAPE,-16.851688073982473
+rnn,unadjusted + correction,168,MASE,-16.667494651257808
+rnn,unadjusted + correction,168,PeakAPE,-18.49688726389277
+rnn,unadjusted + correction,168,P95,-16.610482146416274
+lstm,adjusted + correction,1,nMAE,-32.298332594070246
+lstm,adjusted + correction,1,nRMSE,-30.113880470656508
+lstm,adjusted + correction,1,MAPE,-33.92163085350928
+lstm,adjusted + correction,1,sMAPE,-32.320656004832756
+lstm,adjusted + correction,1,WAPE,-32.29649461440961
+lstm,adjusted + correction,1,MASE,-32.98425989569041
+lstm,adjusted + correction,1,PeakAPE,-22.928451771303372
+lstm,adjusted + correction,1,P95,-30.147281748323586
+lstm,adjusted + correction,24,nMAE,-30.398384437704884
+lstm,adjusted + correction,24,nRMSE,-31.425339138971985
+lstm,adjusted + correction,24,MAPE,-31.866961578609832
+lstm,adjusted + correction,24,sMAPE,-30.474641071348284
+lstm,adjusted + correction,24,WAPE,-30.485700339031887
+lstm,adjusted + correction,24,MASE,-31.944957181854704
+lstm,adjusted + correction,24,PeakAPE,-31.109514559237006
+lstm,adjusted + correction,24,P95,-33.914400004668636
+lstm,unadjusted + correction,168,nMAE,-16.323890154257935
+lstm,unadjusted + correction,168,nRMSE,-16.071628556688033
+lstm,unadjusted + correction,168,MAPE,-18.15024895983578
+lstm,unadjusted + correction,168,sMAPE,-15.631709693909624
+lstm,unadjusted + correction,168,WAPE,-16.333611165084083
+lstm,unadjusted + correction,168,MASE,-16.207714865554912
+lstm,unadjusted + correction,168,PeakAPE,-18.29892393795426
+lstm,unadjusted + correction,168,P95,-16.235471542344236
+dlinear,adjusted + correction,1,nMAE,-18.524252850174072
+dlinear,adjusted + correction,1,nRMSE,-16.444338202736976
+dlinear,adjusted + correction,1,MAPE,-19.63730002510209
+dlinear,adjusted + correction,1,sMAPE,-18.963837031808673
+dlinear,adjusted + correction,1,WAPE,-18.48166859231497
+dlinear,adjusted + correction,1,MASE,-18.971906326763243
+dlinear,adjusted + correction,1,PeakAPE,-15.224632726812992
+dlinear,adjusted + correction,1,P95,-16.620090416342304
+dlinear,unadjusted + correction,24,nMAE,-16.007001128312982
+dlinear,unadjusted + correction,24,nRMSE,-14.791082285250267
+dlinear,unadjusted + correction,24,MAPE,-15.424005282205588
+dlinear,unadjusted + correction,24,sMAPE,-15.82885202230826
+dlinear,unadjusted + correction,24,WAPE,-16.000622962009203
+dlinear,unadjusted + correction,24,MASE,-16.45574406086544
+dlinear,unadjusted + correction,24,PeakAPE,-15.327062586133856
+dlinear,unadjusted + correction,24,P95,-14.919165410118984
+dlinear,unadjusted,168,nMAE,-14.667926737372106
+dlinear,unadjusted,168,nRMSE,-13.452543385625182
+dlinear,unadjusted,168,MAPE,-14.817171505033267
+dlinear,unadjusted,168,sMAPE,-14.53996244261112
+dlinear,unadjusted,168,WAPE,-14.645301846203685
+dlinear,unadjusted,168,MASE,-14.79990167529338
+dlinear,unadjusted,168,PeakAPE,-15.991897920338005
+dlinear,unadjusted,168,P95,-12.856204809364735
+nbeats,adjusted + correction,1,nMAE,-12.057499316555887
+nbeats,adjusted + correction,1,nRMSE,-10.032568795985286
+nbeats,adjusted + correction,1,MAPE,-14.687817630636768
+nbeats,adjusted + correction,1,sMAPE,-12.284526533886464
+nbeats,adjusted + correction,1,WAPE,-12.039171390942215
+nbeats,adjusted + correction,1,MASE,-12.39666251310303
+nbeats,adjusted + correction,1,PeakAPE,-8.22319559656598
+nbeats,adjusted + correction,1,P95,-9.905303137961784
+nbeats,adjusted + correction,24,nMAE,-9.96659287027507
+nbeats,adjusted + correction,24,nRMSE,-9.796828257899238
+nbeats,adjusted + correction,24,MAPE,-10.058075166953973
+nbeats,adjusted + correction,24,sMAPE,-9.988641530825259
+nbeats,adjusted + correction,24,WAPE,-9.982846816357426
+nbeats,adjusted + correction,24,MASE,-10.301784311949891
+nbeats,adjusted + correction,24,PeakAPE,-11.297374512164037
+nbeats,adjusted + correction,24,P95,-9.124562672612235
+nbeats,unadjusted,168,nMAE,-11.840465998121353
+nbeats,unadjusted,168,nRMSE,-11.62075947656117
+nbeats,unadjusted,168,MAPE,-9.51415469997129
+nbeats,unadjusted,168,sMAPE,-11.426003664120653
+nbeats,unadjusted,168,WAPE,-11.82876708135312
+nbeats,unadjusted,168,MASE,-12.103126884943693
+nbeats,unadjusted,168,PeakAPE,-15.13518183009095
+nbeats,unadjusted,168,P95,-11.145914458842011
+patchtst,adjusted + correction,1,nMAE,-15.700441486019512
+patchtst,adjusted + correction,1,nRMSE,-14.071054895752678
+patchtst,adjusted + correction,1,MAPE,-17.612851764169946
+patchtst,adjusted + correction,1,sMAPE,-15.775522588570812
+patchtst,adjusted + correction,1,WAPE,-15.636351462897158
+patchtst,adjusted + correction,1,MASE,-16.100543737571893
+patchtst,adjusted + correction,1,PeakAPE,-8.561743761343777
+patchtst,adjusted + correction,1,P95,-14.023150083550483
+patchtst,unadjusted + correction,24,nMAE,-10.27392061297341
+patchtst,unadjusted + correction,24,nRMSE,-10.583725037999535
+patchtst,unadjusted + correction,24,MAPE,-10.395469347323438
+patchtst,unadjusted + correction,24,sMAPE,-10.20374584327184
+patchtst,unadjusted + correction,24,WAPE,-10.275403054243682
+patchtst,unadjusted + correction,24,MASE,-10.686879145732597
+patchtst,unadjusted + correction,24,PeakAPE,-9.480233918843838
+patchtst,unadjusted + correction,24,P95,-10.060031087730836
+patchtst,unadjusted,168,nMAE,-12.105920930074843
+patchtst,unadjusted,168,nRMSE,-11.875119954921908
+patchtst,unadjusted,168,MAPE,-9.514599401282808
+patchtst,unadjusted,168,sMAPE,-11.779865979345017
+patchtst,unadjusted,168,WAPE,-12.09143328272777
+patchtst,unadjusted,168,MASE,-12.593403539775949
+patchtst,unadjusted,168,PeakAPE,-15.440658117535222
+patchtst,unadjusted,168,P95,-11.735103287616667
+rule_agent,as saved + correction,1,nMAE,-11.797279593361875
+rule_agent,as saved + correction,1,nRMSE,-10.172951806035247
+rule_agent,as saved + correction,1,MAPE,-13.649674482749363
+rule_agent,as saved + correction,1,sMAPE,-12.341661143853921
+rule_agent,as saved + correction,1,WAPE,-11.800987218055726
+rule_agent,as saved + correction,1,MASE,-11.57646583890173
+rule_agent,as saved + correction,1,PeakAPE,-10.086392370478825
+rule_agent,as saved + correction,1,P95,-10.019447826765937
+rule_agent,as saved,24,nMAE,-16.844822791125146
+rule_agent,as saved,24,nRMSE,-15.546916130904698
+rule_agent,as saved,24,MAPE,-16.91862085111484
+rule_agent,as saved,24,sMAPE,-17.461449890699
+rule_agent,as saved,24,WAPE,-16.977369669673802
+rule_agent,as saved,24,MASE,-16.4304787004263
+rule_agent,as saved,24,PeakAPE,-16.83084325656683
+rule_agent,as saved,24,P95,-15.440768949796835
+rule_agent,as saved + correction,168,nMAE,-20.134708143547307
+rule_agent,as saved + correction,168,nRMSE,-18.10960176140618
+rule_agent,as saved + correction,168,MAPE,-20.260485462802748
+rule_agent,as saved + correction,168,sMAPE,-20.179053463864527
+rule_agent,as saved + correction,168,WAPE,-20.27642352240968
+rule_agent,as saved + correction,168,MASE,-19.673467820835512
+rule_agent,as saved + correction,168,PeakAPE,-19.410433862716857
+rule_agent,as saved + correction,168,P95,-17.350384694407516
+nv_week,unadjusted + correction,1,nMAE,-34.95744656949296
+nv_week,unadjusted + correction,1,nRMSE,-37.06089494550089
+nv_week,unadjusted + correction,1,MAPE,-39.754138542839534
+nv_week,unadjusted + correction,1,sMAPE,-34.67365559498422
+nv_week,unadjusted + correction,1,WAPE,-34.942435155708004
+nv_week,unadjusted + correction,1,MASE,-34.45451073282416
+nv_week,unadjusted + correction,1,PeakAPE,-44.233494934011
+nv_week,unadjusted + correction,1,P95,-37.390114015290344
+nv_week,unadjusted + correction,24,nMAE,-28.916383781114497
+nv_week,unadjusted + correction,24,nRMSE,-29.835286547668083
+nv_week,unadjusted + correction,24,MAPE,-27.041561850021033
+nv_week,unadjusted + correction,24,sMAPE,-28.464674824826584
+nv_week,unadjusted + correction,24,WAPE,-28.890637239812598
+nv_week,unadjusted + correction,24,MASE,-28.84292887309773
+nv_week,unadjusted + correction,24,PeakAPE,-30.43717256014866
+nv_week,unadjusted + correction,24,P95,-30.83965756876098
+nv_week,unadjusted + correction,168,nMAE,-14.295398539883564
+nv_week,unadjusted + correction,168,nRMSE,-15.427584794609428
+nv_week,unadjusted + correction,168,MAPE,-12.079263180324773
+nv_week,unadjusted + correction,168,sMAPE,-13.892002000630054
+nv_week,unadjusted + correction,168,WAPE,-14.255751794708704
+nv_week,unadjusted + correction,168,MASE,-14.237846539472098
+nv_week,unadjusted + correction,168,PeakAPE,-15.034509815465057
+nv_week,unadjusted + correction,168,P95,-16.344253991486823
+nv_alt,unadjusted + correction,1,nMAE,-34.25750364943356
+nv_alt,unadjusted + correction,1,nRMSE,-37.307565062411484
+nv_alt,unadjusted + correction,1,MAPE,-38.177523456075555
+nv_alt,unadjusted + correction,1,sMAPE,-34.58062657305161
+nv_alt,unadjusted + correction,1,WAPE,-34.228529435219265
+nv_alt,unadjusted + correction,1,MASE,-34.57493231830693
+nv_alt,unadjusted + correction,1,PeakAPE,-35.504411417473726
+nv_alt,unadjusted + correction,1,P95,-37.670437685416616
+nv_alt,unadjusted + correction,24,nMAE,-30.251918168446203
+nv_alt,unadjusted + correction,24,nRMSE,-31.84291559178113
+nv_alt,unadjusted + correction,24,MAPE,-30.201037747344184
+nv_alt,unadjusted + correction,24,sMAPE,-30.499357715397768
+nv_alt,unadjusted + correction,24,WAPE,-30.338683486338912
+nv_alt,unadjusted + correction,24,MASE,-31.81577506811624
+nv_alt,unadjusted + correction,24,PeakAPE,-28.186725831815195
+nv_alt,unadjusted + correction,24,P95,-34.76005071763958
+nv_alt,unadjusted,168,nMAE,-28.13279038364356
+nv_alt,unadjusted,168,nRMSE,-29.1564034284852
+nv_alt,unadjusted,168,MAPE,-23.968893732949425
+nv_alt,unadjusted,168,sMAPE,-27.70810074147204
+nv_alt,unadjusted,168,WAPE,-28.095968093827473
+nv_alt,unadjusted,168,MASE,-28.14840961588313
+nv_alt,unadjusted,168,PeakAPE,-29.839806329542363
+nv_alt,unadjusted,168,P95,-29.669898726285705
+nv_mean4,unadjusted + correction,1,nMAE,-27.029213984769353
+nv_mean4,unadjusted + correction,1,nRMSE,-26.66275041780023
+nv_mean4,unadjusted + correction,1,MAPE,-28.724408855760597
+nv_mean4,unadjusted + correction,1,sMAPE,-26.671179950356105
+nv_mean4,unadjusted + correction,1,WAPE,-26.970107782868435
+nv_mean4,unadjusted + correction,1,MASE,-26.89900629806633
+nv_mean4,unadjusted + correction,1,PeakAPE,-34.58939148207406
+nv_mean4,unadjusted + correction,1,P95,-27.913147087014146
+nv_mean4,unadjusted + correction,24,nMAE,-16.58371751572938
+nv_mean4,unadjusted + correction,24,nRMSE,-16.814784510323378
+nv_mean4,unadjusted + correction,24,MAPE,-15.271935259313707
+nv_mean4,unadjusted + correction,24,sMAPE,-16.48627707742376
+nv_mean4,unadjusted + correction,24,WAPE,-16.59556543519728
+nv_mean4,unadjusted + correction,24,MASE,-16.71990285296229
+nv_mean4,unadjusted + correction,24,PeakAPE,-17.493936363198447
+nv_mean4,unadjusted + correction,24,P95,-17.220083112048666
+nv_mean4,unadjusted + correction,168,nMAE,-14.609915650329375
+nv_mean4,unadjusted + correction,168,nRMSE,-15.253514882115471
+nv_mean4,unadjusted + correction,168,MAPE,-13.563007121652149
+nv_mean4,unadjusted + correction,168,sMAPE,-13.912890741727523
+nv_mean4,unadjusted + correction,168,WAPE,-14.526283140992335
+nv_mean4,unadjusted + correction,168,MASE,-14.572195768392216
+nv_mean4,unadjusted + correction,168,PeakAPE,-16.489324223483504
+nv_mean4,unadjusted + correction,168,P95,-15.270513865872015
+nv_med4,unadjusted + correction,1,nMAE,-29.876938335557803
+nv_med4,unadjusted + correction,1,nRMSE,-29.583099979331994
+nv_med4,unadjusted + correction,1,MAPE,-33.01519700425594
+nv_med4,unadjusted + correction,1,sMAPE,-29.338692935696486
+nv_med4,unadjusted + correction,1,WAPE,-29.804924200270833
+nv_med4,unadjusted + correction,1,MASE,-29.741852346971022
+nv_med4,unadjusted + correction,1,PeakAPE,-37.763130204578665
+nv_med4,unadjusted + correction,1,P95,-31.2165701419716
+nv_med4,unadjusted + correction,24,nMAE,-17.68136775213587
+nv_med4,unadjusted + correction,24,nRMSE,-18.210747948567906
+nv_med4,unadjusted + correction,24,MAPE,-16.7676959774139
+nv_med4,unadjusted + correction,24,sMAPE,-17.580530233609338
+nv_med4,unadjusted + correction,24,WAPE,-17.667798942753908
+nv_med4,unadjusted + correction,24,MASE,-17.721164115122633
+nv_med4,unadjusted + correction,24,PeakAPE,-18.619199312109348
+nv_med4,unadjusted + correction,24,P95,-19.124722613962863
+nv_med4,unadjusted + correction,168,nMAE,-15.04941393321647
+nv_med4,unadjusted + correction,168,nRMSE,-16.090384624562294
+nv_med4,unadjusted + correction,168,MAPE,-14.075128819362092
+nv_med4,unadjusted + correction,168,sMAPE,-14.327283041909379
+nv_med4,unadjusted + correction,168,WAPE,-14.951618283699696
+nv_med4,unadjusted + correction,168,MASE,-15.024736011929395
+nv_med4,unadjusted + correction,168,PeakAPE,-17.039991680823363
+nv_med4,unadjusted + correction,168,P95,-16.53728038999326
+nv_adj,unadjusted + correction,1,nMAE,-34.602164320450555
+nv_adj,unadjusted + correction,1,nRMSE,-34.835768803359166
+nv_adj,unadjusted + correction,1,MAPE,-38.46394607277017
+nv_adj,unadjusted + correction,1,sMAPE,-34.64070137532273
+nv_adj,unadjusted + correction,1,WAPE,-34.580426629560804
+nv_adj,unadjusted + correction,1,MASE,-34.4211987259141
+nv_adj,unadjusted + correction,1,PeakAPE,-43.54740768861197
+nv_adj,unadjusted + correction,1,P95,-35.91144560140693
+nv_adj,unadjusted + correction,24,nMAE,-38.506738424008766
+nv_adj,unadjusted + correction,24,nRMSE,-36.72838346038333
+nv_adj,unadjusted + correction,24,MAPE,-36.342044061277456
+nv_adj,unadjusted + correction,24,sMAPE,-38.86591278349712
+nv_adj,unadjusted + correction,24,WAPE,-38.514019587370626
+nv_adj,unadjusted + correction,24,MASE,-38.428421701660355
+nv_adj,unadjusted + correction,24,PeakAPE,-37.59532667330995
+nv_adj,unadjusted + correction,24,P95,-36.31958563145582
+nv_adj,unadjusted + correction,168,nMAE,-35.33418432536462
+nv_adj,unadjusted + correction,168,nRMSE,-33.17812209873685
+nv_adj,unadjusted + correction,168,MAPE,-32.08412756267729
+nv_adj,unadjusted + correction,168,sMAPE,-35.26541076541454
+nv_adj,unadjusted + correction,168,WAPE,-35.28500228784412
+nv_adj,unadjusted + correction,168,MASE,-35.27869233434566
+nv_adj,unadjusted + correction,168,PeakAPE,-34.18776436793085
+nv_adj,unadjusted + correction,168,P95,-32.25194173429917
+nv_holiday,unadjusted + correction,1,nMAE,-34.38073774008183
+nv_holiday,unadjusted + correction,1,nRMSE,-36.957409215513294
+nv_holiday,unadjusted + correction,1,MAPE,-39.237949753946324
+nv_holiday,unadjusted + correction,1,sMAPE,-34.12842306893693
+nv_holiday,unadjusted + correction,1,WAPE,-34.35761707755609
+nv_holiday,unadjusted + correction,1,MASE,-33.93116187032928
+nv_holiday,unadjusted + correction,1,PeakAPE,-43.812117412109984
+nv_holiday,unadjusted + correction,1,P95,-36.48043879073496
+nv_holiday,unadjusted + correction,24,nMAE,-28.812394485937997
+nv_holiday,unadjusted + correction,24,nRMSE,-28.758861199408013
+nv_holiday,unadjusted + correction,24,MAPE,-27.218867877528453
+nv_holiday,unadjusted + correction,24,sMAPE,-28.438137715931234
+nv_holiday,unadjusted + correction,24,WAPE,-28.754174012336932
+nv_holiday,unadjusted + correction,24,MASE,-28.575820629734284
+nv_holiday,unadjusted + correction,24,PeakAPE,-30.013969530079276
+nv_holiday,unadjusted + correction,24,P95,-30.49649375463205
+nv_holiday,unadjusted + correction,168,nMAE,-13.350235660534027
+nv_holiday,unadjusted + correction,168,nRMSE,-14.136936760833551
+nv_holiday,unadjusted + correction,168,MAPE,-11.493863748183863
+nv_holiday,unadjusted + correction,168,sMAPE,-13.102752806736017
+nv_holiday,unadjusted + correction,168,WAPE,-13.310270828380165
+nv_holiday,unadjusted + correction,168,MASE,-13.128220773033073
+nv_holiday,unadjusted + correction,168,PeakAPE,-14.078452843035604
+nv_holiday,unadjusted + correction,168,P95,-14.910580675802299

@@ -1,0 +1,17 @@
+test,design,agents_per_lead,vs_current,h1,h24,h168,targets,misses
+test1,"A current: horizon+correction+2 ridge+supervisor, messages",5,0.0,0.0,0.0,0.0,14,ML-Poly 168h +0.40
+test1,"B horizon+correction+supervisor, no messages",3,0.16590456102862916,-0.09317185783399573,0.15619746636266196,0.4353860219172834,12,ML-Poly 168h +0.83; ML-Poly+res 24h +0.14; ML-Poly/hour 168h +0.40
+test1,"C horizon+correction, no messages",2,0.41360548826390175,0.3487789013601583,0.04045826835752386,0.8532549562268343,11,ML-Poly 168h +1.25; ML-Poly+res 24h +0.02; ML-Poly+res 168h +0.10; ML-Poly/hour 168h +0.82
+test1,"D horizon only, no messages",1,2.2532551438433135,7.206885198432378,0.17747771867646644,-0.45059790636530206,13,ML-Poly+res 1h +4.49; ML-Poly+res 24h +0.16
+test2,"A current: horizon+correction+2 ridge+supervisor, messages",5,0.0,0.0,0.0,0.0,15,
+test2,"B horizon+correction+supervisor, no messages",3,0.4701035548619448,0.027740781308516205,0.6873971493060127,0.6966390955361446,11,ML-Poly 24h +0.33; ML-Poly 168h +0.51; ML-Poly/hour 24h +0.04; ML-Poly/hour 168h +0.27
+test2,"C horizon+correction, no messages",2,1.0446911435358697,0.4232461319737757,0.8507805448286998,1.8654675335125992,10,ML-Poly 24h +0.49; ML-Poly 168h +1.68; ML-Poly+res 24h +0.15; ML-Poly/hour 24h +0.20; ML-Poly/hour 168h +1.44
+test2,"D horizon only, no messages",1,2.3975101262441845,6.569729036387839,0.5921174084325687,0.15447949331475197,13,ML-Poly 24h +0.23; ML-Poly+res 1h +4.19
+test3,"A current: horizon+correction+2 ridge+supervisor, messages",5,0.0,0.0,0.0,0.0,13,ML-Poly/hour 168h +0.18; LightGBM 168h +0.12
+test3,"B horizon+correction+supervisor, no messages",3,0.35046535464340334,-0.17211682728540678,0.40846714493636416,0.8175114271214756,11,ML-Poly 168h +0.70; ML-Poly/hour 24h +0.14; ML-Poly/hour 168h +1.00; LightGBM 168h +0.94
+test3,"C horizon+correction, no messages",2,0.8598753463578079,0.40861478186822175,0.7312824082274183,1.4424997493949876,8,ML-Poly 24h +0.26; ML-Poly 168h +1.33; ML-Poly+res 24h +0.02; ML-Poly+res 168h +0.18; ML-Poly/hour 24h +0.46; ML-Poly/hour 168h +1.63; LightGBM 168h +1.57
+test3,"D horizon only, no messages",1,2.8859017268147547,8.237487622358142,0.4422534008519774,0.17825310737573652,10,ML-Poly 168h +0.06; ML-Poly+res 1h +5.29; ML-Poly/hour 24h +0.17; ML-Poly/hour 168h +0.36; LightGBM 168h +0.30
+test4,"A current: horizon+correction+2 ridge+supervisor, messages",5,0.0,0.0,0.0,0.0,15,
+test4,"B horizon+correction+supervisor, no messages",3,0.4822812060384152,0.02133332719500558,0.38305353020287036,1.04513686494363,14,ML-Poly/hour 168h +0.44
+test4,"C horizon+correction, no messages",2,0.594932868477116,0.14149383338619703,0.7100373553958983,0.9349315419270754,14,ML-Poly/hour 168h +0.33
+test4,"D horizon only, no messages",1,1.5432329649958998,3.364974249880026,0.6100747673397633,0.6788130844688656,13,ML-Poly+res 1h +1.39; ML-Poly/hour 168h +0.07

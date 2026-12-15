@@ -1,0 +1,241 @@
+{
+  "status": "Sources prepared and verified; no forecasts scored",
+  "development_only": false,
+  "external_use_provenance_resolved": true,
+  "selection_sha256": "f19ce823de3076612fe98f64bd0f7cef094f7f34783f21fd18c4c62c27f8ea06",
+  "seeds": [
+    7,
+    11,
+    23,
+    42,
+    101
+  ],
+  "files": {
+    "AUS": [
+      "final_confirmation/aemo_completed_hours.tsf",
+      5
+    ],
+    "UCI": [
+      "final_confirmation/uci_completed_hours.tsf",
+      6
+    ],
+    "EUR": [
+      "final_confirmation/europe_completed_hours.tsf",
+      6
+    ]
+  },
+  "periods": [
+    {
+      "name": "p1",
+      "origin": "",
+      "records": "results/v20_confirmation/p1",
+      "refit_set": "confirmation_p1",
+      "windows": {
+        "AUS": {
+          "end": "2025-04-05 00:00:00",
+          "test_start": "2025-01-05 00:00:00",
+          "calib_start": "2024-10-07 00:00:00",
+          "n_hours": 22920
+        },
+        "UCI": {
+          "end": "2014-04-05 00:00:00",
+          "test_start": "2014-01-05 00:00:00",
+          "calib_start": "2013-10-07 00:00:00",
+          "n_hours": 22920
+        },
+        "EUR": {
+          "end": "2019-04-05 00:00:00",
+          "test_start": "2019-01-05 00:00:00",
+          "calib_start": "2018-10-07 00:00:00",
+          "n_hours": 22920
+        }
+      }
+    },
+    {
+      "name": "p2",
+      "origin": "",
+      "records": "results/v20_confirmation/p2",
+      "refit_set": "confirmation_p2",
+      "windows": {
+        "AUS": {
+          "end": "2025-07-04 00:00:00",
+          "test_start": "2025-04-05 00:00:00",
+          "calib_start": "2025-01-05 00:00:00",
+          "n_hours": 22920
+        },
+        "UCI": {
+          "end": "2014-07-04 00:00:00",
+          "test_start": "2014-04-05 00:00:00",
+          "calib_start": "2014-01-05 00:00:00",
+          "n_hours": 22920
+        },
+        "EUR": {
+          "end": "2019-07-04 00:00:00",
+          "test_start": "2019-04-05 00:00:00",
+          "calib_start": "2019-01-05 00:00:00",
+          "n_hours": 22920
+        }
+      }
+    },
+    {
+      "name": "p3",
+      "origin": "",
+      "records": "results/v20_confirmation/p3",
+      "refit_set": "confirmation_p3",
+      "windows": {
+        "AUS": {
+          "end": "2025-10-02 00:00:00",
+          "test_start": "2025-07-04 00:00:00",
+          "calib_start": "2025-04-05 00:00:00",
+          "n_hours": 22920
+        },
+        "UCI": {
+          "end": "2014-10-02 00:00:00",
+          "test_start": "2014-07-04 00:00:00",
+          "calib_start": "2014-04-05 00:00:00",
+          "n_hours": 22920
+        },
+        "EUR": {
+          "end": "2019-10-02 00:00:00",
+          "test_start": "2019-07-04 00:00:00",
+          "calib_start": "2019-04-05 00:00:00",
+          "n_hours": 22920
+        }
+      }
+    },
+    {
+      "name": "p4",
+      "origin": "",
+      "records": "results/v20_confirmation/p4",
+      "refit_set": "confirmation_p4",
+      "windows": {
+        "AUS": {
+          "end": "2025-12-31 00:00:00",
+          "test_start": "2025-10-02 00:00:00",
+          "calib_start": "2025-07-04 00:00:00",
+          "n_hours": 22920
+        },
+        "UCI": {
+          "end": "2014-12-31 00:00:00",
+          "test_start": "2014-10-02 00:00:00",
+          "calib_start": "2014-07-04 00:00:00",
+          "n_hours": 22920
+        },
+        "EUR": {
+          "end": "2019-12-31 00:00:00",
+          "test_start": "2019-10-02 00:00:00",
+          "calib_start": "2019-07-04 00:00:00",
+          "n_hours": 22920
+        }
+      }
+    }
+  ],
+  "refit_root": "results/v10_refit_lgbm",
+  "treecap_root": "results/v11_treecap",
+  "global_root": "results/v14_week_models",
+  "local_root": "results/v15_local_week",
+  "source_audit": {
+    "EUR": {
+      "file": "final_confirmation\\europe_completed_hours.tsf",
+      "sha256": "98a5e7671191a4aabdb15b5d05db217a840c731cf7dd6a7a54f2cebf0d79be19",
+      "rows": 29401,
+      "first_completed_hour": "2016-08-23 00:00:00",
+      "last_completed_hour": "2019-12-31 00:00:00",
+      "series": [
+        "BG",
+        "CZ",
+        "ME",
+        "NL",
+        "RO",
+        "RS"
+      ],
+      "missing_target_hours": 0,
+      "input_hours_filled": {
+        "BG": 62,
+        "CZ": 107,
+        "ME": 24,
+        "NL": 0,
+        "RO": 5,
+        "RS": 12
+      },
+      "loader_roundtrip_max_difference": {
+        "BG": 0.0,
+        "CZ": 0.0,
+        "ME": 0.0,
+        "NL": 0.0,
+        "RO": 0.0,
+        "RS": 0.0
+      }
+    },
+    "UCI": {
+      "file": "final_confirmation\\uci_completed_hours.tsf",
+      "sha256": "55efb45ead8bc2541886c0d3a21ae2ab8af20eeda32ee4e57f98dba04e376d11",
+      "rows": 29401,
+      "first_completed_hour": "2011-08-24 00:00:00",
+      "last_completed_hour": "2014-12-31 00:00:00",
+      "series": [
+        "MT_204",
+        "MT_214",
+        "MT_234",
+        "MT_270",
+        "MT_278",
+        "MT_302"
+      ],
+      "missing_target_hours": 0,
+      "input_hours_filled": {
+        "MT_204": 0,
+        "MT_214": 0,
+        "MT_234": 0,
+        "MT_270": 0,
+        "MT_278": 0,
+        "MT_302": 0
+      },
+      "loader_roundtrip_max_difference": {
+        "MT_204": 4.927642294205725e-09,
+        "MT_214": 4.990056368114892e-09,
+        "MT_234": 4.994532787350181e-09,
+        "MT_270": 4.997453117994155e-09,
+        "MT_278": 4.996493885300879e-09,
+        "MT_302": 4.9922448397410335e-09
+      }
+    },
+    "AUS": {
+      "file": "final_confirmation\\aemo_completed_hours.tsf",
+      "sha256": "3e31b2a1ace50653fd596b38b58f95b643a1a80e5a96d1557caaaf10825705ca",
+      "rows": 29401,
+      "first_completed_hour": "2022-08-24 00:00:00",
+      "last_completed_hour": "2025-12-31 00:00:00",
+      "series": [
+        "T1_NSW",
+        "T2_VIC",
+        "T3_QUN",
+        "T4_SA",
+        "T5_TAS"
+      ],
+      "missing_target_hours": 0,
+      "input_hours_filled": {
+        "T1_NSW": 0,
+        "T2_VIC": 0,
+        "T3_QUN": 0,
+        "T4_SA": 0,
+        "T5_TAS": 0
+      },
+      "loader_roundtrip_max_difference": {
+        "T1_NSW": 3.334207576699555e-09,
+        "T2_VIC": 3.334207576699555e-09,
+        "T3_QUN": 3.334207576699555e-09,
+        "T4_SA": 3.3337528293486685e-09,
+        "T5_TAS": 3.3335254556732252e-09
+      }
+    }
+  },
+  "forecasts_scored": false,
+  "point_source_hashes": {
+    "experiments/agentload_horizon_specialists.py": "93913be8b8fdadb57198985d917c379f1d8eef6046fa04928fe7e1b05a3eb101",
+    "experiments/agentload_week_specialist.py": "4a1ab92a176b1c3e4ecaf5494554ee37f7ef21ab53b7cee45206d91c8029e10c",
+    "experiments/residual_pilot.py": "17ea3d3d40cacc30be61bdf9fb6fce8cbb7468c7d46c0392564e6e8c8bb79baf",
+    "experiments/week_models.py": "94407513380ee1a9fab53fda21af36deef29c1b4f3c6c6130cf52512fe5aea42",
+    "experiments/local_week_models.py": "002c1bc1b4fe62a627a957f21329e57c89858a46bb12457d35d0442dbfb4debd",
+    "results/v19_horizon_specialists/DEVELOPMENT_RULE.md": "ac0f4db39e73db1478484fbabcc49a8b169f64c974b7e5ce4228410d8b23c8fc"
+  }
+}

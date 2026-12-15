@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "key": [
+    "EUR",
+    24,
+    "p1",
+    7
+  ],
+  "day_entry_point_max_difference": 2.220446049250313e-16,
+  "earlier_day_forecast_change_after_future_label_perturbation": 0.0,
+  "original_1h_equal": true,
+  "week_entry_point_check": "results/v17_week_half/entry_point_check.json",
+  "scope": "EUR earlier test-4 period, seed 7; future expert inputs held fixed"
+}

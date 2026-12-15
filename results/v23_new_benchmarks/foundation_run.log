@@ -1,0 +1,229 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+HOT before chronos2 p1_AUS: cpu 98.1 C, gpu 74.0 C; waiting
+COOL again: cpu 90.1 C, gpu 71.0 C
+HOT before chronos2 p1_AUS: cpu 100.1 C, gpu 78.0 C; waiting
+COOL again: cpu 90.1 C, gpu 68.0 C
+HOT before chronos2 p1_AUS: cpu 99.1 C, gpu 76.0 C; waiting
+COOL again: cpu 85.1 C, gpu 68.0 C
+HOT before chronos2 p1_AUS: cpu 100.1 C, gpu 75.0 C; waiting
+COOL again: cpu 93.1 C, gpu 73.0 C
+HOT before chronos2 p1_AUS: cpu 100.1 C, gpu 77.0 C; waiting
+COOL again: cpu 84.1 C, gpu 72.0 C
+HOT before chronos2 p1_AUS: cpu 97.1 C, gpu 84.0 C; waiting
+COOL again: cpu 79.1 C, gpu 66.0 C
+HOT before chronos2 p1_AUS: cpu 99.1 C, gpu 81.0 C; waiting
+COOL again: cpu 86.1 C, gpu 74.0 C
+HOT before chronos2 p1_AUS: cpu 98.1 C, gpu 84.0 C; waiting
+COOL again: cpu 88.1 C, gpu 72.0 C
+p1_AUS: 21600 windows in 433 s
+HOT before chronos2 p1_UCI: cpu 99.1 C, gpu 79.0 C; waiting
+COOL again: cpu 74.1 C, gpu 63.0 C
+HOT before chronos2 p1_UCI: cpu 98.1 C, gpu 83.0 C; waiting
+COOL again: cpu 74.1 C, gpu 63.0 C
+HOT before chronos2 p1_UCI: cpu 96.1 C, gpu 83.0 C; waiting
+COOL again: cpu 74.1 C, gpu 62.0 C
+HOT before chronos2 p1_UCI: cpu 97.1 C, gpu 84.0 C; waiting
+COOL again: cpu 76.1 C, gpu 62.0 C
+p1_UCI: 25920 windows in 309 s
+HOT before chronos2 p1_EUR: cpu 99.1 C, gpu 84.0 C; waiting
+COOL again: cpu 74.1 C, gpu 61.0 C
+HOT before chronos2 p1_EUR: cpu 98.1 C, gpu 84.0 C; waiting
+COOL again: cpu 77.1 C, gpu 66.0 C
+HOT before chronos2 p1_EUR: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 94.1 C, gpu 65.0 C
+p1_EUR: 25920 windows in 224 s
+HOT before chronos2 p2_AUS: cpu 98.1 C, gpu 83.0 C; waiting
+COOL again: cpu 75.1 C, gpu 62.0 C
+HOT before chronos2 p2_AUS: cpu 99.1 C, gpu 85.0 C; waiting
+COOL again: cpu 82.1 C, gpu 62.0 C
+HOT before chronos2 p2_AUS: cpu 100.1 C, gpu 82.0 C; waiting
+COOL again: cpu 73.1 C, gpu 61.0 C
+p2_AUS: 21600 windows in 199 s
+HOT before chronos2 p2_UCI: cpu 100.1 C, gpu 82.0 C; waiting
+COOL again: cpu 84.1 C, gpu 61.0 C
+HOT before chronos2 p2_UCI: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 80.1 C, gpu 65.0 C
+HOT before chronos2 p2_UCI: cpu 98.1 C, gpu 83.0 C; waiting
+COOL again: cpu 78.1 C, gpu 64.0 C
+HOT before chronos2 p2_UCI: cpu 98.1 C, gpu 83.0 C; waiting
+COOL again: cpu 76.1 C, gpu 64.0 C
+p2_UCI: 25920 windows in 215 s
+HOT before chronos2 p2_EUR: cpu 99.1 C, gpu 71.0 C; waiting
+COOL again: cpu 79.1 C, gpu 63.0 C
+HOT before chronos2 p2_EUR: cpu 98.1 C, gpu 84.0 C; waiting
+COOL again: cpu 85.1 C, gpu 64.0 C
+HOT before chronos2 p2_EUR: cpu 98.1 C, gpu 83.0 C; waiting
+COOL again: cpu 83.1 C, gpu 69.0 C
+HOT before chronos2 p2_EUR: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 86.1 C, gpu 62.0 C
+HOT before chronos2 p2_EUR: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 82.1 C, gpu 72.0 C
+p2_EUR: 25920 windows in 255 s
+HOT before chronos2 p3_AUS: cpu 98.1 C, gpu 84.0 C; waiting
+COOL again: cpu 80.1 C, gpu 64.0 C
+HOT before chronos2 p3_AUS: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 74.1 C, gpu 64.0 C
+HOT before chronos2 p3_AUS: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 72.1 C, gpu 60.0 C
+p3_AUS: 21600 windows in 206 s
+HOT before chronos2 p3_UCI: cpu 99.1 C, gpu 69.0 C; waiting
+COOL again: cpu 83.1 C, gpu 73.0 C
+HOT before chronos2 p3_UCI: cpu 99.1 C, gpu 84.0 C; waiting
+COOL again: cpu 78.1 C, gpu 62.0 C
+HOT before chronos2 p3_UCI: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 80.1 C, gpu 73.0 C
+HOT before chronos2 p3_UCI: cpu 98.1 C, gpu 84.0 C; waiting
+COOL again: cpu 73.1 C, gpu 61.0 C
+p3_UCI: 25920 windows in 249 s
+HOT before chronos2 p3_EUR: cpu 98.1 C, gpu 85.0 C; waiting
+COOL again: cpu 85.1 C, gpu 63.0 C
+HOT before chronos2 p3_EUR: cpu 99.1 C, gpu 83.0 C; waiting
+COOL again: cpu 75.1 C, gpu 61.0 C
+HOT before chronos2 p3_EUR: cpu 96.1 C, gpu 83.0 C; waiting
+COOL again: cpu 82.1 C, gpu 75.0 C
+p3_EUR: 25920 windows in 186 s
+HOT before chronos2 p4_AUS: cpu 100.1 C, gpu 83.0 C; waiting
+COOL again: cpu 76.1 C, gpu 64.0 C
+HOT before chronos2 p4_AUS: cpu 97.1 C, gpu 84.0 C; waiting
+COOL again: cpu 80.1 C, gpu 64.0 C
+HOT before chronos2 p4_AUS: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 76.1 C, gpu 66.0 C
+HOT before chronos2 p4_AUS: cpu 99.1 C, gpu 79.0 C; waiting
+COOL again: cpu 80.1 C, gpu 70.0 C
+p4_AUS: 21600 windows in 230 s
+HOT before chronos2 p4_UCI: cpu 99.1 C, gpu 83.0 C; waiting
+COOL again: cpu 88.1 C, gpu 72.0 C
+HOT before chronos2 p4_UCI: cpu 99.1 C, gpu 84.0 C; waiting
+COOL again: cpu 83.1 C, gpu 63.0 C
+HOT before chronos2 p4_UCI: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 74.1 C, gpu 62.0 C
+HOT before chronos2 p4_UCI: cpu 96.1 C, gpu 83.0 C; waiting
+COOL again: cpu 78.1 C, gpu 72.0 C
+p4_UCI: 25920 windows in 219 s
+HOT before chronos2 p4_EUR: cpu 97.1 C, gpu 83.0 C; waiting
+COOL again: cpu 74.1 C, gpu 61.0 C
+HOT before chronos2 p4_EUR: cpu 99.1 C, gpu 84.0 C; waiting
+COOL again: cpu 79.1 C, gpu 66.0 C
+HOT before chronos2 p4_EUR: cpu 96.1 C, gpu 83.0 C; waiting
+COOL again: cpu 81.1 C, gpu 66.0 C
+HOT before chronos2 p4_EUR: cpu 96.1 C, gpu 83.0 C; waiting
+COOL again: cpu 77.1 C, gpu 65.0 C
+p4_EUR: 25920 windows in 223 s
+chronos2 FINISHED
+HOT before timesfm p1_AUS: cpu 92.1 C, gpu 83.0 C; waiting
+COOL again: cpu 72.1 C, gpu 60.0 C
+HOT before timesfm p1_AUS: cpu 94.1 C, gpu 83.0 C; waiting
+COOL again: cpu 75.1 C, gpu 62.0 C
+HOT before timesfm p1_AUS: cpu 93.1 C, gpu 83.0 C; waiting
+COOL again: cpu 72.1 C, gpu 60.0 C
+p1_AUS: 21600 windows in 266 s
+HOT before timesfm p1_UCI: cpu 92.1 C, gpu 83.0 C; waiting
+COOL again: cpu 76.1 C, gpu 63.0 C
+HOT before timesfm p1_UCI: cpu 94.1 C, gpu 84.0 C; waiting
+COOL again: cpu 80.1 C, gpu 64.0 C
+HOT before timesfm p1_UCI: cpu 93.1 C, gpu 84.0 C; waiting
+COOL again: cpu 78.1 C, gpu 62.0 C
+HOT before timesfm p1_UCI: cpu 100.1 C, gpu 84.0 C; waiting
+COOL again: cpu 80.1 C, gpu 73.0 C
+HOT before timesfm p1_UCI: cpu 92.1 C, gpu 84.0 C; waiting
+COOL again: cpu 80.1 C, gpu 63.0 C
+p1_UCI: 25920 windows in 394 s
+HOT before timesfm p1_EUR: cpu 95.1 C, gpu 84.0 C; waiting
+COOL again: cpu 78.1 C, gpu 63.0 C
+HOT before timesfm p1_EUR: cpu 95.1 C, gpu 87.0 C; waiting
+COOL again: cpu 79.1 C, gpu 62.0 C
+HOT before timesfm p1_EUR: cpu 92.1 C, gpu 84.0 C; waiting
+COOL again: cpu 75.1 C, gpu 64.0 C
+HOT before timesfm p1_EUR: cpu 91.1 C, gpu 83.0 C; waiting
+COOL again: cpu 74.1 C, gpu 62.0 C
+HOT before timesfm p1_EUR: cpu 92.1 C, gpu 85.0 C; waiting
+COOL again: cpu 74.1 C, gpu 62.0 C
+p1_EUR: 25920 windows in 401 s
+HOT before timesfm p2_AUS: cpu 92.1 C, gpu 83.0 C; waiting
+COOL again: cpu 75.1 C, gpu 61.0 C
+HOT before timesfm p2_AUS: cpu 96.1 C, gpu 84.0 C; waiting
+COOL again: cpu 81.1 C, gpu 70.0 C
+HOT before timesfm p2_AUS: cpu 99.1 C, gpu 74.0 C; waiting
+COOL again: cpu 75.1 C, gpu 61.0 C
+HOT before timesfm p2_AUS: cpu 94.1 C, gpu 83.0 C; waiting
+COOL again: cpu 80.1 C, gpu 70.0 C
+p2_AUS: 21600 windows in 329 s
+HOT before timesfm p2_UCI: cpu 98.1 C, gpu 83.0 C; waiting
+COOL again: cpu 77.1 C, gpu 64.0 C
+HOT before timesfm p2_UCI: cpu 99.1 C, gpu 86.0 C; waiting
+COOL again: cpu 79.1 C, gpu 62.0 C
+HOT before timesfm p2_UCI: cpu 100.1 C, gpu 84.0 C; waiting
+COOL again: cpu 81.1 C, gpu 63.0 C
+HOT before timesfm p2_UCI: cpu 92.1 C, gpu 85.0 C; waiting
+COOL again: cpu 80.1 C, gpu 73.0 C
+HOT before timesfm p2_UCI: cpu 93.1 C, gpu 83.0 C; waiting
+COOL again: cpu 87.1 C, gpu 59.0 C
+HOT before timesfm p2_UCI: cpu 93.1 C, gpu 83.0 C; waiting
+COOL again: cpu 73.1 C, gpu 61.0 C
+p2_UCI: 25920 windows in 392 s
+HOT before timesfm p2_EUR: cpu 94.1 C, gpu 84.0 C; waiting
+COOL again: cpu 75.1 C, gpu 61.0 C
+HOT before timesfm p2_EUR: cpu 94.1 C, gpu 83.0 C; waiting
+COOL again: cpu 85.1 C, gpu 72.0 C
+HOT before timesfm p2_EUR: cpu 93.1 C, gpu 83.0 C; waiting
+COOL again: cpu 87.1 C, gpu 66.0 C
+HOT before timesfm p2_EUR: cpu 92.1 C, gpu 83.0 C; waiting
+COOL again: cpu 73.1 C, gpu 61.0 C
+p2_EUR: 25920 windows in 322 s
+HOT before timesfm p3_AUS: cpu 95.1 C, gpu 83.0 C; waiting
+COOL again: cpu 70.1 C, gpu 59.0 C
+HOT before timesfm p3_AUS: cpu 93.1 C, gpu 83.0 C; waiting
+COOL again: cpu 76.1 C, gpu 59.0 C
+HOT before timesfm p3_AUS: cpu 89.1 C, gpu 84.0 C; waiting
+COOL again: cpu 64.1 C, gpu 51.0 C
+HOT before timesfm p3_AUS: cpu 63.1 C, gpu 53.0 C; waiting
+COOL again: cpu 80.1 C, gpu 71.0 C
+p3_AUS: 21600 windows in 2802 s
+HOT before timesfm p3_UCI: cpu 96.1 C, gpu 86.0 C; waiting
+COOL again: cpu 81.1 C, gpu 67.0 C
+HOT before timesfm p3_UCI: cpu 87.1 C, gpu 83.0 C; waiting
+COOL again: cpu 78.1 C, gpu 63.0 C
+HOT before timesfm p3_UCI: cpu 92.1 C, gpu 86.0 C; waiting
+COOL again: cpu 73.1 C, gpu 61.0 C
+HOT before timesfm p3_UCI: cpu 94.1 C, gpu 83.0 C; waiting
+COOL again: cpu 81.1 C, gpu 62.0 C
+HOT before timesfm p3_UCI: cpu 91.1 C, gpu 83.0 C; waiting
+COOL again: cpu 70.1 C, gpu 59.0 C
+p3_UCI: 25920 windows in 399 s
+HOT before timesfm p3_EUR: cpu 91.1 C, gpu 83.0 C; waiting
+COOL again: cpu 80.1 C, gpu 65.0 C
+HOT before timesfm p3_EUR: cpu 95.1 C, gpu 86.0 C; waiting
+COOL again: cpu 91.1 C, gpu 63.0 C
+HOT before timesfm p3_EUR: cpu 96.1 C, gpu 84.0 C; waiting
+COOL again: cpu 91.1 C, gpu 63.0 C
+HOT before timesfm p3_EUR: cpu 95.1 C, gpu 83.0 C; waiting
+COOL again: cpu 81.1 C, gpu 65.0 C
+HOT before timesfm p3_EUR: cpu 93.1 C, gpu 83.0 C; waiting
+COOL again: cpu 81.1 C, gpu 75.0 C
+HOT before timesfm p3_EUR: cpu 93.1 C, gpu 84.0 C; waiting
+COOL again: cpu 77.1 C, gpu 69.0 C
+p3_EUR: 25920 windows in 435 s
+HOT before timesfm p4_AUS: cpu 93.1 C, gpu 84.0 C; waiting
+COOL again: cpu 79.1 C, gpu 64.0 C
+HOT before timesfm p4_AUS: cpu 95.1 C, gpu 86.0 C; waiting
+COOL again: cpu 74.1 C, gpu 65.0 C
+p4_AUS: 21600 windows in 245 s
+HOT before timesfm p4_UCI: cpu 91.1 C, gpu 83.0 C; waiting
+COOL again: cpu 73.1 C, gpu 63.0 C
+HOT before timesfm p4_UCI: cpu 91.1 C, gpu 83.0 C; waiting
+COOL again: cpu 70.1 C, gpu 60.0 C
+HOT before timesfm p4_UCI: cpu 90.1 C, gpu 83.0 C; waiting
+COOL again: cpu 72.1 C, gpu 61.0 C
+HOT before timesfm p4_UCI: cpu 93.1 C, gpu 83.0 C; waiting
+COOL again: cpu 75.1 C, gpu 64.0 C
+p4_UCI: 25920 windows in 343 s
+HOT before timesfm p4_EUR: cpu 93.1 C, gpu 86.0 C; waiting
+COOL again: cpu 72.1 C, gpu 61.0 C
+HOT before timesfm p4_EUR: cpu 90.1 C, gpu 85.0 C; waiting
+COOL again: cpu 78.1 C, gpu 65.0 C
+HOT before timesfm p4_EUR: cpu 81.1 C, gpu 84.0 C; waiting
+COOL again: cpu 74.1 C, gpu 62.0 C
+p4_EUR: 25920 windows in 314 s
+timesfm FINISHED
+exit 0

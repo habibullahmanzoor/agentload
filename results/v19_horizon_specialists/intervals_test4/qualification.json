@@ -1,0 +1,6 @@
+{
+  "development_only": true,
+  "prototype_initialization": "24 h: half original/raw-anchor calibration forecasts; 168 h: original calibration forecasts; matured prototype errors thereafter",
+  "baseline_initialization": "As in the earlier raw-refit comparison",
+  "settings_changed": false
+}

@@ -1,0 +1,49 @@
+{
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": {
+      "version": "1.26.4",
+      "module_path": "<home>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\numpy\\__init__.py"
+    },
+    "pandas": {
+      "version": "2.3.3",
+      "module_path": "<home>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\pandas\\__init__.py"
+    },
+    "sklearn": {
+      "version": "1.7.2",
+      "module_path": "<home>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\sklearn\\__init__.py"
+    },
+    "lightgbm": {
+      "version": "4.6.0",
+      "module_path": "<home>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\lightgbm\\__init__.py"
+    },
+    "torch": {
+      "version": "2.9.1+cu128",
+      "module_path": "<home>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\torch\\__init__.py"
+    },
+    "numba": {
+      "version": "0.66.0",
+      "module_path": "<home>\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\numba\\__init__.py"
+    },
+    "holidays": {
+      "version": "0.107",
+      "module_path": "<project>\\pydeps\\holidays\\__init__.py"
+    }
+  },
+  "workers": 2,
+  "seeds": [
+    7,
+    11,
+    23,
+    42,
+    101
+  ],
+  "horizons": [
+    1,
+    24,
+    168
+  ],
+  "user_provenance_date": "2026-12-01",
+  "temporary_cpu_limit_record": "power_guard_state.json",
+  "timing_qualification": "AC maximum CPU state changed from 100 to 99 percent during the run to resolve the thermal gate. Model settings and data are unchanged. Case wall times span different resource conditions and cannot support an isolated efficiency comparison."
+}

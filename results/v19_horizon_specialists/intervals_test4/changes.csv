@@ -1,0 +1,10 @@
+against,horizon,winkler_change_pct
+frozen AgentLoad,1,0.0
+frozen AgentLoad,24,-2.21642025022305
+frozen AgentLoad,168,-5.864722881491701
+"refit, raw",1,-10.31888120041582
+"refit, raw",24,-1.1962196752844045
+"refit, raw",168,0.9008507375424246
+"refit, raw + correction",1,-7.3756536068426914
+"refit, raw + correction",24,-1.3227013177095515
+"refit, raw + correction",168,-0.5972310380669366

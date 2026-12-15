@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "checked_utc": "2026-12-02T08:24:13.362767+00:00",
+  "base_cases": 180,
+  "frozen_sources": 48,
+  "verified_stage_markers": 10,
+  "stage_artifact_hashes_verified": 220,
+  "comparators": 22,
+  "primary_aggregate_comparisons": 66,
+  "all_aggregate_ratios_below_one": true,
+  "raw_candidate_rows": 2138600,
+  "candidate_nmae_recomputed_from_issued_predictions": true,
+  "all_comparison_aggregates_recomputed": true,
+  "reference_nmae_matches_secondary_metric_blocks": true,
+  "unfavorable_source_comparisons": 0,
+  "unfavorable_period_comparisons": 10,
+  "power_guard_restored": true,
+  "auxiliary_processes_finished": true,
+  "limits": [
+    "Aggregate point accuracy only; ten individual block comparisons lose.",
+    "Week interval coverage remains below nominal.",
+    "Historical Bolt training overlap and actual publication delays remain unresolved."
+  ],
+  "power_settings_verified_directly_with_powercfg": {
+    "PROCTHROTTLEMAX": {
+      "ac": 100,
+      "dc": 100
+    },
+    "PROCTHROTTLEMAX1": {
+      "ac": 100,
+      "dc": 100
+    }
+  },
+  "controller_watcher_and_power_guard_exit_codes": {
+    "controller": 0,
+    "watcher": 0,
+    "power_guard": 0
+  },
+  "completion_scope": "Predeclared aggregate nMAE criterion at all three horizons against all 22 benchmarks; no claim of every-period dominance, interval superiority, or guaranteed publication."
+}

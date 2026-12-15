@@ -1,0 +1,34 @@
+{
+  "post_hoc": true,
+  "rule_sha256": "5d6219ad3136866d983abaa3ace0a2863f3549c1b84730af9849a96f6d9ed6f3",
+  "forecasters": 14,
+  "forms": 54,
+  "aggregate_comparisons": 162,
+  "aggregate_wins": 162,
+  "source_comparisons": 486,
+  "source_wins": 486,
+  "block_comparisons": 1944,
+  "block_losses": 0,
+  "dm_cells": 486,
+  "dm_significant_better": 486,
+  "dm_significant_worse": 0,
+  "point_measure_comparisons": 336,
+  "point_measure_wins": 336,
+  "closest": {
+    "1": {
+      "forecaster": "rule_agent",
+      "form": "as saved + correction",
+      "change_pct": -11.797279593361875
+    },
+    "24": {
+      "forecaster": "nbeats",
+      "form": "adjusted + correction",
+      "change_pct": -9.966592870275068
+    },
+    "168": {
+      "forecaster": "ann",
+      "form": "unadjusted",
+      "change_pct": -11.48381545169244
+    }
+  }
+}

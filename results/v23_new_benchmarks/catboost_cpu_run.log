@@ -1,0 +1,136 @@
+catboost p1_AUS   1h: trees {'once': 7706, 'monthly': [7706, 7691, 5304]}, 712 s
+HOT before catboost fit 24: cpu 100.1 C, gpu 64.0 C; waiting
+COOL again: cpu 69.1 C, gpu 59.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 61.0 C; waiting
+COOL again: cpu 85.1 C, gpu 73.0 C
+HOT before catboost fit 24: cpu 100.1 C, gpu 59.0 C; waiting
+COOL again: cpu 73.1 C, gpu 57.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 60.0 C; waiting
+COOL again: cpu 68.1 C, gpu 56.0 C
+catboost p1_AUS  24h: trees {'once': 871, 'monthly': [871, 819, 838]}, 203 s
+HOT before catboost fit 168: cpu 99.1 C, gpu 62.0 C; waiting
+COOL again: cpu 71.1 C, gpu 56.0 C
+HOT before catboost fit 168: cpu 99.1 C, gpu 61.0 C; waiting
+COOL again: cpu 71.1 C, gpu 58.0 C
+HOT before catboost fit 168: cpu 99.1 C, gpu 60.0 C; waiting
+COOL again: cpu 77.1 C, gpu 56.0 C
+catboost p1_AUS 168h: trees {'once': 669, 'monthly': [669, 885, 634]}, 162 s
+HOT before catboost fit 1: cpu 100.1 C, gpu 62.0 C; waiting
+COOL again: cpu 69.1 C, gpu 58.0 C
+HOT before catboost fit 1: cpu 99.1 C, gpu 62.0 C; waiting
+COOL again: cpu 70.1 C, gpu 58.0 C
+HOT before catboost fit 1: cpu 99.1 C, gpu 61.0 C; waiting
+COOL again: cpu 71.1 C, gpu 59.0 C
+catboost p1_UCI   1h: trees {'once': 4739, 'monthly': [4739, 2540, 3387]}, 494 s
+HOT before catboost p1_UCI 24: cpu 100.1 C, gpu 78.0 C; waiting
+COOL again: cpu 71.1 C, gpu 58.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 60.0 C; waiting
+COOL again: cpu 71.1 C, gpu 62.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 61.0 C; waiting
+COOL again: cpu 70.1 C, gpu 57.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 60.0 C; waiting
+COOL again: cpu 69.1 C, gpu 57.0 C
+catboost p1_UCI  24h: trees {'once': 737, 'monthly': [737, 673, 2455]}, 228 s
+HOT before catboost fit 168: cpu 100.1 C, gpu 65.0 C; waiting
+COOL again: cpu 80.1 C, gpu 62.0 C
+HOT before catboost fit 168: cpu 99.1 C, gpu 61.0 C; waiting
+COOL again: cpu 80.1 C, gpu 73.0 C
+catboost p1_UCI 168h: trees {'once': 384, 'monthly': [384, 202, 1168]}, 127 s
+HOT before catboost p1_EUR 1: cpu 100.1 C, gpu 60.0 C; waiting
+COOL again: cpu 86.1 C, gpu 58.0 C
+catboost p1_EUR   1h: trees {'once': 7100, 'monthly': [7100, 9256, 9149]}, 917 s
+catboost p1_EUR  24h: trees {'once': 2997, 'monthly': [2997, 2501, 1886]}, 344 s
+catboost p1_EUR 168h: trees {'once': 1368, 'monthly': [1368, 1069, 1150]}, 165 s
+catboost p2_AUS   1h: trees {'once': 5670, 'monthly': [5670, 7830, 8624]}, 852 s
+HOT before catboost fit 24: cpu 99.1 C, gpu 61.0 C; waiting
+COOL again: cpu 68.1 C, gpu 56.0 C
+catboost p2_AUS  24h: trees {'once': 710, 'monthly': [710, 973, 1421]}, 151 s
+catboost p2_AUS 168h: trees {'once': 571, 'monthly': [571, 647, 1525]}, 98 s
+HOT before catboost fit 1: cpu 99.1 C, gpu 63.0 C; waiting
+COOL again: cpu 67.1 C, gpu 56.0 C
+HOT before catboost fit 1: cpu 100.1 C, gpu 59.0 C; waiting
+COOL again: cpu 66.1 C, gpu 53.0 C
+catboost p2_UCI   1h: trees {'once': 5607, 'monthly': [5607, 6304, 6495]}, 791 s
+HOT before catboost fit 24: cpu 100.1 C, gpu 59.0 C; waiting
+COOL again: cpu 65.1 C, gpu 53.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 62.1 C, gpu 51.0 C
+catboost p2_UCI  24h: trees {'once': 1897, 'monthly': [1897, 2667, 531]}, 239 s
+HOT before catboost fit 168: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 64.1 C, gpu 52.0 C
+catboost p2_UCI 168h: trees {'once': 179, 'monthly': [179, 1468, 176]}, 92 s
+catboost p2_EUR   1h: trees {'once': 9944, 'monthly': [9944, 10000, 7884]}, 1006 s
+HOT before catboost fit 24: cpu 100.1 C, gpu 58.0 C; waiting
+COOL again: cpu 64.1 C, gpu 53.0 C
+HOT before catboost fit 24: cpu 100.1 C, gpu 57.0 C; waiting
+COOL again: cpu 70.1 C, gpu 53.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 57.0 C; waiting
+COOL again: cpu 62.1 C, gpu 52.0 C
+catboost p2_EUR  24h: trees {'once': 2560, 'monthly': [2560, 1136, 1536]}, 275 s
+HOT before catboost fit 168: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 62.1 C, gpu 51.0 C
+catboost p2_EUR 168h: trees {'once': 401, 'monthly': [401, 554, 1349]}, 106 s
+HOT before catboost p3_AUS 1: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 62.1 C, gpu 51.0 C
+catboost p3_AUS   1h: trees {'once': 9289, 'monthly': [9289, 6678, 8929]}, 806 s
+catboost p3_AUS  24h: trees {'once': 1344, 'monthly': [1344, 1319, 797]}, 106 s
+HOT before catboost p3_AUS 168: cpu 99.1 C, gpu 57.0 C; waiting
+COOL again: cpu 63.1 C, gpu 51.0 C
+HOT before catboost fit 168: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 63.1 C, gpu 52.0 C
+catboost p3_AUS 168h: trees {'once': 982, 'monthly': [982, 634, 356]}, 96 s
+HOT before catboost fit 1: cpu 100.1 C, gpu 58.0 C; waiting
+COOL again: cpu 62.1 C, gpu 52.0 C
+HOT before catboost fit 1: cpu 99.1 C, gpu 57.0 C; waiting
+COOL again: cpu 62.1 C, gpu 52.0 C
+catboost p3_UCI   1h: trees {'once': 5739, 'monthly': [5739, 5662, 4937]}, 663 s
+HOT before catboost p3_UCI 24: cpu 100.1 C, gpu 58.0 C; waiting
+COOL again: cpu 63.1 C, gpu 52.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 62.1 C, gpu 51.0 C
+catboost p3_UCI  24h: trees {'once': 711, 'monthly': [711, 776, 1141]}, 121 s
+HOT before catboost fit 168: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 62.1 C, gpu 51.0 C
+catboost p3_UCI 168h: trees {'once': 162, 'monthly': [162, 169, 189]}, 56 s
+catboost p3_EUR   1h: trees {'once': 9997, 'monthly': [9997, 9999, 5355]}, 923 s
+HOT before catboost fit 24: cpu 100.1 C, gpu 58.0 C; waiting
+COOL again: cpu 62.1 C, gpu 52.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 55.0 C; waiting
+COOL again: cpu 61.1 C, gpu 51.0 C
+HOT before catboost fit 24: cpu 100.1 C, gpu 58.0 C; waiting
+COOL again: cpu 62.1 C, gpu 52.0 C
+catboost p3_EUR  24h: trees {'once': 1913, 'monthly': [1913, 1524, 1647]}, 265 s
+HOT before catboost fit 168: cpu 100.1 C, gpu 56.0 C; waiting
+COOL again: cpu 62.1 C, gpu 51.0 C
+catboost p3_EUR 168h: trees {'once': 952, 'monthly': [952, 394, 429]}, 141 s
+HOT before catboost fit 1: cpu 99.1 C, gpu 57.0 C; waiting
+COOL again: cpu 63.1 C, gpu 52.0 C
+HOT before catboost fit 1: cpu 100.1 C, gpu 58.0 C; waiting
+COOL again: cpu 63.1 C, gpu 52.0 C
+catboost p4_AUS   1h: trees {'once': 8442, 'monthly': [8442, 7960, 9980]}, 843 s
+HOT before catboost fit 24: cpu 99.1 C, gpu 58.0 C; waiting
+COOL again: cpu 63.1 C, gpu 52.0 C
+catboost p4_AUS  24h: trees {'once': 894, 'monthly': [894, 884, 1617]}, 174 s
+catboost p4_AUS 168h: trees {'once': 450, 'monthly': [450, 420, 709]}, 52 s
+HOT before catboost p4_UCI 1: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 62.1 C, gpu 51.0 C
+catboost p4_UCI   1h: trees {'once': 7125, 'monthly': [7125, 5539, 5637]}, 637 s
+HOT before catboost fit 24: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 61.1 C, gpu 50.0 C
+catboost p4_UCI  24h: trees {'once': 1364, 'monthly': [1364, 940, 1199]}, 154 s
+HOT before catboost fit 168: cpu 99.1 C, gpu 57.0 C; waiting
+COOL again: cpu 76.1 C, gpu 52.0 C
+catboost p4_UCI 168h: trees {'once': 312, 'monthly': [312, 176, 245]}, 64 s
+catboost p4_EUR   1h: trees {'once': 9995, 'monthly': [9995, 9997, 8496]}, 978 s
+HOT before catboost fit 24: cpu 100.1 C, gpu 58.0 C; waiting
+COOL again: cpu 63.1 C, gpu 52.0 C
+HOT before catboost fit 24: cpu 99.1 C, gpu 56.0 C; waiting
+COOL again: cpu 63.1 C, gpu 52.0 C
+catboost p4_EUR  24h: trees {'once': 2917, 'monthly': [2917, 2245, 2991]}, 328 s
+HOT before catboost fit 168: cpu 99.1 C, gpu 58.0 C; waiting
+COOL again: cpu 64.1 C, gpu 53.0 C
+HOT before catboost fit 168: cpu 100.1 C, gpu 57.0 C; waiting
+COOL again: cpu 80.1 C, gpu 51.0 C
+catboost p4_EUR 168h: trees {'once': 782, 'monthly': [782, 1914, 450]}, 164 s
+catboost FINISHED
+exit 0

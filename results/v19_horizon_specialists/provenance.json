@@ -1,0 +1,8 @@
+{
+  "status": "resolved",
+  "statement": "User confirmed on 2026-12-01: All experiments are in this workspace. The saved-workspace inventory determines the previously evaluated cohorts.",
+  "additional_uci_clients_evaluated": [],
+  "additional_european_countries_evaluated": [],
+  "aemo_2025_previously_evaluated": false,
+  "basis": "User confirmation plus the saved-run inventory and previous checks that no proposed Australian 2025 forecasts were run here."
+}

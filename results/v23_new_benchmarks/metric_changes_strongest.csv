@@ -1,0 +1,193 @@
+forecaster,form,horizon,metric,change_pct
+chronos2,adjusted + correction,1,nMAE,-6.843233218670763
+chronos2,adjusted + correction,1,nRMSE,-6.712124114817142
+chronos2,adjusted + correction,1,MAPE,-7.580096622297794
+chronos2,adjusted + correction,1,sMAPE,-7.2000684494114235
+chronos2,adjusted + correction,1,WAPE,-6.799092681322694
+chronos2,adjusted + correction,1,MASE,-6.844247419459237
+chronos2,adjusted + correction,1,PeakAPE,-14.580534047253868
+chronos2,adjusted + correction,1,P95,-5.039080912014137
+chronos2,unadjusted,24,nMAE,-2.6220816617616993
+chronos2,unadjusted,24,nRMSE,-4.652213555077567
+chronos2,unadjusted,24,MAPE,0.9992696390988876
+chronos2,unadjusted,24,sMAPE,-2.810395300377344
+chronos2,unadjusted,24,WAPE,-2.613242411522254
+chronos2,unadjusted,24,MASE,-2.632936874273406
+chronos2,unadjusted,24,PeakAPE,-7.948559890292839
+chronos2,unadjusted,24,P95,-2.9043739901866372
+chronos2,unadjusted,168,nMAE,-7.268208012730781
+chronos2,unadjusted,168,nRMSE,-8.907536307217745
+chronos2,unadjusted,168,MAPE,-5.1745839451531435
+chronos2,unadjusted,168,sMAPE,-7.043410247343729
+chronos2,unadjusted,168,WAPE,-7.18819426411712
+chronos2,unadjusted,168,MASE,-7.268176561182694
+chronos2,unadjusted,168,PeakAPE,-10.599208447989083
+chronos2,unadjusted,168,P95,-9.221707890547048
+timesfm,unadjusted + correction,1,nMAE,-8.325657290720056
+timesfm,unadjusted + correction,1,nRMSE,-6.716344644785643
+timesfm,unadjusted + correction,1,MAPE,-11.490609771735949
+timesfm,unadjusted + correction,1,sMAPE,-8.3978063556028
+timesfm,unadjusted + correction,1,WAPE,-8.28315724152251
+timesfm,unadjusted + correction,1,MASE,-8.460795858199166
+timesfm,unadjusted + correction,1,PeakAPE,-4.921873323687742
+timesfm,unadjusted + correction,1,P95,-6.162302404261977
+timesfm,unadjusted + correction,24,nMAE,-8.674696170298745
+timesfm,unadjusted + correction,24,nRMSE,-8.738094141909114
+timesfm,unadjusted + correction,24,MAPE,-8.465581067198503
+timesfm,unadjusted + correction,24,sMAPE,-8.578265399143914
+timesfm,unadjusted + correction,24,WAPE,-8.667609063840265
+timesfm,unadjusted + correction,24,MASE,-8.89918347613966
+timesfm,unadjusted + correction,24,PeakAPE,-10.139502337543703
+timesfm,unadjusted + correction,24,P95,-7.284135705100548
+timesfm,unadjusted,168,nMAE,-10.167158209600924
+timesfm,unadjusted,168,nRMSE,-10.527580762126687
+timesfm,unadjusted,168,MAPE,-10.680356065161412
+timesfm,unadjusted,168,sMAPE,-9.52774266971863
+timesfm,unadjusted,168,WAPE,-10.085522686891046
+timesfm,unadjusted,168,MASE,-10.193304112944546
+timesfm,unadjusted,168,PeakAPE,-11.25576059999458
+timesfm,unadjusted,168,P95,-10.566994017561838
+xgboost_once,unadjusted + correction,1,nMAE,-5.661299241360352
+xgboost_once,unadjusted + correction,1,nRMSE,-4.388111378579018
+xgboost_once,unadjusted + correction,1,MAPE,-12.050555761240144
+xgboost_once,unadjusted + correction,1,sMAPE,-6.009190882386162
+xgboost_once,unadjusted + correction,1,WAPE,-5.663771870508305
+xgboost_once,unadjusted + correction,1,MASE,-5.834780793160266
+xgboost_once,unadjusted + correction,1,PeakAPE,-6.75164286958273
+xgboost_once,unadjusted + correction,1,P95,-4.664238840912816
+xgboost_once,unadjusted + correction,24,nMAE,-1.9708482676644379
+xgboost_once,unadjusted + correction,24,nRMSE,-1.0832746462536846
+xgboost_once,unadjusted + correction,24,MAPE,-2.4470384812966595
+xgboost_once,unadjusted + correction,24,sMAPE,-2.0795312867073035
+xgboost_once,unadjusted + correction,24,WAPE,-2.0219107023624727
+xgboost_once,unadjusted + correction,24,MASE,-2.029765900856506
+xgboost_once,unadjusted + correction,24,PeakAPE,-0.40192472774307486
+xgboost_once,unadjusted + correction,24,P95,-1.7822585545210323
+xgboost_once,unadjusted,168,nMAE,-2.794171195224149
+xgboost_once,unadjusted,168,nRMSE,-1.7578311037637628
+xgboost_once,unadjusted,168,MAPE,-2.3774640917369694
+xgboost_once,unadjusted,168,sMAPE,-2.84595992495138
+xgboost_once,unadjusted,168,WAPE,-2.9104187400679993
+xgboost_once,unadjusted,168,MASE,-3.0176316483298327
+xgboost_once,unadjusted,168,PeakAPE,-3.3682901974213086
+xgboost_once,unadjusted,168,P95,-1.7949484982822228
+xgboost_monthly,unadjusted + correction,1,nMAE,-4.37139750240142
+xgboost_monthly,unadjusted + correction,1,nRMSE,-3.435790997969279
+xgboost_monthly,unadjusted + correction,1,MAPE,-12.200009443109138
+xgboost_monthly,unadjusted + correction,1,sMAPE,-4.770299935424937
+xgboost_monthly,unadjusted + correction,1,WAPE,-4.370584488387353
+xgboost_monthly,unadjusted + correction,1,MASE,-4.501070270625385
+xgboost_monthly,unadjusted + correction,1,PeakAPE,-5.823868329067228
+xgboost_monthly,unadjusted + correction,1,P95,-3.542828987545188
+xgboost_monthly,unadjusted + correction,24,nMAE,-1.6663772782287256
+xgboost_monthly,unadjusted + correction,24,nRMSE,-0.8138096642033465
+xgboost_monthly,unadjusted + correction,24,MAPE,-2.0691825704019173
+xgboost_monthly,unadjusted + correction,24,sMAPE,-1.7699668864473384
+xgboost_monthly,unadjusted + correction,24,WAPE,-1.689019856852847
+xgboost_monthly,unadjusted + correction,24,MASE,-1.69784417942207
+xgboost_monthly,unadjusted + correction,24,PeakAPE,-0.3250184672788259
+xgboost_monthly,unadjusted + correction,24,P95,-1.6734476318932212
+xgboost_monthly,unadjusted,168,nMAE,-2.070023589108283
+xgboost_monthly,unadjusted,168,nRMSE,-1.3677910430695661
+xgboost_monthly,unadjusted,168,MAPE,-2.190069300511366
+xgboost_monthly,unadjusted,168,sMAPE,-2.080478239885486
+xgboost_monthly,unadjusted,168,WAPE,-2.1403587784044498
+xgboost_monthly,unadjusted,168,MASE,-2.291252847307157
+xgboost_monthly,unadjusted,168,PeakAPE,-2.487532378534907
+xgboost_monthly,unadjusted,168,P95,-1.7221785735525685
+catboost_once,unadjusted + correction,1,nMAE,-4.517279081786674
+catboost_once,unadjusted + correction,1,nRMSE,-3.622888386156764
+catboost_once,unadjusted + correction,1,MAPE,-10.683115146052657
+catboost_once,unadjusted + correction,1,sMAPE,-5.11996304872503
+catboost_once,unadjusted + correction,1,WAPE,-4.542128406894507
+catboost_once,unadjusted + correction,1,MASE,-4.6079023816818605
+catboost_once,unadjusted + correction,1,PeakAPE,-6.2603228203360946
+catboost_once,unadjusted + correction,1,P95,-3.699570411638309
+catboost_once,unadjusted + correction,24,nMAE,-1.5626589343468722
+catboost_once,unadjusted + correction,24,nRMSE,-0.7010127089805307
+catboost_once,unadjusted + correction,24,MAPE,-1.0817311075301483
+catboost_once,unadjusted + correction,24,sMAPE,-1.7145787680638014
+catboost_once,unadjusted + correction,24,WAPE,-1.6131186846984336
+catboost_once,unadjusted + correction,24,MASE,-1.690558312788537
+catboost_once,unadjusted + correction,24,PeakAPE,1.1359628989930926
+catboost_once,unadjusted + correction,24,P95,-1.859883838980525
+catboost_once,unadjusted,168,nMAE,-1.9253940972568828
+catboost_once,unadjusted,168,nRMSE,-1.5709750151142066
+catboost_once,unadjusted,168,MAPE,-1.0938330903133564
+catboost_once,unadjusted,168,sMAPE,-1.8631935034645108
+catboost_once,unadjusted,168,WAPE,-1.9713769350688137
+catboost_once,unadjusted,168,MASE,-2.1465842109832933
+catboost_once,unadjusted,168,PeakAPE,-3.0270775959566842
+catboost_once,unadjusted,168,P95,-1.258463016347744
+catboost_monthly,unadjusted + correction,1,nMAE,-3.570737451928474
+catboost_monthly,unadjusted + correction,1,nRMSE,-3.022846641460508
+catboost_monthly,unadjusted + correction,1,MAPE,-9.551160313141926
+catboost_monthly,unadjusted + correction,1,sMAPE,-4.155394201761764
+catboost_monthly,unadjusted + correction,1,WAPE,-3.5734467070423936
+catboost_monthly,unadjusted + correction,1,MASE,-3.655083100193657
+catboost_monthly,unadjusted + correction,1,PeakAPE,-5.567831975420756
+catboost_monthly,unadjusted + correction,1,P95,-2.864170312024772
+catboost_monthly,unadjusted + correction,24,nMAE,-1.2239227853475865
+catboost_monthly,unadjusted + correction,24,nRMSE,-0.6509152454822642
+catboost_monthly,unadjusted + correction,24,MAPE,-1.215757373724402
+catboost_monthly,unadjusted + correction,24,sMAPE,-1.2906955404799358
+catboost_monthly,unadjusted + correction,24,WAPE,-1.2583011228655128
+catboost_monthly,unadjusted + correction,24,MASE,-1.3567066759815227
+catboost_monthly,unadjusted + correction,24,PeakAPE,0.7741312679599544
+catboost_monthly,unadjusted + correction,24,P95,-1.5608302477196356
+catboost_monthly,unadjusted,168,nMAE,-2.0991519926405022
+catboost_monthly,unadjusted,168,nRMSE,-1.8188892811306645
+catboost_monthly,unadjusted,168,MAPE,-1.8541354907141927
+catboost_monthly,unadjusted,168,sMAPE,-2.092408114536104
+catboost_monthly,unadjusted,168,WAPE,-2.1727398656665065
+catboost_monthly,unadjusted,168,MASE,-2.3783417793149186
+catboost_monthly,unadjusted,168,PeakAPE,-3.1719586380151266
+catboost_monthly,unadjusted,168,P95,-1.76197272196833
+kalman_regression,plain + correction,1,nMAE,-5.975021206586839
+kalman_regression,plain + correction,1,nRMSE,-4.8832847957198
+kalman_regression,plain + correction,1,MAPE,-14.491459224546032
+kalman_regression,plain + correction,1,sMAPE,-6.3824581802849885
+kalman_regression,plain + correction,1,WAPE,-5.969529703169629
+kalman_regression,plain + correction,1,MASE,-5.993963819950321
+kalman_regression,plain + correction,1,PeakAPE,-7.46554491239878
+kalman_regression,plain + correction,1,P95,-4.831281623149586
+kalman_regression,plain + correction,24,nMAE,-3.0815124472391986
+kalman_regression,plain + correction,24,nRMSE,-1.8581475532789216
+kalman_regression,plain + correction,24,MAPE,-6.203582438279087
+kalman_regression,plain + correction,24,sMAPE,-3.073271503406294
+kalman_regression,plain + correction,24,WAPE,-3.1051395100542223
+kalman_regression,plain + correction,24,MASE,-3.0473105501792164
+kalman_regression,plain + correction,24,PeakAPE,-1.5791056968523565
+kalman_regression,plain + correction,24,P95,-2.9657392746169298
+kalman_regression,plain,168,nMAE,-6.522731726428487
+kalman_regression,plain,168,nRMSE,-5.645132927778662
+kalman_regression,plain,168,MAPE,-7.092043336175968
+kalman_regression,plain,168,sMAPE,-6.248729079944281
+kalman_regression,plain,168,WAPE,-6.54977751660134
+kalman_regression,plain,168,MASE,-6.603490751429664
+kalman_regression,plain,168,PeakAPE,-8.341124022228975
+kalman_regression,plain,168,P95,-6.350680838593337
+kalman_combination,plain + correction,1,nMAE,-3.8928532547952033
+kalman_combination,plain + correction,1,nRMSE,-3.570610408660524
+kalman_combination,plain + correction,1,MAPE,-6.6774505319613375
+kalman_combination,plain + correction,1,sMAPE,-4.135635256783532
+kalman_combination,plain + correction,1,WAPE,-3.8822084750301356
+kalman_combination,plain + correction,1,MASE,-3.8399336893993885
+kalman_combination,plain + correction,1,PeakAPE,-4.473463869792626
+kalman_combination,plain + correction,1,P95,-3.121921968515251
+kalman_combination,plain + correction,24,nMAE,-4.438169006437887
+kalman_combination,plain + correction,24,nRMSE,-4.6580437578428775
+kalman_combination,plain + correction,24,MAPE,-7.8666238106047
+kalman_combination,plain + correction,24,sMAPE,-4.330081965327515
+kalman_combination,plain + correction,24,WAPE,-4.455611858990949
+kalman_combination,plain + correction,24,MASE,-4.54837488965455
+kalman_combination,plain + correction,24,PeakAPE,-5.055011256205322
+kalman_combination,plain + correction,24,P95,-4.7758171649125325
+kalman_combination,plain,168,nMAE,-8.29032963919646
+kalman_combination,plain,168,nRMSE,-8.632955928150821
+kalman_combination,plain,168,MAPE,-9.660209398385222
+kalman_combination,plain,168,sMAPE,-7.759675760217055
+kalman_combination,plain,168,WAPE,-8.263324517064008
+kalman_combination,plain,168,MASE,-8.44020517300148
+kalman_combination,plain,168,PeakAPE,-10.410003002783085
+kalman_combination,plain,168,P95,-9.552626858441615

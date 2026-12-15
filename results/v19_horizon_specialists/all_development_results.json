@@ -1,0 +1,193 @@
+{
+  "development_only": true,
+  "results": [
+    {
+      "family": "v15_local_week",
+      "test": "test1",
+      "versus_frozen_agentload_pct": 0.1586131400673762,
+      "worst_168h_comparison_pct": 0.5560625000279984,
+      "week_better_than_all_available": false,
+      "all_three_leads_lower_than_original_14": false,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v15_local_week",
+      "test": "test2",
+      "versus_frozen_agentload_pct": 1.074616186112154,
+      "worst_168h_comparison_pct": 1.074616186112154,
+      "week_better_than_all_available": false,
+      "all_three_leads_lower_than_original_14": false,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v15_local_week",
+      "test": "test3",
+      "versus_frozen_agentload_pct": -1.29527989958651,
+      "worst_168h_comparison_pct": -0.768571368927462,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v15_local_week",
+      "test": "test4",
+      "versus_frozen_agentload_pct": -5.0958540697627726,
+      "worst_168h_comparison_pct": -1.0963885188382871,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": true
+    },
+    {
+      "family": "v15_local_week",
+      "test": "test5",
+      "versus_frozen_agentload_pct": -4.61468376800076,
+      "worst_168h_comparison_pct": -1.6683501172905957,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": false
+    },
+    {
+      "family": "v16_week_adaptive",
+      "test": "test1",
+      "versus_frozen_agentload_pct": -1.6525566491526478,
+      "worst_168h_comparison_pct": -1.262294372268924,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v16_week_adaptive",
+      "test": "test2",
+      "versus_frozen_agentload_pct": 2.4997839122859355,
+      "worst_168h_comparison_pct": 2.4997839122859355,
+      "week_better_than_all_available": false,
+      "all_three_leads_lower_than_original_14": false,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v16_week_adaptive",
+      "test": "test3",
+      "versus_frozen_agentload_pct": -1.1521435009430592,
+      "worst_168h_comparison_pct": -0.6246711652487802,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v16_week_adaptive",
+      "test": "test4",
+      "versus_frozen_agentload_pct": -5.139631924736388,
+      "worst_168h_comparison_pct": -1.142011267110754,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": true
+    },
+    {
+      "family": "v16_week_adaptive",
+      "test": "test5",
+      "versus_frozen_agentload_pct": -4.456533437118882,
+      "worst_168h_comparison_pct": -1.5053147196064651,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": false
+    },
+    {
+      "family": "v17_week_half",
+      "test": "test1",
+      "versus_frozen_agentload_pct": -2.8991203768167884,
+      "worst_168h_comparison_pct": -2.5138047135110475,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v17_week_half",
+      "test": "test2",
+      "versus_frozen_agentload_pct": -2.3415505588606167,
+      "worst_168h_comparison_pct": -2.3415505588606167,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v17_week_half",
+      "test": "test3",
+      "versus_frozen_agentload_pct": -2.3405406509082405,
+      "worst_168h_comparison_pct": -1.8194098449408225,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v17_week_half",
+      "test": "test4",
+      "versus_frozen_agentload_pct": -4.342390534495511,
+      "worst_168h_comparison_pct": -0.3111724039166597,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": true
+    },
+    {
+      "family": "v17_week_half",
+      "test": "test5",
+      "versus_frozen_agentload_pct": -4.137309898864972,
+      "worst_168h_comparison_pct": -1.176230763732633,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": false
+    },
+    {
+      "family": "v19_horizon_specialists",
+      "test": "test1",
+      "versus_frozen_agentload_pct": -2.8991203768167884,
+      "worst_168h_comparison_pct": -2.5138047135110475,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v19_horizon_specialists",
+      "test": "test2",
+      "versus_frozen_agentload_pct": -2.3415505588606167,
+      "worst_168h_comparison_pct": -2.3415505588606167,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v19_horizon_specialists",
+      "test": "test3",
+      "versus_frozen_agentload_pct": -2.3405406509082405,
+      "worst_168h_comparison_pct": -1.8194098449408225,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": null
+    },
+    {
+      "family": "v19_horizon_specialists",
+      "test": "test4",
+      "versus_frozen_agentload_pct": -4.342390534495511,
+      "worst_168h_comparison_pct": -0.3111724039166597,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": true
+    },
+    {
+      "family": "v19_horizon_specialists",
+      "test": "test5",
+      "versus_frozen_agentload_pct": -4.137309898864972,
+      "worst_168h_comparison_pct": -1.176230763732633,
+      "week_better_than_all_available": true,
+      "all_three_leads_lower_than_original_14": true,
+      "all_three_leads_lower_than_strengthened_panel": true
+    }
+  ],
+  "clean_confirmation_done": false,
+  "earlier_screens": [
+    "results/v13_residual_pilot/comparisons.csv",
+    "results/v14_week_models/comparisons.csv",
+    "results/v15_local_week/comparisons.csv",
+    "results/v18_day_screen/"
+  ],
+  "qualification": "This table covers completed week/combined replications, with earlier and day-only screens linked separately. All historical datasets were already examined. Legacy GEF weather differences are recorded in WEATHER_AUDIT.md."
+}

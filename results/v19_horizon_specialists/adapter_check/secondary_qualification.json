@@ -1,0 +1,9 @@
+{
+  "development_only": true,
+  "settings_changed": false,
+  "prototype_interval_initialization": "24h: half original/raw-anchor calibration forecasts; 168h: original calibration forecasts; matured prototype errors thereafter",
+  "actual_publication_delays_known": false,
+  "nonfinite_metric_cells": 0,
+  "nonfinite_cost_cells": 0,
+  "secondary_metrics_used_for_model_selection": false
+}

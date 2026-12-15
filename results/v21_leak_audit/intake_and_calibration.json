@@ -1,0 +1,1343 @@
+{
+  "intake": [
+    {
+      "source": "AUS",
+      "period": "p2",
+      "cut": "2025-04-20 00:00:00",
+      "perturbation": "c",
+      "missing_hours": 6120,
+      "forecasts_compared": 0,
+      "max_difference": null,
+      "first_differing_issue": null,
+      "error": "Missing or non-finite observed targets for AUS"
+    },
+    {
+      "source": "AUS",
+      "period": "p2",
+      "cut": "2025-05-04 23:00:00",
+      "perturbation": "c",
+      "missing_hours": 5761,
+      "forecasts_compared": 0,
+      "max_difference": null,
+      "first_differing_issue": null,
+      "error": "Missing or non-finite observed targets for AUS"
+    },
+    {
+      "source": "UCI",
+      "period": "p2",
+      "cut": "2014-04-20 00:00:00",
+      "perturbation": "c",
+      "missing_hours": 6120,
+      "forecasts_compared": 0,
+      "max_difference": null,
+      "first_differing_issue": null,
+      "error": "Missing or non-finite observed targets for UCI"
+    },
+    {
+      "source": "UCI",
+      "period": "p2",
+      "cut": "2014-05-04 23:00:00",
+      "perturbation": "c",
+      "missing_hours": 5761,
+      "forecasts_compared": 0,
+      "max_difference": null,
+      "first_differing_issue": null,
+      "error": "Missing or non-finite observed targets for UCI"
+    },
+    {
+      "source": "EUR",
+      "period": "p2",
+      "cut": "2019-04-20 00:00:00",
+      "perturbation": "c",
+      "missing_hours": 6120,
+      "forecasts_compared": 0,
+      "max_difference": null,
+      "first_differing_issue": null,
+      "error": "Missing or non-finite observed targets for EUR"
+    },
+    {
+      "source": "EUR",
+      "period": "p2",
+      "cut": "2019-05-04 23:00:00",
+      "perturbation": "c",
+      "missing_hours": 5761,
+      "forecasts_compared": 0,
+      "max_difference": null,
+      "first_differing_issue": null,
+      "error": "Missing or non-finite observed targets for EUR"
+    },
+    {
+      "source": "EUR",
+      "period": "p1",
+      "cut": "2019-01-20 00:00:00",
+      "perturbation": "c",
+      "missing_hours": 8280,
+      "forecasts_compared": 0,
+      "max_difference": null,
+      "first_differing_issue": null,
+      "error": "Missing or non-finite observed targets for EUR"
+    }
+  ],
+  "calibration": [
+    {
+      "case": "p1\\AUS_001_101",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_001_11",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_001_23",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_001_42",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_001_7",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_024_101",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_024_11",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_024_23",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_024_42",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_024_7",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_168_101",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_168_11",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_168_23",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_168_42",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\AUS_168_7",
+      "last_target": "2025-01-05 00:00:00",
+      "first_issue": "2025-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_001_101",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_001_11",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_001_23",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_001_42",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_001_7",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_024_101",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_024_11",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_024_23",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_024_42",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_024_7",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_168_101",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_168_11",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_168_23",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_168_42",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\EUR_168_7",
+      "last_target": "2019-01-05 00:00:00",
+      "first_issue": "2019-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_001_101",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_001_11",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_001_23",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_001_42",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_001_7",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_024_101",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_024_11",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_024_23",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_024_42",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_024_7",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_168_101",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_168_11",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_168_23",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_168_42",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p1\\UCI_168_7",
+      "last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_001_101",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_001_11",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_001_23",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_001_42",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_001_7",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_024_101",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_024_11",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_024_23",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_024_42",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_024_7",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_168_101",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_168_11",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_168_23",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_168_42",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\AUS_168_7",
+      "last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_001_101",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_001_11",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_001_23",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_001_42",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_001_7",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_024_101",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_024_11",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_024_23",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_024_42",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_024_7",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_168_101",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_168_11",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_168_23",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_168_42",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\EUR_168_7",
+      "last_target": "2019-04-05 00:00:00",
+      "first_issue": "2019-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_001_101",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_001_11",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_001_23",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_001_42",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_001_7",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_024_101",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_024_11",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_024_23",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_024_42",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_024_7",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_168_101",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_168_11",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_168_23",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_168_42",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p2\\UCI_168_7",
+      "last_target": "2014-04-05 00:00:00",
+      "first_issue": "2014-04-05 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_001_101",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_001_11",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_001_23",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_001_42",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_001_7",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_024_101",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_024_11",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_024_23",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_024_42",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_024_7",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_168_101",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_168_11",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_168_23",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_168_42",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\AUS_168_7",
+      "last_target": "2025-07-04 00:00:00",
+      "first_issue": "2025-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_001_101",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_001_11",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_001_23",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_001_42",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_001_7",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_024_101",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_024_11",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_024_23",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_024_42",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_024_7",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_168_101",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_168_11",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_168_23",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_168_42",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\EUR_168_7",
+      "last_target": "2019-07-04 00:00:00",
+      "first_issue": "2019-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_001_101",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_001_11",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_001_23",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_001_42",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_001_7",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_024_101",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_024_11",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_024_23",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_024_42",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_024_7",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_168_101",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_168_11",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_168_23",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_168_42",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p3\\UCI_168_7",
+      "last_target": "2014-07-04 00:00:00",
+      "first_issue": "2014-07-04 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_001_101",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_001_11",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_001_23",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_001_42",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_001_7",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_024_101",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_024_11",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_024_23",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_024_42",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_024_7",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_168_101",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_168_11",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_168_23",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_168_42",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\AUS_168_7",
+      "last_target": "2025-10-02 00:00:00",
+      "first_issue": "2025-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_001_101",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_001_11",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_001_23",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_001_42",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_001_7",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_024_101",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_024_11",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_024_23",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_024_42",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_024_7",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_168_101",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_168_11",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_168_23",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_168_42",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\EUR_168_7",
+      "last_target": "2019-10-02 00:00:00",
+      "first_issue": "2019-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_001_101",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_001_11",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_001_23",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_001_42",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_001_7",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_024_101",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_024_11",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_024_23",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_024_42",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_024_7",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_168_101",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_168_11",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_168_23",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_168_42",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    },
+    {
+      "case": "p4\\UCI_168_7",
+      "last_target": "2014-10-02 00:00:00",
+      "first_issue": "2014-10-02 00:00:00",
+      "passes": true,
+      "equal": true
+    }
+  ]
+}

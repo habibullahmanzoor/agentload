@@ -1,0 +1,24 @@
+[
+  {
+    "model": "chronos2",
+    "batch": 32,
+    "load_seconds": 5.9,
+    "windows": 768,
+    "seconds": 4.1,
+    "windows_per_second": 188.0,
+    "peak_gpu_gb": 0.67,
+    "gpu_c": 76.0,
+    "cpu_c": 98.1
+  },
+  {
+    "model": "chronos2",
+    "batch": 128,
+    "load_seconds": 0.6,
+    "windows": 768,
+    "seconds": 4.5,
+    "windows_per_second": 171.7,
+    "peak_gpu_gb": 1.22,
+    "gpu_c": 76.0,
+    "cpu_c": 97.1
+  }
+]

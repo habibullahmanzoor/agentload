@@ -1,0 +1,78 @@
+loaded 180 cases; frozen files verified: 48
+AgentLoad block errors equal the published ones (max difference 8.9e-16)
+ann         adjusted                 h1: -18.07%  h24: -11.09%  h168: -13.40%
+ann         adjusted + correction    h1: -15.51%  h24: -10.96%  h168: -14.06%
+ann         unadjusted               h1: -18.37%  h24: -10.76%  h168: -11.48%
+ann         unadjusted + correction  h1: -15.69%  h24: -10.71%  h168: -12.34%
+cnn         adjusted                 h1: -29.47%  h24: -13.96%  h168: -15.90%
+cnn         adjusted + correction    h1: -22.44%  h24: -13.71%  h168: -16.27%
+cnn         unadjusted               h1: -29.90%  h24: -14.00%  h168: -14.65%
+cnn         unadjusted + correction  h1: -22.57%  h24: -13.75%  h168: -15.13%
+rnn         adjusted                 h1: -41.34%  h24: -31.38%  h168: -20.04%
+rnn         adjusted + correction    h1: -30.62%  h24: -30.54%  h168: -18.59%
+rnn         unadjusted               h1: -41.74%  h24: -31.67%  h168: -18.69%
+rnn         unadjusted + correction  h1: -30.76%  h24: -30.99%  h168: -16.83%
+lstm        adjusted                 h1: -44.22%  h24: -31.15%  h168: -19.09%
+lstm        adjusted + correction    h1: -32.30%  h24: -30.40%  h168: -18.38%
+lstm        unadjusted               h1: -44.60%  h24: -31.34%  h168: -17.54%
+lstm        unadjusted + correction  h1: -32.40%  h24: -30.66%  h168: -16.32%
+dlinear     adjusted                 h1: -19.87%  h24: -16.94%  h168: -17.92%
+dlinear     adjusted + correction    h1: -18.52%  h24: -16.49%  h168: -17.84%
+dlinear     unadjusted               h1: -19.95%  h24: -16.37%  h168: -14.67%
+dlinear     unadjusted + correction  h1: -18.58%  h24: -16.01%  h168: -15.42%
+nbeats      adjusted                 h1: -15.86%  h24: -10.05%  h168: -13.24%
+nbeats      adjusted + correction    h1: -12.06%  h24: -9.97%  h168: -13.88%
+nbeats      unadjusted               h1: -16.35%  h24: -10.19%  h168: -11.84%
+nbeats      unadjusted + correction  h1: -12.30%  h24: -10.10%  h168: -12.60%
+patchtst    adjusted                 h1: -22.38%  h24: -10.73%  h168: -14.38%
+patchtst    adjusted + correction    h1: -15.70%  h24: -10.47%  h168: -14.67%
+patchtst    unadjusted               h1: -22.61%  h24: -10.53%  h168: -12.11%
+patchtst    unadjusted + correction  h1: -15.81%  h24: -10.27%  h168: -12.76%
+rule_agent  adjusted                 h1: -21.59%  h24: -16.84%  h168: -21.51%
+rule_agent  adjusted + correction    h1: -11.80%  h24: -17.09%  h168: -20.13%
+nv_week     adjusted                 h1: -77.82%  h24: -42.73%  h168: -20.88%
+nv_week     adjusted + correction    h1: -34.98%  h24: -29.29%  h168: -17.87%
+nv_alt      adjusted                 h1: -73.54%  h24: -31.71%  h168: -32.12%
+nv_alt      adjusted + correction    h1: -34.28%  h24: -30.30%  h168: -30.67%
+nv_mean4    adjusted                 h1: -78.37%  h24: -44.20%  h168: -24.10%
+nv_mean4    adjusted + correction    h1: -27.24%  h24: -17.48%  h168: -17.60%
+nv_med4     adjusted                 h1: -78.52%  h24: -44.56%  h168: -24.41%
+nv_med4     adjusted + correction    h1: -30.05%  h24: -18.66%  h168: -17.86%
+nv_adj      adjusted                 h1: -69.51%  h24: -40.51%  h168: -44.63%
+nv_adj      adjusted + correction    h1: -34.60%  h24: -38.57%  h168: -36.15%
+nv_holiday  adjusted                 h1: -76.99%  h24: -40.60%  h168: -19.32%
+nv_holiday  adjusted + correction    h1: -34.42%  h24: -29.21%  h168: -16.67%
+{
+  "post_hoc": true,
+  "rule_sha256": "5d6219ad3136866d983abaa3ace0a2863f3549c1b84730af9849a96f6d9ed6f3",
+  "forecasters": 14,
+  "forms": 42,
+  "aggregate_comparisons": 126,
+  "aggregate_wins": 126,
+  "source_comparisons": 378,
+  "source_wins": 378,
+  "block_comparisons": 1512,
+  "block_losses": 0,
+  "dm_cells": 378,
+  "dm_significant_better": 378,
+  "dm_significant_worse": 0,
+  "point_measure_comparisons": 336,
+  "point_measure_wins": 336,
+  "closest": {
+    "1": {
+      "forecaster": "rule_agent",
+      "form": "adjusted + correction",
+      "change_pct": -11.797279593361875
+    },
+    "24": {
+      "forecaster": "nbeats",
+      "form": "adjusted + correction",
+      "change_pct": -9.966592870275068
+    },
+    "168": {
+      "forecaster": "ann",
+      "form": "unadjusted",
+      "change_pct": -11.48381545169244
+    }
+  }
+}

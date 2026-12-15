@@ -1,0 +1,9 @@
+{
+  "source": "AUS",
+  "period": "p2",
+  "cut": "2025-04-20 00:00:00",
+  "flagged": true,
+  "compared": 1805,
+  "maximum": 0.24344266089312638,
+  "first_difference": "2025-04-05 00:00:00"
+}

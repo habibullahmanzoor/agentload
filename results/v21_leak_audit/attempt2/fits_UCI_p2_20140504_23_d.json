@@ -1,0 +1,96 @@
+{
+  "anchor": [
+    {
+      "fit": "2014-04-05 00:00:00",
+      "train": "2014-01-05 00:00:00",
+      "valid": "2014-04-05 00:00:00",
+      "full": "2014-04-05 00:00:00"
+    },
+    {
+      "fit": "2014-05-05 00:00:00",
+      "train": "2014-02-04 00:00:00",
+      "valid": "2014-05-05 00:00:00",
+      "full": "2014-05-05 00:00:00"
+    }
+  ],
+  "day": [
+    {
+      "issue": 387960,
+      "last_target": 387960,
+      "training_rows": 7686,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 388128,
+      "last_target": 388128,
+      "training_rows": 8556,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 388296,
+      "last_target": 388296,
+      "training_rows": 9564,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 388464,
+      "last_target": 388464,
+      "training_rows": 10572,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 388632,
+      "last_target": 388632,
+      "training_rows": 11580,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 388800,
+      "last_target": 388800,
+      "training_rows": 12588,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 388968,
+      "last_target": 388968,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 389136,
+      "last_target": 389136,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 389304,
+      "last_target": 389304,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 389472,
+      "last_target": 389472,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 389640,
+      "last_target": 389640,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 389808,
+      "last_target": 389808,
+      "training_rows": 12822,
+      "issued_rows": 1008
+    },
+    {
+      "issue": 389976,
+      "last_target": 389976,
+      "training_rows": 12822,
+      "issued_rows": 726
+    }
+  ]
+}

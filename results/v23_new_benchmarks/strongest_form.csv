@@ -1,0 +1,25 @@
+forecaster,form,horizon,source,change_pct,nmae,sig_better,sig_worse
+chronos2,adjusted + correction,1,all,-6.843233218670759,1.951966922784515,3.0,0.0
+chronos2,unadjusted,24,all,-2.6220816617616958,4.6906008347893815,2.0,0.0
+chronos2,unadjusted,168,all,-7.268208012730784,6.494892021240144,2.0,0.0
+timesfm,unadjusted + correction,1,all,-8.325657290720052,1.984624236976778,3.0,0.0
+timesfm,unadjusted + correction,24,all,-8.67469617029874,4.9461927459540345,3.0,0.0
+timesfm,unadjusted,168,all,-10.167158209600919,6.703356963036203,3.0,0.0
+xgboost_once,unadjusted + correction,1,all,-5.661299241360349,1.9450912704365193,3.0,0.0
+xgboost_once,unadjusted + correction,24,all,-1.9708482676644257,4.634274927594157,3.0,0.0
+xgboost_once,unadjusted,168,all,-2.79417119522415,6.2462121671732085,2.0,0.0
+xgboost_monthly,unadjusted + correction,1,all,-4.3713975024014164,1.9177620681136294,3.0,0.0
+xgboost_monthly,unadjusted + correction,24,all,-1.66637727822873,4.621418382324429,3.0,0.0
+xgboost_monthly,unadjusted,168,all,-2.070023589108284,6.1990618539455395,2.0,0.0
+catboost_once,unadjusted + correction,1,all,-4.517279081786683,1.92267975636128,3.0,0.0
+catboost_once,unadjusted + correction,24,all,-1.562658934346876,4.610382690461429,0.0,0.0
+catboost_once,unadjusted,168,all,-1.9253940972568908,6.184809148399213,2.0,0.0
+catboost_monthly,unadjusted + correction,1,all,-3.5707374519284705,1.9027742990965668,3.0,0.0
+catboost_monthly,unadjusted + correction,24,all,-1.223922785347591,4.5921355955204985,0.0,0.0
+catboost_monthly,unadjusted,168,all,-2.0991519926405044,6.189448783579255,1.0,0.0
+kalman_regression,plain + correction,1,all,-5.975021206586841,1.9417372638837627,3.0,0.0
+kalman_regression,plain + correction,24,all,-3.0815124472392017,4.687067004955312,3.0,0.0
+kalman_regression,plain,168,all,-6.5227317264284945,6.436253007181993,3.0,0.0
+kalman_combination,plain + correction,1,all,-3.8928532547952006,1.9057173567978214,3.0,0.0
+kalman_combination,plain + correction,24,all,-4.438169006437885,4.742659346472094,3.0,0.0
+kalman_combination,plain,168,all,-8.290329639196463,6.538628000861799,3.0,0.0

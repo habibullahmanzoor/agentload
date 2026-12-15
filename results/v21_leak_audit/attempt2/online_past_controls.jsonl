@@ -1,0 +1,7 @@
+{"source": "AUS", "period": "p2", "cut": "2025-04-20 00:00:00", "later_maximum": 0.03823747759340068, "detected": true}
+{"source": "AUS", "period": "p2", "cut": "2025-05-04 23:00:00", "later_maximum": 0.02679382632865379, "detected": true}
+{"source": "UCI", "period": "p2", "cut": "2014-04-20 00:00:00", "later_maximum": 0.09432568347303172, "detected": true}
+{"source": "UCI", "period": "p2", "cut": "2014-05-04 23:00:00", "later_maximum": 0.039324251802952404, "detected": true}
+{"source": "EUR", "period": "p2", "cut": "2019-04-20 00:00:00", "later_maximum": 0.08004256306455404, "detected": true}
+{"source": "EUR", "period": "p2", "cut": "2019-05-04 23:00:00", "later_maximum": 0.07646581428058552, "detected": true}
+{"source": "EUR", "period": "p1", "cut": "2019-01-20 00:00:00", "later_maximum": 0.13032734055848305, "detected": true}

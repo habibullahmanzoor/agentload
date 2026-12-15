@@ -1,0 +1,26 @@
+[
+  {
+    "source": "AUS",
+    "period": "p2",
+    "compared": 10685,
+    "maximum": 2.220446049250313e-16
+  },
+  {
+    "source": "UCI",
+    "period": "p2",
+    "compared": 12822,
+    "maximum": 2.220446049250313e-16
+  },
+  {
+    "source": "EUR",
+    "period": "p2",
+    "compared": 12822,
+    "maximum": 2.220446049250313e-16
+  },
+  {
+    "source": "EUR",
+    "period": "p1",
+    "compared": 12822,
+    "maximum": 2.220446049250313e-16
+  }
+]

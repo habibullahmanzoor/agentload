@@ -1,0 +1,1009 @@
+forecaster,form,dataset,horizon,period,ratio
+chronos2,unadjusted,AUS,1,p1,0.8668598763029755
+chronos2,unadjusted,AUS,1,p2,0.8367892827198452
+chronos2,unadjusted,AUS,1,p3,0.8502837097021704
+chronos2,unadjusted,AUS,1,p4,0.8581465290836766
+chronos2,unadjusted,AUS,24,p1,0.9487610711653409
+chronos2,unadjusted,AUS,24,p2,0.9478561216024357
+chronos2,unadjusted,AUS,24,p3,0.9771513089225093
+chronos2,unadjusted,AUS,24,p4,0.952604977254795
+chronos2,unadjusted,AUS,168,p1,0.9199894030247905
+chronos2,unadjusted,AUS,168,p2,0.9001040238198789
+chronos2,unadjusted,AUS,168,p3,0.968312943864721
+chronos2,unadjusted,AUS,168,p4,0.9627110045010611
+chronos2,unadjusted,EUR,1,p1,0.8134790812686834
+chronos2,unadjusted,EUR,1,p2,0.7967641040535475
+chronos2,unadjusted,EUR,1,p3,0.828812899545579
+chronos2,unadjusted,EUR,1,p4,0.8065741068426578
+chronos2,unadjusted,EUR,24,p1,0.9998554796171403
+chronos2,unadjusted,EUR,24,p2,0.9142522615466706
+chronos2,unadjusted,EUR,24,p3,1.0088410451930168
+chronos2,unadjusted,EUR,24,p4,0.9275643013508316
+chronos2,unadjusted,EUR,168,p1,0.8555803043203107
+chronos2,unadjusted,EUR,168,p2,0.8665602233571678
+chronos2,unadjusted,EUR,168,p3,0.9152096720062421
+chronos2,unadjusted,EUR,168,p4,0.8037107785155966
+chronos2,unadjusted,UCI,1,p1,1.0056738905333538
+chronos2,unadjusted,UCI,1,p2,0.9666288493019825
+chronos2,unadjusted,UCI,1,p3,0.9635300689141012
+chronos2,unadjusted,UCI,1,p4,0.9678111827784501
+chronos2,unadjusted,UCI,24,p1,1.0515613562935011
+chronos2,unadjusted,UCI,24,p2,0.9994542428054443
+chronos2,unadjusted,UCI,24,p3,0.9849025898184014
+chronos2,unadjusted,UCI,24,p4,0.9808238972553259
+chronos2,unadjusted,UCI,168,p1,1.015136929600546
+chronos2,unadjusted,UCI,168,p2,1.0097834307145512
+chronos2,unadjusted,UCI,168,p3,0.9661735218102924
+chronos2,unadjusted,UCI,168,p4,0.9697699114049771
+chronos2,unadjusted + correction,AUS,1,p1,0.8918907375728408
+chronos2,unadjusted + correction,AUS,1,p2,0.8878048924841525
+chronos2,unadjusted + correction,AUS,1,p3,0.892945193854016
+chronos2,unadjusted + correction,AUS,1,p4,0.89391402991038
+chronos2,unadjusted + correction,AUS,24,p1,0.9444530968192515
+chronos2,unadjusted + correction,AUS,24,p2,0.942698726757242
+chronos2,unadjusted + correction,AUS,24,p3,0.9743789858701776
+chronos2,unadjusted + correction,AUS,24,p4,0.9496041675025946
+chronos2,unadjusted + correction,AUS,168,p1,0.9042696939381669
+chronos2,unadjusted + correction,AUS,168,p2,0.8870567503449088
+chronos2,unadjusted + correction,AUS,168,p3,0.9663499166926155
+chronos2,unadjusted + correction,AUS,168,p4,0.9665924537212475
+chronos2,unadjusted + correction,EUR,1,p1,0.9262008762936984
+chronos2,unadjusted + correction,EUR,1,p2,0.9056122650099004
+chronos2,unadjusted + correction,EUR,1,p3,0.9137611050972647
+chronos2,unadjusted + correction,EUR,1,p4,0.9168593953059356
+chronos2,unadjusted + correction,EUR,24,p1,0.9936056829437432
+chronos2,unadjusted + correction,EUR,24,p2,0.9081991626781425
+chronos2,unadjusted + correction,EUR,24,p3,1.0019320287655882
+chronos2,unadjusted + correction,EUR,24,p4,0.9235470801334
+chronos2,unadjusted + correction,EUR,168,p1,0.8519718589167543
+chronos2,unadjusted + correction,EUR,168,p2,0.834955613654784
+chronos2,unadjusted + correction,EUR,168,p3,0.8529559845532236
+chronos2,unadjusted + correction,EUR,168,p4,0.7849530313366342
+chronos2,unadjusted + correction,UCI,1,p1,1.0186363172828055
+chronos2,unadjusted + correction,UCI,1,p2,0.9753157512844144
+chronos2,unadjusted + correction,UCI,1,p3,0.9748392784546783
+chronos2,unadjusted + correction,UCI,1,p4,0.9800190025107999
+chronos2,unadjusted + correction,UCI,24,p1,1.0480978212088845
+chronos2,unadjusted + correction,UCI,24,p2,0.9954163162597697
+chronos2,unadjusted + correction,UCI,24,p3,0.9843229273861549
+chronos2,unadjusted + correction,UCI,24,p4,0.9751545907504131
+chronos2,unadjusted + correction,UCI,168,p1,1.0072209859396275
+chronos2,unadjusted + correction,UCI,168,p2,0.9946111380982212
+chronos2,unadjusted + correction,UCI,168,p3,0.9547883854022544
+chronos2,unadjusted + correction,UCI,168,p4,0.9563275376515634
+chronos2,adjusted,AUS,1,p1,0.8761446827077359
+chronos2,adjusted,AUS,1,p2,0.8480246822768078
+chronos2,adjusted,AUS,1,p3,0.8470758783732629
+chronos2,adjusted,AUS,1,p4,0.8627236593141898
+chronos2,adjusted,AUS,24,p1,0.9480859690587478
+chronos2,adjusted,AUS,24,p2,0.9584073872618868
+chronos2,adjusted,AUS,24,p3,0.9616828680374546
+chronos2,adjusted,AUS,24,p4,0.9491752872949824
+chronos2,adjusted,AUS,168,p1,0.9191422260496265
+chronos2,adjusted,AUS,168,p2,0.8977966227979519
+chronos2,adjusted,AUS,168,p3,0.8848167890365395
+chronos2,adjusted,AUS,168,p4,0.9354815611051093
+chronos2,adjusted,EUR,1,p1,0.7973334258350204
+chronos2,adjusted,EUR,1,p2,0.7858944881702663
+chronos2,adjusted,EUR,1,p3,0.8269427821627067
+chronos2,adjusted,EUR,1,p4,0.8053312745579196
+chronos2,adjusted,EUR,24,p1,0.9709805927664129
+chronos2,adjusted,EUR,24,p2,0.8856347797257067
+chronos2,adjusted,EUR,24,p3,0.9885534276311574
+chronos2,adjusted,EUR,24,p4,0.9242830366414856
+chronos2,adjusted,EUR,168,p1,0.7647528204379507
+chronos2,adjusted,EUR,168,p2,0.7408917105650155
+chronos2,adjusted,EUR,168,p3,0.8405231297352376
+chronos2,adjusted,EUR,168,p4,0.7474930985180528
+chronos2,adjusted,UCI,1,p1,1.0075037303880072
+chronos2,adjusted,UCI,1,p2,0.9660104849443288
+chronos2,adjusted,UCI,1,p3,0.965109664593216
+chronos2,adjusted,UCI,1,p4,0.9678185945868555
+chronos2,adjusted,UCI,24,p1,1.0511034635999437
+chronos2,adjusted,UCI,24,p2,0.9984082153292808
+chronos2,adjusted,UCI,24,p3,0.982627899400576
+chronos2,adjusted,UCI,24,p4,0.9786142832658408
+chronos2,adjusted,UCI,168,p1,1.00051394512522
+chronos2,adjusted,UCI,168,p2,1.0065572578954973
+chronos2,adjusted,UCI,168,p3,0.950882882582962
+chronos2,adjusted,UCI,168,p4,0.9581712505760814
+chronos2,adjusted + correction,AUS,1,p1,0.8975260871000111
+chronos2,adjusted + correction,AUS,1,p2,0.8938936044534659
+chronos2,adjusted + correction,AUS,1,p3,0.8915969670393165
+chronos2,adjusted + correction,AUS,1,p4,0.8970884290896473
+chronos2,adjusted + correction,AUS,24,p1,0.9437657945357737
+chronos2,adjusted + correction,AUS,24,p2,0.9530040313051295
+chronos2,adjusted + correction,AUS,24,p3,0.9589035002263364
+chronos2,adjusted + correction,AUS,24,p4,0.9455524938092851
+chronos2,adjusted + correction,AUS,168,p1,0.9052776083656522
+chronos2,adjusted + correction,AUS,168,p2,0.887344878671316
+chronos2,adjusted + correction,AUS,168,p3,0.8793733897476519
+chronos2,adjusted + correction,AUS,168,p4,0.9288981412393058
+chronos2,adjusted + correction,EUR,1,p1,0.9214706968077108
+chronos2,adjusted + correction,EUR,1,p2,0.9047230622276786
+chronos2,adjusted + correction,EUR,1,p3,0.914347434568748
+chronos2,adjusted + correction,EUR,1,p4,0.916859834428232
+chronos2,adjusted + correction,EUR,24,p1,0.9690944183533258
+chronos2,adjusted + correction,EUR,24,p2,0.8832012286885678
+chronos2,adjusted + correction,EUR,24,p3,0.9869998077461857
+chronos2,adjusted + correction,EUR,24,p4,0.9202721208668391
+chronos2,adjusted + correction,EUR,168,p1,0.7352498931184909
+chronos2,adjusted + correction,EUR,168,p2,0.7189417727552163
+chronos2,adjusted + correction,EUR,168,p3,0.8079824411392503
+chronos2,adjusted + correction,EUR,168,p4,0.7555810509839457
+chronos2,adjusted + correction,UCI,1,p1,1.0201502940679232
+chronos2,adjusted + correction,UCI,1,p2,0.9752150015260611
+chronos2,adjusted + correction,UCI,1,p3,0.9760491850328266
+chronos2,adjusted + correction,UCI,1,p4,0.9808181893680697
+chronos2,adjusted + correction,UCI,24,p1,1.0478005278645846
+chronos2,adjusted + correction,UCI,24,p2,0.9942947410498475
+chronos2,adjusted + correction,UCI,24,p3,0.9825759216568738
+chronos2,adjusted + correction,UCI,24,p4,0.9729669181478475
+chronos2,adjusted + correction,UCI,168,p1,0.9945926635039918
+chronos2,adjusted + correction,UCI,168,p2,0.9893249810840824
+chronos2,adjusted + correction,UCI,168,p3,0.9408943263644647
+chronos2,adjusted + correction,UCI,168,p4,0.9489103732993126
+timesfm,unadjusted,AUS,1,p1,0.8991639517281139
+timesfm,unadjusted,AUS,1,p2,0.8662243449975275
+timesfm,unadjusted,AUS,1,p3,0.8827994987493214
+timesfm,unadjusted,AUS,1,p4,0.9099750306472157
+timesfm,unadjusted,AUS,24,p1,0.9199035774660704
+timesfm,unadjusted,AUS,24,p2,0.9092199148342102
+timesfm,unadjusted,AUS,24,p3,0.9293452527959968
+timesfm,unadjusted,AUS,24,p4,0.9198544261315843
+timesfm,unadjusted,AUS,168,p1,0.8843138689713221
+timesfm,unadjusted,AUS,168,p2,0.9123053094540077
+timesfm,unadjusted,AUS,168,p3,0.9163961135495793
+timesfm,unadjusted,AUS,168,p4,0.9240918018875445
+timesfm,unadjusted,EUR,1,p1,0.836404238029156
+timesfm,unadjusted,EUR,1,p2,0.8324910328377083
+timesfm,unadjusted,EUR,1,p3,0.8345684899961109
+timesfm,unadjusted,EUR,1,p4,0.8111795381591849
+timesfm,unadjusted,EUR,24,p1,0.9061292492780075
+timesfm,unadjusted,EUR,24,p2,0.8252146135331221
+timesfm,unadjusted,EUR,24,p3,0.8210708858389133
+timesfm,unadjusted,EUR,24,p4,0.7723244688797806
+timesfm,unadjusted,EUR,168,p1,0.8781755009288412
+timesfm,unadjusted,EUR,168,p2,0.8771563249668625
+timesfm,unadjusted,EUR,168,p3,0.8361222577638914
+timesfm,unadjusted,EUR,168,p4,0.7678918155281462
+timesfm,unadjusted,UCI,1,p1,0.947870225389713
+timesfm,unadjusted,UCI,1,p2,0.9393737267163937
+timesfm,unadjusted,UCI,1,p3,0.9454018249820655
+timesfm,unadjusted,UCI,1,p4,0.9265521746572458
+timesfm,unadjusted,UCI,24,p1,0.9690635626998293
+timesfm,unadjusted,UCI,24,p2,0.9541610727034768
+timesfm,unadjusted,UCI,24,p3,0.9452105798633708
+timesfm,unadjusted,UCI,24,p4,0.9045994370788921
+timesfm,unadjusted,UCI,168,p1,0.9616325536766056
+timesfm,unadjusted,UCI,168,p2,0.9792022900629034
+timesfm,unadjusted,UCI,168,p3,0.9273366351219166
+timesfm,unadjusted,UCI,168,p4,0.936115707237252
+timesfm,unadjusted + correction,AUS,1,p1,0.9122674995769207
+timesfm,unadjusted + correction,AUS,1,p2,0.9024394425423485
+timesfm,unadjusted + correction,AUS,1,p3,0.9028190723966455
+timesfm,unadjusted + correction,AUS,1,p4,0.9269607849364625
+timesfm,unadjusted + correction,AUS,24,p1,0.923943872499647
+timesfm,unadjusted + correction,AUS,24,p2,0.9104063747684222
+timesfm,unadjusted + correction,AUS,24,p3,0.9316118986841164
+timesfm,unadjusted + correction,AUS,24,p4,0.9233232688364693
+timesfm,unadjusted + correction,AUS,168,p1,0.8711582633560332
+timesfm,unadjusted + correction,AUS,168,p2,0.9064388674187253
+timesfm,unadjusted + correction,AUS,168,p3,0.9053107128113448
+timesfm,unadjusted + correction,AUS,168,p4,0.9321402116276452
+timesfm,unadjusted + correction,EUR,1,p1,0.8980504949137904
+timesfm,unadjusted + correction,EUR,1,p2,0.8896768096070543
+timesfm,unadjusted + correction,EUR,1,p3,0.893047603623209
+timesfm,unadjusted + correction,EUR,1,p4,0.8849818857184326
+timesfm,unadjusted + correction,EUR,24,p1,0.9393357279702399
+timesfm,unadjusted + correction,EUR,24,p2,0.8558961523810961
+timesfm,unadjusted + correction,EUR,24,p3,0.8614016696342005
+timesfm,unadjusted + correction,EUR,24,p4,0.8419507539457945
+timesfm,unadjusted + correction,EUR,168,p1,0.8464442437088685
+timesfm,unadjusted + correction,EUR,168,p2,0.8680063853846877
+timesfm,unadjusted + correction,EUR,168,p3,0.7833038562365502
+timesfm,unadjusted + correction,EUR,168,p4,0.7542336510615371
+timesfm,unadjusted + correction,UCI,1,p1,0.9577872254813906
+timesfm,unadjusted + correction,UCI,1,p2,0.9481190897250161
+timesfm,unadjusted + correction,UCI,1,p3,0.95395694279272
+timesfm,unadjusted + correction,UCI,1,p4,0.9349073570318341
+timesfm,unadjusted + correction,UCI,24,p1,0.9694345994176761
+timesfm,unadjusted + correction,UCI,24,p2,0.9580551760478571
+timesfm,unadjusted + correction,UCI,24,p3,0.953539103237079
+timesfm,unadjusted + correction,UCI,24,p4,0.9008281780532515
+timesfm,unadjusted + correction,UCI,168,p1,0.9472373099851324
+timesfm,unadjusted + correction,UCI,168,p2,0.9604908573352744
+timesfm,unadjusted + correction,UCI,168,p3,0.9206280742162756
+timesfm,unadjusted + correction,UCI,168,p4,0.91544872383989
+timesfm,adjusted,AUS,1,p1,0.8987002405132938
+timesfm,adjusted,AUS,1,p2,0.8651851007094432
+timesfm,adjusted,AUS,1,p3,0.8821315913010171
+timesfm,adjusted,AUS,1,p4,0.9092588607338574
+timesfm,adjusted,AUS,24,p1,0.9169885626268428
+timesfm,adjusted,AUS,24,p2,0.9068360859751017
+timesfm,adjusted,AUS,24,p3,0.9199357624836145
+timesfm,adjusted,AUS,24,p4,0.9161628119464966
+timesfm,adjusted,AUS,168,p1,0.8858149476592383
+timesfm,adjusted,AUS,168,p2,0.8485534105809123
+timesfm,adjusted,AUS,168,p3,0.8517248791114996
+timesfm,adjusted,AUS,168,p4,0.8979487580738721
+timesfm,adjusted,EUR,1,p1,0.8340554636112533
+timesfm,adjusted,EUR,1,p2,0.8305211597032941
+timesfm,adjusted,EUR,1,p3,0.8338798838926785
+timesfm,adjusted,EUR,1,p4,0.8101789614198475
+timesfm,adjusted,EUR,24,p1,0.8796912928620934
+timesfm,adjusted,EUR,24,p2,0.8051163065876907
+timesfm,adjusted,EUR,24,p3,0.8173306293689536
+timesfm,adjusted,EUR,24,p4,0.7604710126018048
+timesfm,adjusted,EUR,168,p1,0.7725596742362671
+timesfm,adjusted,EUR,168,p2,0.7886516234083651
+timesfm,adjusted,EUR,168,p3,0.8231962641157403
+timesfm,adjusted,EUR,168,p4,0.7126278473607516
+timesfm,adjusted,UCI,1,p1,0.9477917564199955
+timesfm,adjusted,UCI,1,p2,0.9392518513597095
+timesfm,adjusted,UCI,1,p3,0.9454555190591344
+timesfm,adjusted,UCI,1,p4,0.9259175534521376
+timesfm,adjusted,UCI,24,p1,0.965149155640475
+timesfm,adjusted,UCI,24,p2,0.9511189865546942
+timesfm,adjusted,UCI,24,p3,0.9433592032314857
+timesfm,adjusted,UCI,24,p4,0.8995535898103794
+timesfm,adjusted,UCI,168,p1,0.9418589534937128
+timesfm,adjusted,UCI,168,p2,0.9728085959791656
+timesfm,adjusted,UCI,168,p3,0.9118560424982365
+timesfm,adjusted,UCI,168,p4,0.9322921046389437
+timesfm,adjusted + correction,AUS,1,p1,0.9123250025490586
+timesfm,adjusted + correction,AUS,1,p2,0.9015610939562434
+timesfm,adjusted + correction,AUS,1,p3,0.9026747377663414
+timesfm,adjusted + correction,AUS,1,p4,0.9264092071427855
+timesfm,adjusted + correction,AUS,24,p1,0.9212453022796027
+timesfm,adjusted + correction,AUS,24,p2,0.9092974952692567
+timesfm,adjusted + correction,AUS,24,p3,0.9240952200886241
+timesfm,adjusted + correction,AUS,24,p4,0.9198168801488636
+timesfm,adjusted + correction,AUS,168,p1,0.8730323802049968
+timesfm,adjusted + correction,AUS,168,p2,0.8440211094538951
+timesfm,adjusted + correction,AUS,168,p3,0.8498578522619781
+timesfm,adjusted + correction,AUS,168,p4,0.8942022543086958
+timesfm,adjusted + correction,EUR,1,p1,0.8968114568259709
+timesfm,adjusted + correction,EUR,1,p2,0.8891362064890079
+timesfm,adjusted + correction,EUR,1,p3,0.8932469208065454
+timesfm,adjusted + correction,EUR,1,p4,0.8842955548336531
+timesfm,adjusted + correction,EUR,24,p1,0.9234354147511324
+timesfm,adjusted + correction,EUR,24,p2,0.8425192504696372
+timesfm,adjusted + correction,EUR,24,p3,0.8590544271953644
+timesfm,adjusted + correction,EUR,24,p4,0.8332050060242207
+timesfm,adjusted + correction,EUR,168,p1,0.7500457941696964
+timesfm,adjusted + correction,EUR,168,p2,0.8108507259844002
+timesfm,adjusted + correction,EUR,168,p3,0.7748654330569728
+timesfm,adjusted + correction,EUR,168,p4,0.7185762176593858
+timesfm,adjusted + correction,UCI,1,p1,0.9576521517941002
+timesfm,adjusted + correction,UCI,1,p2,0.9482349741439531
+timesfm,adjusted + correction,UCI,1,p3,0.9539546363946282
+timesfm,adjusted + correction,UCI,1,p4,0.934655185257419
+timesfm,adjusted + correction,UCI,24,p1,0.9652199818397063
+timesfm,adjusted + correction,UCI,24,p2,0.9557923476325714
+timesfm,adjusted + correction,UCI,24,p3,0.9523425138155834
+timesfm,adjusted + correction,UCI,24,p4,0.8967781409214326
+timesfm,adjusted + correction,UCI,168,p1,0.9333134359458936
+timesfm,adjusted + correction,UCI,168,p2,0.9543608171794961
+timesfm,adjusted + correction,UCI,168,p3,0.9044030182838619
+timesfm,adjusted + correction,UCI,168,p4,0.9191620727385672
+xgboost_once,unadjusted,AUS,1,p1,0.8853338154784036
+xgboost_once,unadjusted,AUS,1,p2,0.9261371220226483
+xgboost_once,unadjusted,AUS,1,p3,0.9105846607303051
+xgboost_once,unadjusted,AUS,1,p4,0.9042842769503368
+xgboost_once,unadjusted,AUS,24,p1,0.9861767499778313
+xgboost_once,unadjusted,AUS,24,p2,0.9931514571448804
+xgboost_once,unadjusted,AUS,24,p3,0.9807961411460127
+xgboost_once,unadjusted,AUS,24,p4,0.9964641908160814
+xgboost_once,unadjusted,AUS,168,p1,0.9711901579940645
+xgboost_once,unadjusted,AUS,168,p2,0.9692770986774133
+xgboost_once,unadjusted,AUS,168,p3,0.9348446854821346
+xgboost_once,unadjusted,AUS,168,p4,0.9833818604886078
+xgboost_once,unadjusted,EUR,1,p1,0.8950258237211707
+xgboost_once,unadjusted,EUR,1,p2,0.9074054068777866
+xgboost_once,unadjusted,EUR,1,p3,0.9194220402723263
+xgboost_once,unadjusted,EUR,1,p4,0.9237069662179827
+xgboost_once,unadjusted,EUR,24,p1,0.9563770619607934
+xgboost_once,unadjusted,EUR,24,p2,0.9992302883901925
+xgboost_once,unadjusted,EUR,24,p3,0.9710926690877414
+xgboost_once,unadjusted,EUR,24,p4,0.9789686146858781
+xgboost_once,unadjusted,EUR,168,p1,0.9654851860041251
+xgboost_once,unadjusted,EUR,168,p2,1.03220729742694
+xgboost_once,unadjusted,EUR,168,p3,1.015753801446713
+xgboost_once,unadjusted,EUR,168,p4,0.975520472861509
+xgboost_once,unadjusted,UCI,1,p1,0.9480757747878394
+xgboost_once,unadjusted,UCI,1,p2,0.9610353188924128
+xgboost_once,unadjusted,UCI,1,p3,0.941850034576558
+xgboost_once,unadjusted,UCI,1,p4,0.960726370128649
+xgboost_once,unadjusted,UCI,24,p1,0.9406613206870025
+xgboost_once,unadjusted,UCI,24,p2,0.9646300625239338
+xgboost_once,unadjusted,UCI,24,p3,0.9838996584048272
+xgboost_once,unadjusted,UCI,24,p4,0.9820673306342589
+xgboost_once,unadjusted,UCI,168,p1,0.9380877718386181
+xgboost_once,unadjusted,UCI,168,p2,0.9441603151964988
+xgboost_once,unadjusted,UCI,168,p3,0.9759640662876857
+xgboost_once,unadjusted,UCI,168,p4,0.9634593162689715
+xgboost_once,unadjusted + correction,AUS,1,p1,0.9260430803476767
+xgboost_once,unadjusted + correction,AUS,1,p2,0.9448062941080839
+xgboost_once,unadjusted + correction,AUS,1,p3,0.9388480394094105
+xgboost_once,unadjusted + correction,AUS,1,p4,0.9369994754372077
+xgboost_once,unadjusted + correction,AUS,24,p1,0.9918557072478247
+xgboost_once,unadjusted + correction,AUS,24,p2,0.9832686980520172
+xgboost_once,unadjusted + correction,AUS,24,p3,0.9776182003104587
+xgboost_once,unadjusted + correction,AUS,24,p4,0.995878796459826
+xgboost_once,unadjusted + correction,AUS,168,p1,0.9701441245075256
+xgboost_once,unadjusted + correction,AUS,168,p2,0.9564457726922503
+xgboost_once,unadjusted + correction,AUS,168,p3,0.9420425149466359
+xgboost_once,unadjusted + correction,AUS,168,p4,0.976683884539914
+xgboost_once,unadjusted + correction,EUR,1,p1,0.929371379622395
+xgboost_once,unadjusted + correction,EUR,1,p2,0.9401710022011709
+xgboost_once,unadjusted + correction,EUR,1,p3,0.9408158215478613
+xgboost_once,unadjusted + correction,EUR,1,p4,0.945390861369613
+xgboost_once,unadjusted + correction,EUR,24,p1,0.9512714785310017
+xgboost_once,unadjusted + correction,EUR,24,p2,1.001872350065935
+xgboost_once,unadjusted + correction,EUR,24,p3,0.9804423497562371
+xgboost_once,unadjusted + correction,EUR,24,p4,1.0037676082351268
+xgboost_once,unadjusted + correction,EUR,168,p1,0.966889938090885
+xgboost_once,unadjusted + correction,EUR,168,p2,1.0180987178519136
+xgboost_once,unadjusted + correction,EUR,168,p3,0.9745803689554107
+xgboost_once,unadjusted + correction,EUR,168,p4,0.9592819776988988
+xgboost_once,unadjusted + correction,UCI,1,p1,0.94680584852896
+xgboost_once,unadjusted + correction,UCI,1,p2,0.9661361493438867
+xgboost_once,unadjusted + correction,UCI,1,p3,0.9435895066306562
+xgboost_once,unadjusted + correction,UCI,1,p4,0.9624441666063099
+xgboost_once,unadjusted + correction,UCI,24,p1,0.9399383013972982
+xgboost_once,unadjusted + correction,UCI,24,p2,0.9732842350184291
+xgboost_once,unadjusted + correction,UCI,24,p3,0.9833411192206492
+xgboost_once,unadjusted + correction,UCI,24,p4,0.9829945714222624
+xgboost_once,unadjusted + correction,UCI,168,p1,0.9417344208242497
+xgboost_once,unadjusted + correction,UCI,168,p2,0.9296143735466057
+xgboost_once,unadjusted + correction,UCI,168,p3,0.9702490770730282
+xgboost_once,unadjusted + correction,UCI,168,p4,0.9592277079277777
+xgboost_once,adjusted,AUS,1,p1,0.8837487143784438
+xgboost_once,adjusted,AUS,1,p2,0.9242106492324009
+xgboost_once,adjusted,AUS,1,p3,0.912562761650731
+xgboost_once,adjusted,AUS,1,p4,0.9037942153930482
+xgboost_once,adjusted,AUS,24,p1,0.9879336980800262
+xgboost_once,adjusted,AUS,24,p2,0.9966677867307546
+xgboost_once,adjusted,AUS,24,p3,0.9901070105118603
+xgboost_once,adjusted,AUS,24,p4,0.9908707066704547
+xgboost_once,adjusted,AUS,168,p1,0.9804319058544174
+xgboost_once,adjusted,AUS,168,p2,0.9700948281037602
+xgboost_once,adjusted,AUS,168,p3,0.9670947337459949
+xgboost_once,adjusted,AUS,168,p4,0.9673381108609053
+xgboost_once,adjusted,EUR,1,p1,0.8931574794145092
+xgboost_once,adjusted,EUR,1,p2,0.9064059341879953
+xgboost_once,adjusted,EUR,1,p3,0.9192406769501846
+xgboost_once,adjusted,EUR,1,p4,0.9236898347113919
+xgboost_once,adjusted,EUR,24,p1,0.9511579728698144
+xgboost_once,adjusted,EUR,24,p2,0.9864797972757802
+xgboost_once,adjusted,EUR,24,p3,0.9619429812962439
+xgboost_once,adjusted,EUR,24,p4,0.9839027476667169
+xgboost_once,adjusted,EUR,168,p1,0.963811204689139
+xgboost_once,adjusted,EUR,168,p2,0.9605161327675142
+xgboost_once,adjusted,EUR,168,p3,0.9926097610403256
+xgboost_once,adjusted,EUR,168,p4,0.9944381337630152
+xgboost_once,adjusted,UCI,1,p1,0.9455310102585371
+xgboost_once,adjusted,UCI,1,p2,0.9610041259799071
+xgboost_once,adjusted,UCI,1,p3,0.9417842359979011
+xgboost_once,adjusted,UCI,1,p4,0.960397532473894
+xgboost_once,adjusted,UCI,24,p1,0.9472302761460305
+xgboost_once,adjusted,UCI,24,p2,0.9682353748347379
+xgboost_once,adjusted,UCI,24,p3,0.9809602364760965
+xgboost_once,adjusted,UCI,24,p4,0.9823694832177351
+xgboost_once,adjusted,UCI,168,p1,0.9302514306182701
+xgboost_once,adjusted,UCI,168,p2,0.9494098083965591
+xgboost_once,adjusted,UCI,168,p3,0.9535333862761489
+xgboost_once,adjusted,UCI,168,p4,0.9576988155616921
+xgboost_once,adjusted + correction,AUS,1,p1,0.9259785500152661
+xgboost_once,adjusted + correction,AUS,1,p2,0.9443491858307861
+xgboost_once,adjusted + correction,AUS,1,p3,0.9407458455070417
+xgboost_once,adjusted + correction,AUS,1,p4,0.9363604704024795
+xgboost_once,adjusted + correction,AUS,24,p1,0.991016890128673
+xgboost_once,adjusted + correction,AUS,24,p2,0.9852816700373724
+xgboost_once,adjusted + correction,AUS,24,p3,0.9851722749966417
+xgboost_once,adjusted + correction,AUS,24,p4,0.9901832588861573
+xgboost_once,adjusted + correction,AUS,168,p1,0.983209547803044
+xgboost_once,adjusted + correction,AUS,168,p2,0.9568236880784621
+xgboost_once,adjusted + correction,AUS,168,p3,0.9681170122460105
+xgboost_once,adjusted + correction,AUS,168,p4,0.9595009225126357
+xgboost_once,adjusted + correction,EUR,1,p1,0.9277636948999081
+xgboost_once,adjusted + correction,EUR,1,p2,0.9388530087992701
+xgboost_once,adjusted + correction,EUR,1,p3,0.9401384751167745
+xgboost_once,adjusted + correction,EUR,1,p4,0.9453883242187135
+xgboost_once,adjusted + correction,EUR,24,p1,0.9466453582514065
+xgboost_once,adjusted + correction,EUR,24,p2,0.9912673063904971
+xgboost_once,adjusted + correction,EUR,24,p3,0.9745761481178247
+xgboost_once,adjusted + correction,EUR,24,p4,1.005769858379623
+xgboost_once,adjusted + correction,EUR,168,p1,0.9657496033282847
+xgboost_once,adjusted + correction,EUR,168,p2,0.94714414996914
+xgboost_once,adjusted + correction,EUR,168,p3,0.9637297811659669
+xgboost_once,adjusted + correction,EUR,168,p4,0.9800231418716243
+xgboost_once,adjusted + correction,UCI,1,p1,0.9444117017915602
+xgboost_once,adjusted + correction,UCI,1,p2,0.9658399275127669
+xgboost_once,adjusted + correction,UCI,1,p3,0.943722752715365
+xgboost_once,adjusted + correction,UCI,1,p4,0.9619447717857376
+xgboost_once,adjusted + correction,UCI,24,p1,0.9434629588251437
+xgboost_once,adjusted + correction,UCI,24,p2,0.975465604388725
+xgboost_once,adjusted + correction,UCI,24,p3,0.9807215143905945
+xgboost_once,adjusted + correction,UCI,24,p4,0.9830199054010061
+xgboost_once,adjusted + correction,UCI,168,p1,0.9385123834129492
+xgboost_once,adjusted + correction,UCI,168,p2,0.9306047104272619
+xgboost_once,adjusted + correction,UCI,168,p3,0.9442085725063996
+xgboost_once,adjusted + correction,UCI,168,p4,0.9575281573113523
+xgboost_monthly,unadjusted,AUS,1,p1,0.909857643764115
+xgboost_monthly,unadjusted,AUS,1,p2,0.9313272542127199
+xgboost_monthly,unadjusted,AUS,1,p3,0.9195449388313091
+xgboost_monthly,unadjusted,AUS,1,p4,0.9151989461271359
+xgboost_monthly,unadjusted,AUS,24,p1,1.00109892635593
+xgboost_monthly,unadjusted,AUS,24,p2,0.9921315854695814
+xgboost_monthly,unadjusted,AUS,24,p3,0.9891604731367084
+xgboost_monthly,unadjusted,AUS,24,p4,0.9906047390814084
+xgboost_monthly,unadjusted,AUS,168,p1,0.9748885678727999
+xgboost_monthly,unadjusted,AUS,168,p2,0.9788963224210856
+xgboost_monthly,unadjusted,AUS,168,p3,0.9464600239506397
+xgboost_monthly,unadjusted,AUS,168,p4,0.9872998913397959
+xgboost_monthly,unadjusted,EUR,1,p1,0.9071252497406501
+xgboost_monthly,unadjusted,EUR,1,p2,0.9187583672236868
+xgboost_monthly,unadjusted,EUR,1,p3,0.9383522673489018
+xgboost_monthly,unadjusted,EUR,1,p4,0.9317788900505385
+xgboost_monthly,unadjusted,EUR,24,p1,0.9630972730178426
+xgboost_monthly,unadjusted,EUR,24,p2,0.9962998854300683
+xgboost_monthly,unadjusted,EUR,24,p3,0.9727257420587687
+xgboost_monthly,unadjusted,EUR,24,p4,0.9762382037075266
+xgboost_monthly,unadjusted,EUR,168,p1,0.9657253152546468
+xgboost_monthly,unadjusted,EUR,168,p2,1.0615899460485219
+xgboost_monthly,unadjusted,EUR,168,p3,1.0068838152823227
+xgboost_monthly,unadjusted,EUR,168,p4,0.9547061399817076
+xgboost_monthly,unadjusted,UCI,1,p1,0.9994907347720975
+xgboost_monthly,unadjusted,UCI,1,p2,0.9681306012877606
+xgboost_monthly,unadjusted,UCI,1,p3,0.9517843736098699
+xgboost_monthly,unadjusted,UCI,1,p4,0.9707577358104462
+xgboost_monthly,unadjusted,UCI,24,p1,0.9715036741135062
+xgboost_monthly,unadjusted,UCI,24,p2,0.9635663331176595
+xgboost_monthly,unadjusted,UCI,24,p3,0.9847560408596353
+xgboost_monthly,unadjusted,UCI,24,p4,0.9838242849011039
+xgboost_monthly,unadjusted,UCI,168,p1,0.9678415471934738
+xgboost_monthly,unadjusted,UCI,168,p2,0.9723211127292916
+xgboost_monthly,unadjusted,UCI,168,p3,0.9744489277380769
+xgboost_monthly,unadjusted,UCI,168,p4,0.96541093071686
+xgboost_monthly,unadjusted + correction,AUS,1,p1,0.942953946292484
+xgboost_monthly,unadjusted + correction,AUS,1,p2,0.9480613139309558
+xgboost_monthly,unadjusted + correction,AUS,1,p3,0.9481452627413448
+xgboost_monthly,unadjusted + correction,AUS,1,p4,0.9475781916729746
+xgboost_monthly,unadjusted + correction,AUS,24,p1,1.0006870773311716
+xgboost_monthly,unadjusted + correction,AUS,24,p2,0.9820526579263099
+xgboost_monthly,unadjusted + correction,AUS,24,p3,0.9828634118239744
+xgboost_monthly,unadjusted + correction,AUS,24,p4,0.9903805346755303
+xgboost_monthly,unadjusted + correction,AUS,168,p1,0.9723100472243967
+xgboost_monthly,unadjusted + correction,AUS,168,p2,0.9660254351339774
+xgboost_monthly,unadjusted + correction,AUS,168,p3,0.9496393318402663
+xgboost_monthly,unadjusted + correction,AUS,168,p4,0.9807008798077003
+xgboost_monthly,unadjusted + correction,EUR,1,p1,0.9380105297850855
+xgboost_monthly,unadjusted + correction,EUR,1,p2,0.9497515917260065
+xgboost_monthly,unadjusted + correction,EUR,1,p3,0.9557049635650016
+xgboost_monthly,unadjusted + correction,EUR,1,p4,0.9534839251467621
+xgboost_monthly,unadjusted + correction,EUR,24,p1,0.9566281696801262
+xgboost_monthly,unadjusted + correction,EUR,24,p2,0.9985452744793458
+xgboost_monthly,unadjusted + correction,EUR,24,p3,0.9827530548692476
+xgboost_monthly,unadjusted + correction,EUR,24,p4,1.001293159424742
+xgboost_monthly,unadjusted + correction,EUR,168,p1,0.9618474462070477
+xgboost_monthly,unadjusted + correction,EUR,168,p2,1.0427436000473795
+xgboost_monthly,unadjusted + correction,EUR,168,p3,0.9688185760579895
+xgboost_monthly,unadjusted + correction,EUR,168,p4,0.9309992310944264
+xgboost_monthly,unadjusted + correction,UCI,1,p1,0.9970410093535478
+xgboost_monthly,unadjusted + correction,UCI,1,p2,0.9713462389721896
+xgboost_monthly,unadjusted + correction,UCI,1,p3,0.9532466547176617
+xgboost_monthly,unadjusted + correction,UCI,1,p4,0.9716045270327741
+xgboost_monthly,unadjusted + correction,UCI,24,p1,0.9663991677535961
+xgboost_monthly,unadjusted + correction,UCI,24,p2,0.970943107685335
+xgboost_monthly,unadjusted + correction,UCI,24,p3,0.9829796050797972
+xgboost_monthly,unadjusted + correction,UCI,24,p4,0.985563760136599
+xgboost_monthly,unadjusted + correction,UCI,168,p1,0.9585971498018913
+xgboost_monthly,unadjusted + correction,UCI,168,p2,0.9550943604576203
+xgboost_monthly,unadjusted + correction,UCI,168,p3,0.968314180435712
+xgboost_monthly,unadjusted + correction,UCI,168,p4,0.9594767323369578
+xgboost_monthly,adjusted,AUS,1,p1,0.9081713815886353
+xgboost_monthly,adjusted,AUS,1,p2,0.9276406106196856
+xgboost_monthly,adjusted,AUS,1,p3,0.920080199793149
+xgboost_monthly,adjusted,AUS,1,p4,0.9150183714895892
+xgboost_monthly,adjusted,AUS,24,p1,0.9991156234914127
+xgboost_monthly,adjusted,AUS,24,p2,0.9937594286619902
+xgboost_monthly,adjusted,AUS,24,p3,0.994611202701397
+xgboost_monthly,adjusted,AUS,24,p4,0.9834995449497279
+xgboost_monthly,adjusted,AUS,168,p1,0.9811750162693299
+xgboost_monthly,adjusted,AUS,168,p2,0.9739870107493428
+xgboost_monthly,adjusted,AUS,168,p3,0.9717756137525092
+xgboost_monthly,adjusted,AUS,168,p4,0.9668310990735572
+xgboost_monthly,adjusted,EUR,1,p1,0.9051405764879902
+xgboost_monthly,adjusted,EUR,1,p2,0.9172678780873256
+xgboost_monthly,adjusted,EUR,1,p3,0.9372780870818777
+xgboost_monthly,adjusted,EUR,1,p4,0.9317955761146481
+xgboost_monthly,adjusted,EUR,24,p1,0.9573194303025544
+xgboost_monthly,adjusted,EUR,24,p2,0.9842629872950202
+xgboost_monthly,adjusted,EUR,24,p3,0.9634178003938877
+xgboost_monthly,adjusted,EUR,24,p4,0.9804343677163734
+xgboost_monthly,adjusted,EUR,168,p1,0.9622410589388112
+xgboost_monthly,adjusted,EUR,168,p2,0.9826208313084739
+xgboost_monthly,adjusted,EUR,168,p3,0.9819635447944859
+xgboost_monthly,adjusted,EUR,168,p4,0.976310711201885
+xgboost_monthly,adjusted,UCI,1,p1,0.985639118943391
+xgboost_monthly,adjusted,UCI,1,p2,0.9676955654922073
+xgboost_monthly,adjusted,UCI,1,p3,0.9510843287662429
+xgboost_monthly,adjusted,UCI,1,p4,0.970343476734213
+xgboost_monthly,adjusted,UCI,24,p1,0.9394525913375831
+xgboost_monthly,adjusted,UCI,24,p2,0.9660158209573599
+xgboost_monthly,adjusted,UCI,24,p3,0.9791366162048222
+xgboost_monthly,adjusted,UCI,24,p4,0.9837097396701218
+xgboost_monthly,adjusted,UCI,168,p1,0.9077602569390563
+xgboost_monthly,adjusted,UCI,168,p2,0.9758181928922384
+xgboost_monthly,adjusted,UCI,168,p3,0.9478454862595452
+xgboost_monthly,adjusted,UCI,168,p4,0.9597964181360265
+xgboost_monthly,adjusted + correction,AUS,1,p1,0.9418610613313765
+xgboost_monthly,adjusted + correction,AUS,1,p2,0.9460428055017673
+xgboost_monthly,adjusted + correction,AUS,1,p3,0.9488051989010478
+xgboost_monthly,adjusted + correction,AUS,1,p4,0.9471793808908707
+xgboost_monthly,adjusted + correction,AUS,24,p1,0.9982047155513798
+xgboost_monthly,adjusted + correction,AUS,24,p2,0.9831895010645867
+xgboost_monthly,adjusted + correction,AUS,24,p3,0.988085151018024
+xgboost_monthly,adjusted + correction,AUS,24,p4,0.9839245367189977
+xgboost_monthly,adjusted + correction,AUS,168,p1,0.9811687764237844
+xgboost_monthly,adjusted + correction,AUS,168,p2,0.9604463944879376
+xgboost_monthly,adjusted + correction,AUS,168,p3,0.9713151378034997
+xgboost_monthly,adjusted + correction,AUS,168,p4,0.9600040034083249
+xgboost_monthly,adjusted + correction,EUR,1,p1,0.9363092259495335
+xgboost_monthly,adjusted + correction,EUR,1,p2,0.9482339993960285
+xgboost_monthly,adjusted + correction,EUR,1,p3,0.9543035337078565
+xgboost_monthly,adjusted + correction,EUR,1,p4,0.953560756202567
+xgboost_monthly,adjusted + correction,EUR,24,p1,0.9519825877260628
+xgboost_monthly,adjusted + correction,EUR,24,p2,0.9883021771885735
+xgboost_monthly,adjusted + correction,EUR,24,p3,0.9769834454798089
+xgboost_monthly,adjusted + correction,EUR,24,p4,1.0023107872845158
+xgboost_monthly,adjusted + correction,EUR,168,p1,0.9596300175149987
+xgboost_monthly,adjusted + correction,EUR,168,p2,0.9657072832432879
+xgboost_monthly,adjusted + correction,EUR,168,p3,0.9553961571381813
+xgboost_monthly,adjusted + correction,EUR,168,p4,0.9568896704840113
+xgboost_monthly,adjusted + correction,UCI,1,p1,0.9873302392788206
+xgboost_monthly,adjusted + correction,UCI,1,p2,0.9707385012072328
+xgboost_monthly,adjusted + correction,UCI,1,p3,0.9526918754957479
+xgboost_monthly,adjusted + correction,UCI,1,p4,0.9711170907900473
+xgboost_monthly,adjusted + correction,UCI,24,p1,0.9384331265502387
+xgboost_monthly,adjusted + correction,UCI,24,p2,0.9726210563516492
+xgboost_monthly,adjusted + correction,UCI,24,p3,0.9774723602123119
+xgboost_monthly,adjusted + correction,UCI,24,p4,0.9851602223961923
+xgboost_monthly,adjusted + correction,UCI,168,p1,0.9273190478832877
+xgboost_monthly,adjusted + correction,UCI,168,p2,0.955444706769069
+xgboost_monthly,adjusted + correction,UCI,168,p3,0.9387380474548906
+xgboost_monthly,adjusted + correction,UCI,168,p4,0.9577139519083093
+catboost_once,unadjusted,AUS,1,p1,0.912382753709664
+catboost_once,unadjusted,AUS,1,p2,0.9326513967008331
+catboost_once,unadjusted,AUS,1,p3,0.9119756735951561
+catboost_once,unadjusted,AUS,1,p4,0.9065155451187159
+catboost_once,unadjusted,AUS,24,p1,1.003770448168615
+catboost_once,unadjusted,AUS,24,p2,0.9980289329820387
+catboost_once,unadjusted,AUS,24,p3,0.9927577236103245
+catboost_once,unadjusted,AUS,24,p4,0.9922013867459926
+catboost_once,unadjusted,AUS,168,p1,0.9730265652848893
+catboost_once,unadjusted,AUS,168,p2,0.9654766091997043
+catboost_once,unadjusted,AUS,168,p3,0.9266147252220159
+catboost_once,unadjusted,AUS,168,p4,1.009499761326428
+catboost_once,unadjusted,EUR,1,p1,0.904359248641148
+catboost_once,unadjusted,EUR,1,p2,0.9191243640756543
+catboost_once,unadjusted,EUR,1,p3,0.9316012478081801
+catboost_once,unadjusted,EUR,1,p4,0.9271611962094167
+catboost_once,unadjusted,EUR,24,p1,0.9858169276698766
+catboost_once,unadjusted,EUR,24,p2,0.9926834789872592
+catboost_once,unadjusted,EUR,24,p3,0.9607433127000917
+catboost_once,unadjusted,EUR,24,p4,0.9757590880861841
+catboost_once,unadjusted,EUR,168,p1,0.9726987744827471
+catboost_once,unadjusted,EUR,168,p2,1.052257810765626
+catboost_once,unadjusted,EUR,168,p3,1.0002420959294545
+catboost_once,unadjusted,EUR,168,p4,0.967366667584199
+catboost_once,unadjusted,UCI,1,p1,0.9420713722573133
+catboost_once,unadjusted,UCI,1,p2,0.9647747756038451
+catboost_once,unadjusted,UCI,1,p3,0.959516511665259
+catboost_once,unadjusted,UCI,1,p4,0.9773074002454202
+catboost_once,unadjusted,UCI,24,p1,0.9411684164282029
+catboost_once,unadjusted,UCI,24,p2,0.9476726471108652
+catboost_once,unadjusted,UCI,24,p3,0.9846372341814629
+catboost_once,unadjusted,UCI,24,p4,1.0124119622722652
+catboost_once,unadjusted,UCI,168,p1,0.9530673788448292
+catboost_once,unadjusted,UCI,168,p2,0.9922988533991025
+catboost_once,unadjusted,UCI,168,p3,0.9783636183862475
+catboost_once,unadjusted,UCI,168,p4,0.9834308433518043
+catboost_once,unadjusted + correction,AUS,1,p1,0.9549390548404697
+catboost_once,unadjusted + correction,AUS,1,p2,0.956239441178915
+catboost_once,unadjusted + correction,AUS,1,p3,0.9440468572176475
+catboost_once,unadjusted + correction,AUS,1,p4,0.941578252106912
+catboost_once,unadjusted + correction,AUS,24,p1,1.003519738196763
+catboost_once,unadjusted + correction,AUS,24,p2,0.991212150750477
+catboost_once,unadjusted + correction,AUS,24,p3,0.987933127909273
+catboost_once,unadjusted + correction,AUS,24,p4,0.9917886260692718
+catboost_once,unadjusted + correction,AUS,168,p1,0.9718720882065434
+catboost_once,unadjusted + correction,AUS,168,p2,0.9522440734485111
+catboost_once,unadjusted + correction,AUS,168,p3,0.9316178834256403
+catboost_once,unadjusted + correction,AUS,168,p4,1.0072284171378234
+catboost_once,unadjusted + correction,EUR,1,p1,0.9414166728853047
+catboost_once,unadjusted + correction,EUR,1,p2,0.9586764528433828
+catboost_once,unadjusted + correction,EUR,1,p3,0.9536865659918207
+catboost_once,unadjusted + correction,EUR,1,p4,0.9523424924489066
+catboost_once,unadjusted + correction,EUR,24,p1,0.9802177569166388
+catboost_once,unadjusted + correction,EUR,24,p2,0.9930131419776802
+catboost_once,unadjusted + correction,EUR,24,p3,0.9712519839170747
+catboost_once,unadjusted + correction,EUR,24,p4,0.9945610372526603
+catboost_once,unadjusted + correction,EUR,168,p1,0.9658870625022337
+catboost_once,unadjusted + correction,EUR,168,p2,1.0266857545782735
+catboost_once,unadjusted + correction,EUR,168,p3,0.9614206046323405
+catboost_once,unadjusted + correction,EUR,168,p4,0.9521404076675715
+catboost_once,unadjusted + correction,UCI,1,p1,0.9474259941810648
+catboost_once,unadjusted + correction,UCI,1,p2,0.9675446682825182
+catboost_once,unadjusted + correction,UCI,1,p3,0.9623254582716824
+catboost_once,unadjusted + correction,UCI,1,p4,0.9783946962020426
+catboost_once,unadjusted + correction,UCI,24,p1,0.9391469332507851
+catboost_once,unadjusted + correction,UCI,24,p2,0.9609525447795428
+catboost_once,unadjusted + correction,UCI,24,p3,0.9838749430803619
+catboost_once,unadjusted + correction,UCI,24,p4,1.0173326307635562
+catboost_once,unadjusted + correction,UCI,168,p1,0.9565334280842924
+catboost_once,unadjusted + correction,UCI,168,p2,0.9787219435844411
+catboost_once,unadjusted + correction,UCI,168,p3,0.9750559216416254
+catboost_once,unadjusted + correction,UCI,168,p4,0.9737383643409294
+catboost_once,adjusted,AUS,1,p1,0.9115989795431156
+catboost_once,adjusted,AUS,1,p2,0.9326042998831033
+catboost_once,adjusted,AUS,1,p3,0.9136754390093605
+catboost_once,adjusted,AUS,1,p4,0.9062588584591774
+catboost_once,adjusted,AUS,24,p1,1.0012656707029295
+catboost_once,adjusted,AUS,24,p2,0.9917796008312338
+catboost_once,adjusted,AUS,24,p3,1.0000748316271035
+catboost_once,adjusted,AUS,24,p4,0.9829365358422056
+catboost_once,adjusted,AUS,168,p1,0.9816153742429954
+catboost_once,adjusted,AUS,168,p2,0.9683471588661228
+catboost_once,adjusted,AUS,168,p3,0.9564448738994484
+catboost_once,adjusted,AUS,168,p4,0.9877160705007061
+catboost_once,adjusted,EUR,1,p1,0.9030677447679138
+catboost_once,adjusted,EUR,1,p2,0.9176184699820725
+catboost_once,adjusted,EUR,1,p3,0.9314838050951706
+catboost_once,adjusted,EUR,1,p4,0.9273385129428627
+catboost_once,adjusted,EUR,24,p1,0.9771749412030226
+catboost_once,adjusted,EUR,24,p2,0.9720979820855059
+catboost_once,adjusted,EUR,24,p3,0.9503289756676043
+catboost_once,adjusted,EUR,24,p4,0.9814712184146158
+catboost_once,adjusted,EUR,168,p1,0.9752734999527547
+catboost_once,adjusted,EUR,168,p2,0.9764162584304821
+catboost_once,adjusted,EUR,168,p3,0.9802818419340259
+catboost_once,adjusted,EUR,168,p4,0.9805273322582783
+catboost_once,adjusted,UCI,1,p1,0.9305097302394002
+catboost_once,adjusted,UCI,1,p2,0.9642131732531286
+catboost_once,adjusted,UCI,1,p3,0.9598981182744558
+catboost_once,adjusted,UCI,1,p4,0.9766543045528892
+catboost_once,adjusted,UCI,24,p1,0.9338403482497901
+catboost_once,adjusted,UCI,24,p2,0.950774190929881
+catboost_once,adjusted,UCI,24,p3,0.9813857593550184
+catboost_once,adjusted,UCI,24,p4,1.011220003487089
+catboost_once,adjusted,UCI,168,p1,0.9275901472882121
+catboost_once,adjusted,UCI,168,p2,0.9939295681788154
+catboost_once,adjusted,UCI,168,p3,0.9597286228094901
+catboost_once,adjusted,UCI,168,p4,0.9712757950790593
+catboost_once,adjusted + correction,AUS,1,p1,0.954234790863139
+catboost_once,adjusted + correction,AUS,1,p2,0.9558256144524849
+catboost_once,adjusted + correction,AUS,1,p3,0.9457137639571289
+catboost_once,adjusted + correction,AUS,1,p4,0.9410153409886955
+catboost_once,adjusted + correction,AUS,24,p1,1.0011932898459346
+catboost_once,adjusted + correction,AUS,24,p2,0.986007936704156
+catboost_once,adjusted + correction,AUS,24,p3,0.9939923445702684
+catboost_once,adjusted + correction,AUS,24,p4,0.9816781631630731
+catboost_once,adjusted + correction,AUS,168,p1,0.9843566090098993
+catboost_once,adjusted + correction,AUS,168,p2,0.9537908812385629
+catboost_once,adjusted + correction,AUS,168,p3,0.9553046883996067
+catboost_once,adjusted + correction,AUS,168,p4,0.9839174666258479
+catboost_once,adjusted + correction,EUR,1,p1,0.9398645193528108
+catboost_once,adjusted + correction,EUR,1,p2,0.9569694515628026
+catboost_once,adjusted + correction,EUR,1,p3,0.9532101806276436
+catboost_once,adjusted + correction,EUR,1,p4,0.9525672430136579
+catboost_once,adjusted + correction,EUR,24,p1,0.9729886623489491
+catboost_once,adjusted + correction,EUR,24,p2,0.9756527230737974
+catboost_once,adjusted + correction,EUR,24,p3,0.9646059752105335
+catboost_once,adjusted + correction,EUR,24,p4,0.9980132175129954
+catboost_once,adjusted + correction,EUR,168,p1,0.9663839013391439
+catboost_once,adjusted + correction,EUR,168,p2,0.9470182507679705
+catboost_once,adjusted + correction,EUR,168,p3,0.948771137023391
+catboost_once,adjusted + correction,EUR,168,p4,0.9703898248935412
+catboost_once,adjusted + correction,UCI,1,p1,0.9412050612649757
+catboost_once,adjusted + correction,UCI,1,p2,0.9666030301891418
+catboost_once,adjusted + correction,UCI,1,p3,0.9629408969227435
+catboost_once,adjusted + correction,UCI,1,p4,0.9776125186789418
+catboost_once,adjusted + correction,UCI,24,p1,0.9324519995610473
+catboost_once,adjusted + correction,UCI,24,p2,0.9629245619115128
+catboost_once,adjusted + correction,UCI,24,p3,0.980640648772459
+catboost_once,adjusted + correction,UCI,24,p4,1.0161709498150353
+catboost_once,adjusted + correction,UCI,168,p1,0.9368693188885124
+catboost_once,adjusted + correction,UCI,168,p2,0.9781794470629812
+catboost_once,adjusted + correction,UCI,168,p3,0.9538477847099994
+catboost_once,adjusted + correction,UCI,168,p4,0.9652161205511468
+catboost_monthly,unadjusted,AUS,1,p1,0.9308617075305248
+catboost_monthly,unadjusted,AUS,1,p2,0.9482871814577918
+catboost_monthly,unadjusted,AUS,1,p3,0.9235489140722896
+catboost_monthly,unadjusted,AUS,1,p4,0.9203213056532914
+catboost_monthly,unadjusted,AUS,24,p1,1.0105377016285462
+catboost_monthly,unadjusted,AUS,24,p2,1.0026926934935751
+catboost_monthly,unadjusted,AUS,24,p3,0.9968349218655818
+catboost_monthly,unadjusted,AUS,24,p4,1.002266390212735
+catboost_monthly,unadjusted,AUS,168,p1,0.9768935630482141
+catboost_monthly,unadjusted,AUS,168,p2,0.9705818125976844
+catboost_monthly,unadjusted,AUS,168,p3,0.9486540941996366
+catboost_monthly,unadjusted,AUS,168,p4,1.0135909954979812
+catboost_monthly,unadjusted,EUR,1,p1,0.9161153738427603
+catboost_monthly,unadjusted,EUR,1,p2,0.9198418828220458
+catboost_monthly,unadjusted,EUR,1,p3,0.9410262543422719
+catboost_monthly,unadjusted,EUR,1,p4,0.9376591867683385
+catboost_monthly,unadjusted,EUR,24,p1,0.9918195872357859
+catboost_monthly,unadjusted,EUR,24,p2,0.9993754025759998
+catboost_monthly,unadjusted,EUR,24,p3,0.9664355772268127
+catboost_monthly,unadjusted,EUR,24,p4,0.9730622305922915
+catboost_monthly,unadjusted,EUR,168,p1,0.9838210335927037
+catboost_monthly,unadjusted,EUR,168,p2,1.0616563494810634
+catboost_monthly,unadjusted,EUR,168,p3,0.9931702283980708
+catboost_monthly,unadjusted,EUR,168,p4,0.9458010065353795
+catboost_monthly,unadjusted,UCI,1,p1,0.9761060229222671
+catboost_monthly,unadjusted,UCI,1,p2,0.9705129078534626
+catboost_monthly,unadjusted,UCI,1,p3,0.9700505847983488
+catboost_monthly,unadjusted,UCI,1,p4,0.9784853210628579
+catboost_monthly,unadjusted,UCI,24,p1,0.9464604729334193
+catboost_monthly,unadjusted,UCI,24,p2,0.9632617686791402
+catboost_monthly,unadjusted,UCI,24,p3,0.9858279632209361
+catboost_monthly,unadjusted,UCI,24,p4,1.0088847291530734
+catboost_monthly,unadjusted,UCI,168,p1,0.9513735444579489
+catboost_monthly,unadjusted,UCI,168,p2,0.9651205736985958
+catboost_monthly,unadjusted,UCI,168,p3,0.97268318471972
+catboost_monthly,unadjusted,UCI,168,p4,0.9704202179738303
+catboost_monthly,unadjusted + correction,AUS,1,p1,0.9671857137611817
+catboost_monthly,unadjusted + correction,AUS,1,p2,0.9684429897635628
+catboost_monthly,unadjusted + correction,AUS,1,p3,0.9540636662092765
+catboost_monthly,unadjusted + correction,AUS,1,p4,0.9535620931524033
+catboost_monthly,unadjusted + correction,AUS,24,p1,1.0093066928168057
+catboost_monthly,unadjusted + correction,AUS,24,p2,0.9943958450193757
+catboost_monthly,unadjusted + correction,AUS,24,p3,0.9898458209391398
+catboost_monthly,unadjusted + correction,AUS,24,p4,1.0012602977346674
+catboost_monthly,unadjusted + correction,AUS,168,p1,0.9754799718160964
+catboost_monthly,unadjusted + correction,AUS,168,p2,0.9573193361469806
+catboost_monthly,unadjusted + correction,AUS,168,p3,0.9474492069102717
+catboost_monthly,unadjusted + correction,AUS,168,p4,1.0114069801914918
+catboost_monthly,unadjusted + correction,EUR,1,p1,0.9505736651676042
+catboost_monthly,unadjusted + correction,EUR,1,p2,0.9574453235525572
+catboost_monthly,unadjusted + correction,EUR,1,p3,0.9601591101917463
+catboost_monthly,unadjusted + correction,EUR,1,p4,0.9621340680027215
+catboost_monthly,unadjusted + correction,EUR,24,p1,0.9833279613857834
+catboost_monthly,unadjusted + correction,EUR,24,p2,0.9986263623841694
+catboost_monthly,unadjusted + correction,EUR,24,p3,0.9768567671560261
+catboost_monthly,unadjusted + correction,EUR,24,p4,0.9910720037882035
+catboost_monthly,unadjusted + correction,EUR,168,p1,0.9726562742459253
+catboost_monthly,unadjusted + correction,EUR,168,p2,1.0350730957448224
+catboost_monthly,unadjusted + correction,EUR,168,p3,0.9571320556009584
+catboost_monthly,unadjusted + correction,EUR,168,p4,0.9236953670033969
+catboost_monthly,unadjusted + correction,UCI,1,p1,0.9744563215964948
+catboost_monthly,unadjusted + correction,UCI,1,p2,0.9724402957858398
+catboost_monthly,unadjusted + correction,UCI,1,p3,0.972334457833396
+catboost_monthly,unadjusted + correction,UCI,1,p4,0.979211074658378
+catboost_monthly,unadjusted + correction,UCI,24,p1,0.9434441420719192
+catboost_monthly,unadjusted + correction,UCI,24,p2,0.9700640904132212
+catboost_monthly,unadjusted + correction,UCI,24,p3,0.9840058988977297
+catboost_monthly,unadjusted + correction,UCI,24,p4,1.012913726364991
+catboost_monthly,unadjusted + correction,UCI,168,p1,0.9483277303464243
+catboost_monthly,unadjusted + correction,UCI,168,p2,0.9489993929939492
+catboost_monthly,unadjusted + correction,UCI,168,p3,0.9684143323986962
+catboost_monthly,unadjusted + correction,UCI,168,p4,0.9622141707369243
+catboost_monthly,adjusted,AUS,1,p1,0.9304455562967171
+catboost_monthly,adjusted,AUS,1,p2,0.9480075663506036
+catboost_monthly,adjusted,AUS,1,p3,0.9246173077515408
+catboost_monthly,adjusted,AUS,1,p4,0.9201536817243238
+catboost_monthly,adjusted,AUS,24,p1,1.008218689894818
+catboost_monthly,adjusted,AUS,24,p2,0.9922344961598122
+catboost_monthly,adjusted,AUS,24,p3,1.0013922695324866
+catboost_monthly,adjusted,AUS,24,p4,0.9914577614068998
+catboost_monthly,adjusted,AUS,168,p1,0.9835038619394073
+catboost_monthly,adjusted,AUS,168,p2,0.96841930906896
+catboost_monthly,adjusted,AUS,168,p3,0.9701482348467514
+catboost_monthly,adjusted,AUS,168,p4,0.9860446303598531
+catboost_monthly,adjusted,EUR,1,p1,0.9146960392283248
+catboost_monthly,adjusted,EUR,1,p2,0.9184046483562602
+catboost_monthly,adjusted,EUR,1,p3,0.9389645548974701
+catboost_monthly,adjusted,EUR,1,p4,0.9378955532002007
+catboost_monthly,adjusted,EUR,24,p1,0.9831527924075958
+catboost_monthly,adjusted,EUR,24,p2,0.9802573123304682
+catboost_monthly,adjusted,EUR,24,p3,0.9537456415321869
+catboost_monthly,adjusted,EUR,24,p4,0.978418386473706
+catboost_monthly,adjusted,EUR,168,p1,0.9873931478002211
+catboost_monthly,adjusted,EUR,168,p2,0.9782362383759027
+catboost_monthly,adjusted,EUR,168,p3,0.9648555400348667
+catboost_monthly,adjusted,EUR,168,p4,0.9575199823811176
+catboost_monthly,adjusted,UCI,1,p1,0.9650927861158638
+catboost_monthly,adjusted,UCI,1,p2,0.969328000380059
+catboost_monthly,adjusted,UCI,1,p3,0.9699387685613416
+catboost_monthly,adjusted,UCI,1,p4,0.9781252449552749
+catboost_monthly,adjusted,UCI,24,p1,0.9321921911377249
+catboost_monthly,adjusted,UCI,24,p2,0.9639020279652696
+catboost_monthly,adjusted,UCI,24,p3,0.9822883147067226
+catboost_monthly,adjusted,UCI,24,p4,1.0057242420474222
+catboost_monthly,adjusted,UCI,168,p1,0.8954414890214286
+catboost_monthly,adjusted,UCI,168,p2,0.9682569041588835
+catboost_monthly,adjusted,UCI,168,p3,0.9507838225543422
+catboost_monthly,adjusted,UCI,168,p4,0.9582072124265708
+catboost_monthly,adjusted + correction,AUS,1,p1,0.9669855172067635
+catboost_monthly,adjusted + correction,AUS,1,p2,0.9679906604721769
+catboost_monthly,adjusted + correction,AUS,1,p3,0.9550350513826262
+catboost_monthly,adjusted + correction,AUS,1,p4,0.9528474413304788
+catboost_monthly,adjusted + correction,AUS,24,p1,1.0071016591818984
+catboost_monthly,adjusted + correction,AUS,24,p2,0.9870050224434832
+catboost_monthly,adjusted + correction,AUS,24,p3,0.9946916214995014
+catboost_monthly,adjusted + correction,AUS,24,p4,0.9900498735225508
+catboost_monthly,adjusted + correction,AUS,168,p1,0.9843167836592726
+catboost_monthly,adjusted + correction,AUS,168,p2,0.9517513649429648
+catboost_monthly,adjusted + correction,AUS,168,p3,0.9661286102268768
+catboost_monthly,adjusted + correction,AUS,168,p4,0.9819345140742202
+catboost_monthly,adjusted + correction,EUR,1,p1,0.9486362534373558
+catboost_monthly,adjusted + correction,EUR,1,p2,0.9560352624101122
+catboost_monthly,adjusted + correction,EUR,1,p3,0.9579339780620728
+catboost_monthly,adjusted + correction,EUR,1,p4,0.9623582644967564
+catboost_monthly,adjusted + correction,EUR,24,p1,0.9758550793298771
+catboost_monthly,adjusted + correction,EUR,24,p2,0.981880056587925
+catboost_monthly,adjusted + correction,EUR,24,p3,0.9683266381547533
+catboost_monthly,adjusted + correction,EUR,24,p4,0.9946513905774131
+catboost_monthly,adjusted + correction,EUR,168,p1,0.9755074167280123
+catboost_monthly,adjusted + correction,EUR,168,p2,0.9488509578101598
+catboost_monthly,adjusted + correction,EUR,168,p3,0.936249165167701
+catboost_monthly,adjusted + correction,EUR,168,p4,0.939591380536892
+catboost_monthly,adjusted + correction,UCI,1,p1,0.9662640198059319
+catboost_monthly,adjusted + correction,UCI,1,p2,0.9712896532189467
+catboost_monthly,adjusted + correction,UCI,1,p3,0.9722696506920055
+catboost_monthly,adjusted + correction,UCI,1,p4,0.9786741241966498
+catboost_monthly,adjusted + correction,UCI,24,p1,0.9320637131070103
+catboost_monthly,adjusted + correction,UCI,24,p2,0.9702635677204572
+catboost_monthly,adjusted + correction,UCI,24,p3,0.9804602657751131
+catboost_monthly,adjusted + correction,UCI,24,p4,1.010278664861967
+catboost_monthly,adjusted + correction,UCI,168,p1,0.9138924932037793
+catboost_monthly,adjusted + correction,UCI,168,p2,0.9498529954160998
+catboost_monthly,adjusted + correction,UCI,168,p3,0.944207190924302
+catboost_monthly,adjusted + correction,UCI,168,p4,0.954060613131278
+kalman_regression,plain,AUS,1,p1,0.8833337141173255
+kalman_regression,plain,AUS,1,p2,0.9168506121337461
+kalman_regression,plain,AUS,1,p3,0.9047553855951878
+kalman_regression,plain,AUS,1,p4,0.9107292922481289
+kalman_regression,plain,AUS,24,p1,0.9779918602400188
+kalman_regression,plain,AUS,24,p2,0.9834409915262606
+kalman_regression,plain,AUS,24,p3,0.9723044108884812
+kalman_regression,plain,AUS,24,p4,0.9848225614659665
+kalman_regression,plain,AUS,168,p1,0.9321482965929798
+kalman_regression,plain,AUS,168,p2,0.9554934343691579
+kalman_regression,plain,AUS,168,p3,0.9639394742190389
+kalman_regression,plain,AUS,168,p4,0.9775340766703048
+kalman_regression,plain,EUR,1,p1,0.8727592005850062
+kalman_regression,plain,EUR,1,p2,0.8936911968384734
+kalman_regression,plain,EUR,1,p3,0.9070208684126085
+kalman_regression,plain,EUR,1,p4,0.9065264324908044
+kalman_regression,plain,EUR,24,p1,0.943782248019266
+kalman_regression,plain,EUR,24,p2,0.9885864489771804
+kalman_regression,plain,EUR,24,p3,0.9615735115797114
+kalman_regression,plain,EUR,24,p4,0.9709253327373054
+kalman_regression,plain,EUR,168,p1,0.9412965282131969
+kalman_regression,plain,EUR,168,p2,0.9817093255581246
+kalman_regression,plain,EUR,168,p3,0.7973513743699331
+kalman_regression,plain,EUR,168,p4,0.9561750617188309
+kalman_regression,plain,UCI,1,p1,0.9533229296346324
+kalman_regression,plain,UCI,1,p2,0.9658201075179167
+kalman_regression,plain,UCI,1,p3,0.9665692949337136
+kalman_regression,plain,UCI,1,p4,0.959860737906739
+kalman_regression,plain,UCI,24,p1,0.9368448220148075
+kalman_regression,plain,UCI,24,p2,0.9563795167801952
+kalman_regression,plain,UCI,24,p3,0.9737429368578453
+kalman_regression,plain,UCI,24,p4,0.9800938703603065
+kalman_regression,plain,UCI,168,p1,0.8917047563695617
+kalman_regression,plain,UCI,168,p2,0.9396436258074332
+kalman_regression,plain,UCI,168,p3,0.9625823202229884
+kalman_regression,plain,UCI,168,p4,0.9333812885809951
+kalman_regression,plain + correction,AUS,1,p1,0.9223656799686384
+kalman_regression,plain + correction,AUS,1,p2,0.9401752806262973
+kalman_regression,plain + correction,AUS,1,p3,0.9342341241231918
+kalman_regression,plain + correction,AUS,1,p4,0.9445716599996367
+kalman_regression,plain + correction,AUS,24,p1,0.9786668386366283
+kalman_regression,plain + correction,AUS,24,p2,0.9752791139262927
+kalman_regression,plain + correction,AUS,24,p3,0.9686600475613104
+kalman_regression,plain + correction,AUS,24,p4,0.9811747689096508
+kalman_regression,plain + correction,AUS,168,p1,0.9276240463506845
+kalman_regression,plain + correction,AUS,168,p2,0.9485439397956895
+kalman_regression,plain + correction,AUS,168,p3,0.9633167595594883
+kalman_regression,plain + correction,AUS,168,p4,0.9737106867477441
+kalman_regression,plain + correction,EUR,1,p1,0.9098445269155948
+kalman_regression,plain + correction,EUR,1,p2,0.9238463198845547
+kalman_regression,plain + correction,EUR,1,p3,0.926418824322863
+kalman_regression,plain + correction,EUR,1,p4,0.9325330927319909
+kalman_regression,plain + correction,EUR,24,p1,0.938856263528795
+kalman_regression,plain + correction,EUR,24,p2,0.9893867189498411
+kalman_regression,plain + correction,EUR,24,p3,0.9651573681604376
+kalman_regression,plain + correction,EUR,24,p4,0.9887435753715577
+kalman_regression,plain + correction,EUR,168,p1,0.9488308267787684
+kalman_regression,plain + correction,EUR,168,p2,0.9597555546548571
+kalman_regression,plain + correction,EUR,168,p3,0.8205448273936095
+kalman_regression,plain + correction,EUR,168,p4,0.9449243422747181
+kalman_regression,plain + correction,UCI,1,p1,0.9530515535023486
+kalman_regression,plain + correction,UCI,1,p2,0.9692395335193121
+kalman_regression,plain + correction,UCI,1,p3,0.9686324948597298
+kalman_regression,plain + correction,UCI,1,p4,0.9602210823706356
+kalman_regression,plain + correction,UCI,24,p1,0.9347491943845347
+kalman_regression,plain + correction,UCI,24,p2,0.9586773875873695
+kalman_regression,plain + correction,UCI,24,p3,0.9722224221410045
+kalman_regression,plain + correction,UCI,24,p4,0.9804326759310446
+kalman_regression,plain + correction,UCI,168,p1,0.8857960007944666
+kalman_regression,plain + correction,UCI,168,p2,0.9214548358492721
+kalman_regression,plain + correction,UCI,168,p3,0.9502846575338703
+kalman_regression,plain + correction,UCI,168,p4,0.9323388250826584
+kalman_combination,plain,AUS,1,p1,0.9220275588664345
+kalman_combination,plain,AUS,1,p2,0.9042873244345675
+kalman_combination,plain,AUS,1,p3,0.901178335236545
+kalman_combination,plain,AUS,1,p4,0.9060663883966064
+kalman_combination,plain,AUS,24,p1,0.9566389997650554
+kalman_combination,plain,AUS,24,p2,0.9492667851309832
+kalman_combination,plain,AUS,24,p3,0.9664379628641143
+kalman_combination,plain,AUS,24,p4,0.9746438783895771
+kalman_combination,plain,AUS,168,p1,0.9046280843959489
+kalman_combination,plain,AUS,168,p2,0.9453718970509893
+kalman_combination,plain,AUS,168,p3,0.9365402226158709
+kalman_combination,plain,AUS,168,p4,0.9687945797904889
+kalman_combination,plain,EUR,1,p1,0.8501443517772054
+kalman_combination,plain,EUR,1,p2,0.8278952189212815
+kalman_combination,plain,EUR,1,p3,0.8628380942161407
+kalman_combination,plain,EUR,1,p4,0.8405639635593553
+kalman_combination,plain,EUR,24,p1,0.9539639338555053
+kalman_combination,plain,EUR,24,p2,0.9240312702208938
+kalman_combination,plain,EUR,24,p3,0.9570805914280085
+kalman_combination,plain,EUR,24,p4,0.9173743742542414
+kalman_combination,plain,EUR,168,p1,0.8951802594026677
+kalman_combination,plain,EUR,168,p2,0.897219938639007
+kalman_combination,plain,EUR,168,p3,0.7443145866039572
+kalman_combination,plain,EUR,168,p4,0.8833049119791558
+kalman_combination,plain,UCI,1,p1,0.961589890743451
+kalman_combination,plain,UCI,1,p2,0.9499759096231803
+kalman_combination,plain,UCI,1,p3,0.9758603025344267
+kalman_combination,plain,UCI,1,p4,0.9428272784000099
+kalman_combination,plain,UCI,24,p1,0.9522121782333862
+kalman_combination,plain,UCI,24,p2,0.9494662515224093
+kalman_combination,plain,UCI,24,p3,0.9931562421068736
+kalman_combination,plain,UCI,24,p4,0.9631681182932569
+kalman_combination,plain,UCI,168,p1,0.9249424419991018
+kalman_combination,plain,UCI,168,p2,0.9871543015530512
+kalman_combination,plain,UCI,168,p3,0.9794725423018629
+kalman_combination,plain,UCI,168,p4,0.9660110533082567
+kalman_combination,plain + correction,AUS,1,p1,0.988478402447282
+kalman_combination,plain + correction,AUS,1,p2,0.9790892358164457
+kalman_combination,plain + correction,AUS,1,p3,0.9819423780458243
+kalman_combination,plain + correction,AUS,1,p4,0.9742575710024428
+kalman_combination,plain + correction,AUS,24,p1,0.9644783305536085
+kalman_combination,plain + correction,AUS,24,p2,0.9431212489097232
+kalman_combination,plain + correction,AUS,24,p3,0.9643889141664062
+kalman_combination,plain + correction,AUS,24,p4,0.9754619637912979
+kalman_combination,plain + correction,AUS,168,p1,0.9049927642505924
+kalman_combination,plain + correction,AUS,168,p2,0.9341726011920543
+kalman_combination,plain + correction,AUS,168,p3,0.9296482656829791
+kalman_combination,plain + correction,AUS,168,p4,0.9813732699254192
+kalman_combination,plain + correction,EUR,1,p1,0.9525191017347547
+kalman_combination,plain + correction,EUR,1,p2,0.9351955467441204
+kalman_combination,plain + correction,EUR,1,p3,0.932093150855531
+kalman_combination,plain + correction,EUR,1,p4,0.9422516684099539
+kalman_combination,plain + correction,EUR,24,p1,0.9547851415070692
+kalman_combination,plain + correction,EUR,24,p2,0.922824173195604
+kalman_combination,plain + correction,EUR,24,p3,0.9601277372596619
+kalman_combination,plain + correction,EUR,24,p4,0.9332771445811953
+kalman_combination,plain + correction,EUR,168,p1,0.8996739288316012
+kalman_combination,plain + correction,EUR,168,p2,0.8693489259224418
+kalman_combination,plain + correction,EUR,168,p3,0.8043891722469545
+kalman_combination,plain + correction,EUR,168,p4,0.8669649369112822
+kalman_combination,plain + correction,UCI,1,p1,0.9618122966301051
+kalman_combination,plain + correction,UCI,1,p2,0.957823068530195
+kalman_combination,plain + correction,UCI,1,p3,0.9823669618188211
+kalman_combination,plain + correction,UCI,1,p4,0.9472557120926869
+kalman_combination,plain + correction,UCI,24,p1,0.9504083868765875
+kalman_combination,plain + correction,UCI,24,p2,0.9494119787794065
+kalman_combination,plain + correction,UCI,24,p3,0.9919555936834973
+kalman_combination,plain + correction,UCI,24,p4,0.9591124678073552
+kalman_combination,plain + correction,UCI,168,p1,0.9195665391066772
+kalman_combination,plain + correction,UCI,168,p2,0.9720315010630616
+kalman_combination,plain + correction,UCI,168,p3,0.971330997508974
+kalman_combination,plain + correction,UCI,168,p4,0.9574158127863955

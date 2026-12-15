@@ -1,0 +1,37 @@
+largest difference from the stored confirmation forecasts: 4.44e-16
+
+=== 24 h ===
+            method  coverage  winkler_change  width_change  winkler_AUS  winkler_EUR  winkler_UCI
+           current     89.76            0.00          0.00         0.00         0.00         0.00
+early 1h W168 g0.5     89.75            0.88          1.61         0.59         1.10         0.95
+ early 1h W24 g0.5     89.75            1.56          2.97         2.06         1.26         1.36
+         step 0.02     87.76            2.19         -2.78         1.09         2.52         2.98
+early 1h W168 g1.0     89.75            2.89          4.84         2.09         3.26         3.32
+     own W168 g0.5     89.76            3.33          5.40         3.30         3.57         3.12
+      own W24 g0.5     89.88            6.80         11.24         7.88         7.06         5.49
+         step 0.05     84.66            7.78         -5.28         5.99         9.22         8.16
+ early 1h W24 g1.0     89.77            8.37         13.20        10.41         8.42         6.32
+     own W168 g1.0     89.80           10.39         16.16        10.55        11.53         9.12
+      own W24 g1.0     89.90           32.80         48.07        36.95        39.01        23.02
+
+=== 168 h ===
+             method  coverage  winkler_change  width_change  winkler_AUS  winkler_EUR  winkler_UCI
+            current     87.01            0.00          0.00         0.00         0.00         0.00
+ early 1h W168 g0.5     87.00            1.55          2.36         1.24         1.35         2.07
+  early 1h W24 g0.5     87.20            2.49          4.86         2.90         1.72         2.87
+ early 1h W168 g1.0     86.94            5.03          7.61         3.30         4.89         6.94
+early 24h W168 g0.5     86.86            5.29          7.97         6.45         5.08         4.35
+ early 24h W24 g0.5     87.38            8.75         14.80        12.75         8.14         5.49
+      own W168 g0.5     86.89            9.47         14.76         8.29        10.25         9.87
+          step 0.02     82.06            9.55         -3.46         7.74         8.17        12.83
+  early 1h W24 g1.0     87.44           10.76         18.37        11.70         9.35        11.24
+       own W24 g0.5     87.30           12.43         20.44        12.40        14.68        10.24
+early 24h W168 g1.0     86.57           16.62         24.49        18.28        17.79        13.85
+          step 0.05     78.32           19.13         -5.02        17.17        16.51        23.85
+      own W168 g1.0     86.34           33.04         47.33        26.78        38.56        34.06
+ early 24h W24 g1.0     87.63           38.32         58.90        48.89        45.11        22.48
+       own W24 g1.0     87.26           54.30         82.28        47.01        72.02        45.26
+
+best control 9.47 %; passing candidates: []
+causality check, signal 1 h: largest change before the cut 0
+causality check, signal 24 h: largest change before the cut 0

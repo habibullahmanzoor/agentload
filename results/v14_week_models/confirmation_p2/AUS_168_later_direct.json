@@ -1,0 +1,35 @@
+{
+  "dataset": "AUS",
+  "origin": "",
+  "variant": "direct",
+  "seconds": 100.33621644973755,
+  "audit": [
+    {
+      "refit_time": "2025-04-05 00:00:00",
+      "train_last_target": "2025-01-05 00:00:00",
+      "validation_last_target": "2025-04-05 00:00:00",
+      "known_last_target": "2025-04-05 00:00:00",
+      "first_issue": "2025-04-05 00:00:00",
+      "trees": 277,
+      "validation_mae": 0.10064505024334376
+    },
+    {
+      "refit_time": "2025-05-05 00:00:00",
+      "train_last_target": "2025-02-04 00:00:00",
+      "validation_last_target": "2025-05-05 00:00:00",
+      "known_last_target": "2025-05-05 00:00:00",
+      "first_issue": "2025-05-05 00:00:00",
+      "trees": 323,
+      "validation_mae": 0.08577853908747077
+    },
+    {
+      "refit_time": "2025-06-04 00:00:00",
+      "train_last_target": "2025-03-06 00:00:00",
+      "validation_last_target": "2025-06-04 00:00:00",
+      "known_last_target": "2025-06-04 00:00:00",
+      "first_issue": "2025-06-04 00:00:00",
+      "trees": 726,
+      "validation_mae": 0.0699826821976658
+    }
+  ]
+}

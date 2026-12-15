@@ -1,0 +1,10 @@
+{
+  "PROCTHROTTLEMAX": {
+    "ac": 100,
+    "dc": 100
+  },
+  "PROCTHROTTLEMAX1": {
+    "ac": 100,
+    "dc": 100
+  }
+}

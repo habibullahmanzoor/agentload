@@ -1,0 +1,22 @@
+{
+  "test": "test5",
+  "development_only": true,
+  "seeds": [
+    7,
+    11,
+    23,
+    42,
+    101
+  ],
+  "adaptive": false,
+  "half": false,
+  "horizon_specialists": true,
+  "candidate_168h_weather_features": "zero placeholders",
+  "legacy_GEF_references_and_short_branches_use_issue_time_weather": false,
+  "strengthened_panel_available": true,
+  "lightgbm_1h_tree_cap": 10000,
+  "lower_than_every_reference_at_168h": true,
+  "strict_advancement": true,
+  "full_panel_source_guardrail_passed": false,
+  "all_three_leads_lower_than_every_benchmark": true
+}

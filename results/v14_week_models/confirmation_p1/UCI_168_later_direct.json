@@ -1,0 +1,35 @@
+{
+  "dataset": "UCI",
+  "origin": "",
+  "variant": "direct",
+  "seconds": 97.86740374565125,
+  "audit": [
+    {
+      "refit_time": "2014-01-05 00:00:00",
+      "train_last_target": "2013-10-07 00:00:00",
+      "validation_last_target": "2014-01-05 00:00:00",
+      "known_last_target": "2014-01-05 00:00:00",
+      "first_issue": "2014-01-05 00:00:00",
+      "trees": 262,
+      "validation_mae": 0.05647983945926194
+    },
+    {
+      "refit_time": "2014-02-04 00:00:00",
+      "train_last_target": "2013-11-06 00:00:00",
+      "validation_last_target": "2014-02-04 00:00:00",
+      "known_last_target": "2014-02-04 00:00:00",
+      "first_issue": "2014-02-04 00:00:00",
+      "trees": 409,
+      "validation_mae": 0.054889053614845085
+    },
+    {
+      "refit_time": "2014-03-06 00:00:00",
+      "train_last_target": "2013-12-06 00:00:00",
+      "validation_last_target": "2014-03-06 00:00:00",
+      "known_last_target": "2014-03-06 00:00:00",
+      "first_issue": "2014-03-06 00:00:00",
+      "trees": 467,
+      "validation_mae": 0.04277835373882086
+    }
+  ]
+}

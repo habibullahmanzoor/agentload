@@ -1,0 +1,16 @@
+{
+  "development_only": false,
+  "cases": 180,
+  "seeds": [
+    7,
+    11,
+    23,
+    42,
+    101
+  ],
+  "frozen_files_verified": 48,
+  "all_three_leads_lower_than_every_benchmark": true,
+  "final_confirmation": true,
+  "secondary_metrics_reported": true,
+  "scope": "Aggregate nMAE; source cells and significance reported separately"
+}

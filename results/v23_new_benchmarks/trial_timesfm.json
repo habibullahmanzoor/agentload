@@ -1,0 +1,24 @@
+[
+  {
+    "model": "timesfm",
+    "batch": 32,
+    "load_seconds": 2.0,
+    "windows": 768,
+    "seconds": 12.9,
+    "windows_per_second": 59.6,
+    "peak_gpu_gb": 1.76,
+    "gpu_c": 80.0,
+    "cpu_c": 99.1
+  },
+  {
+    "model": "timesfm",
+    "batch": 64,
+    "load_seconds": 1.7,
+    "windows": 768,
+    "seconds": 10.5,
+    "windows_per_second": 73.3,
+    "peak_gpu_gb": 3.54,
+    "gpu_c": 79.0,
+    "cpu_c": 96.1
+  }
+]

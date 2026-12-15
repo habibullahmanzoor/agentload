@@ -1,0 +1,78 @@
+{
+  "status": "verified: predeclared three-horizon aggregate nMAE criterion passed against all 22 benchmarks",
+  "previous_goal_turn_classification": "progress: complete confirmation and independent completion audit passed",
+  "blocked_audit": "BLOCKED_AUDIT.md",
+  "candidate": "agentload_horizon_specialists.forecast",
+  "historical_tests": {
+    "test1": {
+      "three_horizon_benchmark_pass": true,
+      "stronger_panel_available": false
+    },
+    "test2": {
+      "three_horizon_benchmark_pass": true,
+      "stronger_panel_available": false
+    },
+    "test3": {
+      "three_horizon_benchmark_pass": true,
+      "stronger_panel_available": false
+    },
+    "test4": {
+      "three_horizon_benchmark_pass": true,
+      "stronger_panel_available": true
+    },
+    "test5": {
+      "three_horizon_benchmark_pass": true,
+      "stronger_panel_available": true
+    }
+  },
+  "entry_point_check": "entry_point_check.json",
+  "all_trials_ledger": "all_development_results.csv",
+  "fresh_data_audit": "holdout_availability.json",
+  "eligible_candidate_countries": 9,
+  "eligible_candidate_clients": 129,
+  "cohort_draw_performed": true,
+  "new_confirmation_scored": true,
+  "confirmation_preparation": {
+    "report": "CONFIRMATION_PREPARATION.md",
+    "aemo_training_files_verified": 180,
+    "aemo_training_hourly_rows_per_region": 26304,
+    "aemo_training_missing_hours": 0,
+    "completed_hour_eligibility_audit_passed": true,
+    "replay_adapter_check": "adapter_check/verification.json",
+    "replay_adapter_passed": true,
+    "frozen_source_files_verified": 48,
+    "proposed_base_expert_jobs": 180,
+    "final_source_files_prepared": true,
+    "final_cohort_draw_performed": true,
+    "source_setup_implemented": true,
+    "execution_runner_implemented": true,
+    "pipeline_verification": "pipeline_verification.json",
+    "secondary_metric_adapter_verified": true,
+    "execution_guide": "FINAL_TEST_EXECUTION.md"
+  },
+  "pending_user_fact": null,
+  "provenance_record": "provenance.json",
+  "source_notes": [
+    "GEF historical frozen experts use issue-time temperature, documented in v15 WEATHER_AUDIT.md.",
+    "New global/local week models have zero temperature features; current tests4/5 sources are weather-free."
+  ],
+  "limits": [
+    "Aggregate nMAE wins do not imply every source or cell wins.",
+    "Test-5 week coverage 87.467%; interval score still worse than raw-refitted LightGBM.",
+    "All five historical tests were already examined, so results are development evidence."
+  ],
+  "active_research_processes": [],
+  "research_compute_finished": true,
+  "confirmation_manifest": "results/v20_confirmation/manifest.json",
+  "confirmation_run_status": "results/v20_confirmation/RUN_STATUS.json",
+  "temporary_cpu_limit_record": "results/v20_confirmation/power_guard_state.json",
+  "completion_requires_power_settings_restored": true,
+  "foundation_provenance_audit": "results/v20_confirmation/FOUNDATION_PROVENANCE.md",
+  "completion_requires_auxiliary_gpu_process_resumed_or_exited": true,
+  "completed_auxiliary_stages": [
+    "Chronos p1 and p2: committed; both GPU pacing guards finished and target processes exited",
+    "All six CPU prefetch batches: terminal success; 36/36 source/period/horizon cases saved; see prefetch_completion_audit.json"
+  ],
+  "completion_audit": "results/v20_confirmation/completion_audit.json",
+  "verified_result": "results/v20_confirmation/RESULT.md"
+}

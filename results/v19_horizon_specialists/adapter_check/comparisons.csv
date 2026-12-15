@@ -1,0 +1,139 @@
+against,horizon,source,change_pct
+frozen AgentLoad,1,all,0.0
+frozen AgentLoad,1,EUR,0.0
+frozen AgentLoad,24,all,-4.302676235744696
+frozen AgentLoad,24,EUR,-4.302676235744696
+frozen AgentLoad,168,all,-14.251970558053673
+frozen AgentLoad,168,EUR,-14.251970558053673
+"original, constant",1,all,-7.2386476194168585
+"original, constant",1,EUR,-7.2386476194168585
+"original, constant",24,all,-9.562765679041553
+"original, constant",24,EUR,-9.562765679041553
+"original, constant",168,all,-28.113983152359378
+"original, constant",168,EUR,-28.113983152359378
+"original, raw",1,all,-6.8765348260251935
+"original, raw",1,EUR,-6.8765348260251935
+"original, raw",24,all,-1.1110288504052712
+"original, raw",24,EUR,-1.1110288504052712
+"original, raw",168,all,6.482786875216684
+"original, raw",168,EUR,6.482786875216684
+"refit, constant",1,all,-7.350264132417584
+"refit, constant",1,EUR,-7.350264132417584
+"refit, constant",24,all,-9.962826132845002
+"refit, constant",24,EUR,-9.962826132845002
+"refit, constant",168,all,-28.211957541396515
+"refit, constant",168,EUR,-28.211957541396515
+"refit, raw",1,all,-6.997406216585144
+"refit, raw",1,EUR,-6.997406216585144
+"refit, raw",24,all,-0.9342335568393367
+"refit, raw",24,EUR,-0.9342335568393367
+"refit, raw",168,all,5.4623686321696
+"refit, raw",168,EUR,5.4623686321696
+"original, constant + correction",1,all,-5.842912108573017
+"original, constant + correction",1,EUR,-5.842912108573017
+"original, constant + correction",24,all,-6.068503972046146
+"original, constant + correction",24,EUR,-6.068503972046146
+"original, constant + correction",168,all,-15.30049821514603
+"original, constant + correction",168,EUR,-15.30049821514603
+"original, raw + correction",1,all,-5.5853297474383385
+"original, raw + correction",1,EUR,-5.5853297474383385
+"original, raw + correction",24,all,-0.4881618264286014
+"original, raw + correction",24,EUR,-0.4881618264286014
+"original, raw + correction",168,all,7.022282754184038
+"original, raw + correction",168,EUR,7.022282754184038
+"refit, constant + correction",1,all,-5.928153557774829
+"refit, constant + correction",1,EUR,-5.928153557774829
+"refit, constant + correction",24,all,-6.17617811262663
+"refit, constant + correction",24,EUR,-6.17617811262663
+"refit, constant + correction",168,all,-15.66872775598476
+"refit, constant + correction",168,EUR,-15.66872775598476
+"refit, raw + correction",1,all,-5.682780551133626
+"refit, raw + correction",1,EUR,-5.682780551133626
+"refit, raw + correction",24,all,-0.2446313793294741
+"refit, raw + correction",24,EUR,-0.2446313793294741
+"refit, raw + correction",168,all,6.343625957324717
+"refit, raw + correction",168,EUR,6.343625957324717
+original panel / ML-Poly,1,all,-3.535902952489456
+original panel / ML-Poly,1,EUR,-3.535902952489456
+original panel / ML-Poly,24,all,-6.240093333186281
+original panel / ML-Poly,24,EUR,-6.240093333186281
+original panel / ML-Poly,168,all,-17.69909849519865
+original panel / ML-Poly,168,EUR,-17.69909849519865
+original panel / ML-Poly+residual,1,all,-1.7958119702221054
+original panel / ML-Poly+residual,1,EUR,-1.7958119702221054
+original panel / ML-Poly+residual,24,all,-5.858291243219538
+original panel / ML-Poly+residual,24,EUR,-5.858291243219538
+original panel / ML-Poly+residual,168,all,-17.942835762557955
+original panel / ML-Poly+residual,168,EUR,-17.942835762557955
+original panel / ML-Poly per hour,1,all,-3.2486878427193333
+original panel / ML-Poly per hour,1,EUR,-3.2486878427193333
+original panel / ML-Poly per hour,24,all,-6.688617976349597
+original panel / ML-Poly per hour,24,EUR,-6.688617976349597
+original panel / ML-Poly per hour,168,all,-15.011923447658504
+original panel / ML-Poly per hour,168,EUR,-15.011923447658504
+original panel / Static ensemble,1,all,-18.498071747175064
+original panel / Static ensemble,1,EUR,-18.498071747175064
+original panel / Static ensemble,24,all,-23.29531458709334
+original panel / Static ensemble,24,EUR,-23.29531458709334
+original panel / Static ensemble,168,all,-23.31489494104105
+original panel / Static ensemble,168,EUR,-23.31489494104105
+original panel / LightGBM,1,all,-8.648789361621487
+original panel / LightGBM,1,EUR,-8.648789361621487
+original panel / LightGBM,24,all,-9.562765679041553
+original panel / LightGBM,24,EUR,-9.562765679041553
+original panel / LightGBM,168,all,-28.113983152359378
+original panel / LightGBM,168,EUR,-28.113983152359378
+original panel / BOA,1,all,-3.5987736440988174
+original panel / BOA,1,EUR,-3.5987736440988174
+original panel / BOA,24,all,-7.156433668002327
+original panel / BOA,24,EUR,-7.156433668002327
+original panel / BOA,168,all,-20.120227227533903
+original panel / BOA,168,EUR,-20.120227227533903
+original panel / BOA+residual,1,all,-1.8167337021209207
+original panel / BOA+residual,1,EUR,-1.8167337021209207
+original panel / BOA+residual,24,all,-6.55840041756991
+original panel / BOA+residual,24,EUR,-6.55840041756991
+original panel / BOA+residual,168,all,-19.543980690923476
+original panel / BOA+residual,168,EUR,-19.543980690923476
+original panel / BOA per hour,1,all,-4.553565337045796
+original panel / BOA per hour,1,EUR,-4.553565337045796
+original panel / BOA per hour,24,all,-10.099533817025442
+original panel / BOA per hour,24,EUR,-10.099533817025442
+original panel / BOA per hour,168,all,-19.06023603335879
+original panel / BOA per hour,168,EUR,-19.06023603335879
+original panel / Fixed-share,1,all,-3.820722194080962
+original panel / Fixed-share,1,EUR,-3.820722194080962
+original panel / Fixed-share,24,all,-8.698422543199513
+original panel / Fixed-share,24,EUR,-8.698422543199513
+original panel / Fixed-share,168,all,-16.260144491633287
+original panel / Fixed-share,168,EUR,-16.260144491633287
+original panel / Fixed-share+residual,1,all,-2.0848354293219074
+original panel / Fixed-share+residual,1,EUR,-2.0848354293219074
+original panel / Fixed-share+residual,24,all,-9.30320845360354
+original panel / Fixed-share+residual,24,EUR,-9.30320845360354
+original panel / Fixed-share+residual,168,all,-19.32396071419373
+original panel / Fixed-share+residual,168,EUR,-19.32396071419373
+original panel / Fixed-share per hour,1,all,-3.658234009639094
+original panel / Fixed-share per hour,1,EUR,-3.658234009639094
+original panel / Fixed-share per hour,24,all,-7.997515579716163
+original panel / Fixed-share per hour,24,EUR,-7.997515579716163
+original panel / Fixed-share per hour,168,all,-15.78522087835611
+original panel / Fixed-share per hour,168,EUR,-15.78522087835611
+original panel / DORM+,1,all,-4.340029884034202
+original panel / DORM+,1,EUR,-4.340029884034202
+original panel / DORM+,24,all,-11.216510651964363
+original panel / DORM+,24,EUR,-11.216510651964363
+original panel / DORM+,168,all,-14.944983817768499
+original panel / DORM+,168,EUR,-14.944983817768499
+original panel / DORM++residual,1,all,-2.4874584597763927
+original panel / DORM++residual,1,EUR,-2.4874584597763927
+original panel / DORM++residual,24,all,-11.900821263767302
+original panel / DORM++residual,24,EUR,-11.900821263767302
+original panel / DORM++residual,168,all,-17.694321083889786
+original panel / DORM++residual,168,EUR,-17.694321083889786
+original panel / DORM+ per hour,1,all,-8.342014735314752
+original panel / DORM+ per hour,1,EUR,-8.342014735314752
+original panel / DORM+ per hour,24,all,-9.985793736719927
+original panel / DORM+ per hour,24,EUR,-9.985793736719927
+original panel / DORM+ per hour,168,all,-14.093676938685999
+original panel / DORM+ per hour,168,EUR,-14.093676938685999

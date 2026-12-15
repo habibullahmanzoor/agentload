@@ -1,0 +1,40 @@
+{
+  "selection": {
+    "deterministic_synthetic_draw": true,
+    "exclusions_respected": true,
+    "unresolved_history_rejected": true,
+    "actual_cohort_drawn": false
+  },
+  "conversion": {
+    "roundtrip_passed": true,
+    "training_gap_filled_from_past": true,
+    "missing_target_rejected": true
+  },
+  "seed_order": {
+    "seed_seven_barrier_passed": true,
+    "cache_failure_prevents_later_seeds": true,
+    "failures_retained": true
+  },
+  "stage_resume": {
+    "completed_stage_reused": true,
+    "changed_artifact_rejected": true,
+    "failed_stage_uncommitted": true,
+    "attempt_logs_preserved": true
+  },
+  "existing_job": {
+    "matching_job_reused": true,
+    "changed_source_rejected": true,
+    "changed_horizon_rejected": true,
+    "incomplete_job_rejected": true
+  },
+  "grid": {
+    "expert_jobs": 180,
+    "unique_outputs": true,
+    "commands_match_predeclared_grid": true,
+    "jobs_launched": 0
+  },
+  "passed": true,
+  "final_outcomes_read": false,
+  "actual_cohort_drawn": false,
+  "final_models_launched": false
+}

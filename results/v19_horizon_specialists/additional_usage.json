@@ -1,0 +1,23 @@
+[
+  {
+    "file": "tmp\\pilot\\AUS_168_11\\run_summary.json",
+    "dataset": "real",
+    "data_path": "<project>\\data\\australian_electricity_demand_dataset.zip",
+    "n_series": 5,
+    "window_end": "2015-01-05 00:00:00"
+  },
+  {
+    "file": "tmp\\pilot\\AUS_168_7\\run_summary.json",
+    "dataset": "real",
+    "data_path": "<project>\\data\\australian_electricity_demand_dataset.zip",
+    "n_series": 5,
+    "window_end": "2015-01-05 00:00:00"
+  },
+  {
+    "file": "tmp\\repro\\GEF_024_7\\run_summary.json",
+    "dataset": "real",
+    "data_path": "data/gefcom2014_l1_train.csv",
+    "n_series": 1,
+    "window_end": "2009-12-30 00:00"
+  }
+]

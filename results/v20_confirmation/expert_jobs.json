@@ -1,0 +1,1085 @@
+{
+  "completed": [
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_001_7",
+      "status": "finished",
+      "seconds": 699.7,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_001_7\\console_attempt_1796110371296245100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_001_7",
+      "status": "finished",
+      "seconds": 724.1,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_001_7\\console_attempt_1796110371296245100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_024_7",
+      "status": "finished",
+      "seconds": 780.7,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_024_7\\console_attempt_1796111095378426100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_001_7",
+      "status": "finished",
+      "seconds": 1051.5,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_001_7\\console_attempt_1796111071018789800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_024_7",
+      "status": "finished",
+      "seconds": 1092.8,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_024_7\\console_attempt_1796111876112190200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_024_7",
+      "status": "finished",
+      "seconds": 1134.9,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_024_7\\console_attempt_1796112122536624900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_168_7",
+      "status": "finished",
+      "seconds": 994.3,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_168_7\\console_attempt_1796112968943337100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_168_7",
+      "status": "finished",
+      "seconds": 1000.5,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_168_7\\console_attempt_1796113257414276300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_168_7",
+      "status": "finished",
+      "seconds": 1030.8,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_168_7\\console_attempt_1796113963196364400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_001_7",
+      "status": "finished",
+      "seconds": 1023.8,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_001_7\\console_attempt_1796114257872060300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_001_7",
+      "status": "finished",
+      "seconds": 1755.3,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_001_7\\console_attempt_1796114994026481300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_001_7",
+      "status": "finished",
+      "seconds": 2113.2,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_001_7\\console_attempt_1796115281681001900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_024_7",
+      "status": "finished",
+      "seconds": 1673.3,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_024_7\\console_attempt_1796116749304141800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_024_7",
+      "status": "finished",
+      "seconds": 1748.3,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_024_7\\console_attempt_1796117394872760600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_024_7",
+      "status": "finished",
+      "seconds": 2203.5,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_024_7\\console_attempt_1796118422636960400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_168_7",
+      "status": "finished",
+      "seconds": 1737.3,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_168_7\\console_attempt_1796119143130701600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_168_7",
+      "status": "finished",
+      "seconds": 1648.7,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_168_7\\console_attempt_1796120626155999600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_168_7",
+      "status": "finished",
+      "seconds": 1786.9,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_168_7\\console_attempt_1796120880441828200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_001_7",
+      "status": "finished",
+      "seconds": 1830.6,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_001_7\\console_attempt_1796122274837793000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_001_7",
+      "status": "finished",
+      "seconds": 1942.3,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_001_7\\console_attempt_1796122667372091500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_001_7",
+      "status": "finished",
+      "seconds": 1906.9,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_001_7\\console_attempt_1796124105435752200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_024_7",
+      "status": "finished",
+      "seconds": 1586.7,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_024_7\\console_attempt_1796124609630835200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_024_7",
+      "status": "finished",
+      "seconds": 1681.9,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_024_7\\console_attempt_1796126012373281200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_024_7",
+      "status": "finished",
+      "seconds": 1813.3,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_024_7\\console_attempt_1796126196376535200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_168_7",
+      "status": "finished",
+      "seconds": 1499.7,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_168_7\\console_attempt_1796127694280953200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_168_7",
+      "status": "finished",
+      "seconds": 1568.3,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_168_7\\console_attempt_1796128009696338800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_168_7",
+      "status": "finished",
+      "seconds": 1665.3,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_168_7\\console_attempt_1796129193937979100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_001_7",
+      "status": "finished",
+      "seconds": 1774.9,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_001_7\\console_attempt_1796129578004830700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_001_7",
+      "status": "finished",
+      "seconds": 1766.2,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_001_7\\console_attempt_1796130859205061500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_001_7",
+      "status": "finished",
+      "seconds": 1978.2,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_001_7\\console_attempt_1796131352883882700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_024_7",
+      "status": "finished",
+      "seconds": 1556.9,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_024_7\\console_attempt_1796132625383521700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_024_7",
+      "status": "finished",
+      "seconds": 1739.8,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_024_7\\console_attempt_1796133331137360700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_024_7",
+      "status": "finished",
+      "seconds": 1816.2,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_024_7\\console_attempt_1796134182289231400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_168_7",
+      "status": "finished",
+      "seconds": 1438.2,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_168_7\\console_attempt_1796135070899303400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_168_7",
+      "status": "finished",
+      "seconds": 1702.0,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_168_7\\console_attempt_1796135998501098700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_168_7",
+      "status": "finished",
+      "seconds": 1695.4,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_168_7\\console_attempt_1796136509092520900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_001_11",
+      "status": "finished",
+      "seconds": 419.9,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_001_11\\console_attempt_1796138204513988700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_001_11",
+      "status": "finished",
+      "seconds": 630.0,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_001_11\\console_attempt_1796138204534393400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_001_11",
+      "status": "finished",
+      "seconds": 499.2,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_001_11\\console_attempt_1796138624392669500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_024_11",
+      "status": "finished",
+      "seconds": 438.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_024_11\\console_attempt_1796138834569979800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_024_11",
+      "status": "finished",
+      "seconds": 515.3,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_024_11\\console_attempt_1796139123558247700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_024_11",
+      "status": "finished",
+      "seconds": 423.7,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_024_11\\console_attempt_1796139272972444800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_168_11",
+      "status": "finished",
+      "seconds": 332.0,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_168_11\\console_attempt_1796139638844748800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_168_11",
+      "status": "finished",
+      "seconds": 332.7,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_168_11\\console_attempt_1796139696703041600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_168_11",
+      "status": "finished",
+      "seconds": 319.5,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_168_11\\console_attempt_1796139970828584100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_001_23",
+      "status": "finished",
+      "seconds": 522.6,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_001_23\\console_attempt_1796140029445094700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_001_23",
+      "status": "finished",
+      "seconds": 492.1,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_001_23\\console_attempt_1796140290302696000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_001_23",
+      "status": "finished",
+      "seconds": 546.2,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_001_23\\console_attempt_1796140552097202400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_024_23",
+      "status": "finished",
+      "seconds": 344.0,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_024_23\\console_attempt_1796140782434289800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_024_23",
+      "status": "finished",
+      "seconds": 418.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_024_23\\console_attempt_1796141098269299600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_024_23",
+      "status": "finished",
+      "seconds": 446.0,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_024_23\\console_attempt_1796141126418852600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_168_23",
+      "status": "finished",
+      "seconds": 340.5,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_168_23\\console_attempt_1796141516711912200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_168_23",
+      "status": "finished",
+      "seconds": 415.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_168_23\\console_attempt_1796141572434537800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_168_23",
+      "status": "finished",
+      "seconds": 287.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_168_23\\console_attempt_1796141857217664500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_001_42",
+      "status": "finished",
+      "seconds": 481.1,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_001_42\\console_attempt_1796141987866262400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_001_42",
+      "status": "finished",
+      "seconds": 446.8,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_001_42\\console_attempt_1796142144667064200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_024_42",
+      "status": "finished",
+      "seconds": 303.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_024_42\\console_attempt_1796142591446788000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_001_42",
+      "status": "finished",
+      "seconds": 596.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_001_42\\console_attempt_1796142468991639900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_024_42",
+      "status": "finished",
+      "seconds": 519.9,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_024_42\\console_attempt_1796142894817781100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_024_42",
+      "status": "finished",
+      "seconds": 424.5,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_024_42\\console_attempt_1796143065407769300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_168_42",
+      "status": "finished",
+      "seconds": 303.1,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_168_42\\console_attempt_1796143414729580200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_168_42",
+      "status": "finished",
+      "seconds": 391.1,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_168_42\\console_attempt_1796143489886727400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_168_42",
+      "status": "finished",
+      "seconds": 308.5,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_168_42\\console_attempt_1796143717825926200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_001_101",
+      "status": "finished",
+      "seconds": 470.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_001_101\\console_attempt_1796143881029492800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_001_101",
+      "status": "finished",
+      "seconds": 505.1,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_001_101\\console_attempt_1796144026345028400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_024_101",
+      "status": "finished",
+      "seconds": 388.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_024_101\\console_attempt_1796144531494103000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_001_101",
+      "status": "finished",
+      "seconds": 599.2,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_001_101\\console_attempt_1796144351415891400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_024_101",
+      "status": "finished",
+      "seconds": 369.4,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_024_101\\console_attempt_1796144919859415400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_024_101",
+      "status": "finished",
+      "seconds": 452.8,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_024_101\\console_attempt_1796144950582668100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\AUS_168_101",
+      "status": "finished",
+      "seconds": 367.1,
+      "log": "<project>\\results\\v20_confirmation\\p1\\AUS_168_101\\console_attempt_1796145289303855400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\UCI_168_101",
+      "status": "finished",
+      "seconds": 325.8,
+      "log": "<project>\\results\\v20_confirmation\\p1\\UCI_168_101\\console_attempt_1796145403368141500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p1\\EUR_168_101",
+      "status": "finished",
+      "seconds": 318.9,
+      "log": "<project>\\results\\v20_confirmation\\p1\\EUR_168_101\\console_attempt_1796145656416407100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_001_11",
+      "status": "finished",
+      "seconds": 406.3,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_001_11\\console_attempt_1796145729162824400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_001_11",
+      "status": "finished",
+      "seconds": 533.7,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_001_11\\console_attempt_1796145975353127600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_001_11",
+      "status": "finished",
+      "seconds": 554.5,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_001_11\\console_attempt_1796146135448818800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_024_11",
+      "status": "finished",
+      "seconds": 369.6,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_024_11\\console_attempt_1796146509094029300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_024_11",
+      "status": "finished",
+      "seconds": 437.4,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_024_11\\console_attempt_1796146689920539600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_024_11",
+      "status": "finished",
+      "seconds": 378.2,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_024_11\\console_attempt_1796146878691994100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_168_11",
+      "status": "finished",
+      "seconds": 391.8,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_168_11\\console_attempt_1796147127317801600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_168_11",
+      "status": "finished",
+      "seconds": 343.9,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_168_11\\console_attempt_1796147256921320200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_168_11",
+      "status": "finished",
+      "seconds": 304.9,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_168_11\\console_attempt_1796147519148104900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_001_23",
+      "status": "finished",
+      "seconds": 389.1,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_001_23\\console_attempt_1796147600859555200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_001_23",
+      "status": "finished",
+      "seconds": 513.2,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_001_23\\console_attempt_1796147824089963600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_001_23",
+      "status": "finished",
+      "seconds": 470.1,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_001_23\\console_attempt_1796147989965082200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_024_23",
+      "status": "finished",
+      "seconds": 327.2,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_024_23\\console_attempt_1796148337247271000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_024_23",
+      "status": "finished",
+      "seconds": 436.8,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_024_23\\console_attempt_1796148460035387700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_024_23",
+      "status": "finished",
+      "seconds": 465.3,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_024_23\\console_attempt_1796148664428941200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_168_23",
+      "status": "finished",
+      "seconds": 319.4,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_168_23\\console_attempt_1796148896885677300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_168_23",
+      "status": "finished",
+      "seconds": 391.9,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_168_23\\console_attempt_1796149129772646700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_168_23",
+      "status": "finished",
+      "seconds": 356.0,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_168_23\\console_attempt_1796149216328097100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_001_42",
+      "status": "finished",
+      "seconds": 469.6,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_001_42\\console_attempt_1796149521641380300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_001_42",
+      "status": "finished",
+      "seconds": 525.5,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_001_42\\console_attempt_1796149572295215800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_024_42",
+      "status": "finished",
+      "seconds": 351.4,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_024_42\\console_attempt_1796150097815020400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_001_42",
+      "status": "finished",
+      "seconds": 498.0,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_001_42\\console_attempt_1796149991206855500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_024_42",
+      "status": "finished",
+      "seconds": 344.2,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_024_42\\console_attempt_1796150489245021500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_024_42",
+      "status": "finished",
+      "seconds": 396.9,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_024_42\\console_attempt_1796150449248997300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_168_42",
+      "status": "finished",
+      "seconds": 303.7,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_168_42\\console_attempt_1796150833428637200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_168_42",
+      "status": "finished",
+      "seconds": 390.4,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_168_42\\console_attempt_1796150846173043400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_168_42",
+      "status": "finished",
+      "seconds": 287.5,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_168_42\\console_attempt_1796151137179195400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_001_101",
+      "status": "finished",
+      "seconds": 451.5,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_001_101\\console_attempt_1796151236612566800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_001_101",
+      "status": "finished",
+      "seconds": 480.5,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_001_101\\console_attempt_1796151424723666500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_001_101",
+      "status": "finished",
+      "seconds": 505.4,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_001_101\\console_attempt_1796151688090180800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_024_101",
+      "status": "finished",
+      "seconds": 313.1,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_024_101\\console_attempt_1796151905224067400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_024_101",
+      "status": "finished",
+      "seconds": 326.1,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_024_101\\console_attempt_1796152193526722300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_024_101",
+      "status": "finished",
+      "seconds": 445.6,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_024_101\\console_attempt_1796152218362099600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\AUS_168_101",
+      "status": "finished",
+      "seconds": 300.6,
+      "log": "<project>\\results\\v20_confirmation\\p2\\AUS_168_101\\console_attempt_1796152519663902900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\UCI_168_101",
+      "status": "finished",
+      "seconds": 276.8,
+      "log": "<project>\\results\\v20_confirmation\\p2\\UCI_168_101\\console_attempt_1796152663916988300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p2\\EUR_168_101",
+      "status": "finished",
+      "seconds": 335.3,
+      "log": "<project>\\results\\v20_confirmation\\p2\\EUR_168_101\\console_attempt_1796152820293829600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_001_11",
+      "status": "finished",
+      "seconds": 523.9,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_001_11\\console_attempt_1796152940770099500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_001_11",
+      "status": "finished",
+      "seconds": 448.4,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_001_11\\console_attempt_1796153155544971900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_024_11",
+      "status": "finished",
+      "seconds": 227.6,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_024_11\\console_attempt_1796153603897634500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_001_11",
+      "status": "finished",
+      "seconds": 399.5,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_001_11\\console_attempt_1796153464645642600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_024_11",
+      "status": "finished",
+      "seconds": 263.1,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_024_11\\console_attempt_1796153831514429200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_024_11",
+      "status": "finished",
+      "seconds": 273.0,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_024_11\\console_attempt_1796153864149705500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_168_11",
+      "status": "finished",
+      "seconds": 176.4,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_168_11\\console_attempt_1796154094666670000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_168_11",
+      "status": "finished",
+      "seconds": 267.6,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_168_11\\console_attempt_1796154137179108600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_168_11",
+      "status": "finished",
+      "seconds": 330.3,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_168_11\\console_attempt_1796154271115568100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_001_23",
+      "status": "finished",
+      "seconds": 446.7,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_001_23\\console_attempt_1796154404797448500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_001_23",
+      "status": "finished",
+      "seconds": 588.7,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_001_23\\console_attempt_1796154601466598300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_001_23",
+      "status": "finished",
+      "seconds": 483.4,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_001_23\\console_attempt_1796154851539132700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_024_23",
+      "status": "finished",
+      "seconds": 397.3,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_024_23\\console_attempt_1796155190117744500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_024_23",
+      "status": "finished",
+      "seconds": 462.0,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_024_23\\console_attempt_1796155334962600900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_024_23",
+      "status": "finished",
+      "seconds": 418.1,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_024_23\\console_attempt_1796155587446552500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_168_23",
+      "status": "finished",
+      "seconds": 372.3,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_168_23\\console_attempt_1796155796971575800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_168_23",
+      "status": "finished",
+      "seconds": 384.6,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_168_23\\console_attempt_1796156005591473700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_168_23",
+      "status": "finished",
+      "seconds": 346.4,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_168_23\\console_attempt_1796156169256349000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_001_42",
+      "status": "finished",
+      "seconds": 460.5,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_001_42\\console_attempt_1796156390200237700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_001_42",
+      "status": "finished",
+      "seconds": 501.8,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_001_42\\console_attempt_1796156515623070700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_024_42",
+      "status": "finished",
+      "seconds": 330.6,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_024_42\\console_attempt_1796157017440603900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_001_42",
+      "status": "finished",
+      "seconds": 544.9,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_001_42\\console_attempt_1796156850731466600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_024_42",
+      "status": "finished",
+      "seconds": 347.6,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_024_42\\console_attempt_1796157348020496800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_024_42",
+      "status": "finished",
+      "seconds": 519.2,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_024_42\\console_attempt_1796157395643596500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_168_42",
+      "status": "finished",
+      "seconds": 295.9,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_168_42\\console_attempt_1796157695579051300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_168_42",
+      "status": "finished",
+      "seconds": 369.8,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_168_42\\console_attempt_1796157914818348800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_168_42",
+      "status": "finished",
+      "seconds": 404.8,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_168_42\\console_attempt_1796157991519690400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_001_101",
+      "status": "finished",
+      "seconds": 467.4,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_001_101\\console_attempt_1796158284628177900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_001_101",
+      "status": "finished",
+      "seconds": 436.3,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_001_101\\console_attempt_1796158396334212400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_024_101",
+      "status": "finished",
+      "seconds": 325.2,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_024_101\\console_attempt_1796158832606116900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_001_101",
+      "status": "finished",
+      "seconds": 443.0,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_001_101\\console_attempt_1796158752067652400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_024_101",
+      "status": "finished",
+      "seconds": 375.2,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_024_101\\console_attempt_1796159195075456500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_024_101",
+      "status": "finished",
+      "seconds": 515.7,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_024_101\\console_attempt_1796159157805049400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\AUS_168_101",
+      "status": "finished",
+      "seconds": 294.9,
+      "log": "<project>\\results\\v20_confirmation\\p3\\AUS_168_101\\console_attempt_1796159570249235000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\UCI_168_101",
+      "status": "finished",
+      "seconds": 345.9,
+      "log": "<project>\\results\\v20_confirmation\\p3\\UCI_168_101\\console_attempt_1796159673472316600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p3\\EUR_168_101",
+      "status": "finished",
+      "seconds": 361.0,
+      "log": "<project>\\results\\v20_confirmation\\p3\\EUR_168_101\\console_attempt_1796159865169960500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_001_11",
+      "status": "finished",
+      "seconds": 346.7,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_001_11\\console_attempt_1796160019393913500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_001_11",
+      "status": "finished",
+      "seconds": 597.6,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_001_11\\console_attempt_1796160226164146400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_001_11",
+      "status": "finished",
+      "seconds": 539.3,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_001_11\\console_attempt_1796160366073964800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_024_11",
+      "status": "finished",
+      "seconds": 335.6,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_024_11\\console_attempt_1796160823798914400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_024_11",
+      "status": "finished",
+      "seconds": 468.4,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_024_11\\console_attempt_1796160905414541200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_024_11",
+      "status": "finished",
+      "seconds": 495.8,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_024_11\\console_attempt_1796161159411931800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_168_11",
+      "status": "finished",
+      "seconds": 311.5,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_168_11\\console_attempt_1796161373787271400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_168_11",
+      "status": "finished",
+      "seconds": 307.2,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_168_11\\console_attempt_1796161685288783900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_168_11",
+      "status": "finished",
+      "seconds": 452.8,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_168_11\\console_attempt_1796161655245157800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_001_23",
+      "status": "finished",
+      "seconds": 421.9,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_001_23\\console_attempt_1796162108002402600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_001_23",
+      "status": "finished",
+      "seconds": 588.5,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_001_23\\console_attempt_1796161992532270600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_024_23",
+      "status": "finished",
+      "seconds": 308.7,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_024_23\\console_attempt_1796162581080235600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_001_23",
+      "status": "finished",
+      "seconds": 488.5,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_001_23\\console_attempt_1796162529906583000.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_024_23",
+      "status": "finished",
+      "seconds": 354.9,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_024_23\\console_attempt_1796162889796406500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_024_23",
+      "status": "finished",
+      "seconds": 354.6,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_024_23\\console_attempt_1796163018439454500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_168_23",
+      "status": "finished",
+      "seconds": 306.6,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_168_23\\console_attempt_1796163244649235200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_168_23",
+      "status": "finished",
+      "seconds": 409.7,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_168_23\\console_attempt_1796163373083227800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_168_23",
+      "status": "finished",
+      "seconds": 304.5,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_168_23\\console_attempt_1796163551284873100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_001_42",
+      "status": "finished",
+      "seconds": 421.2,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_001_42\\console_attempt_1796163855824181300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_001_42",
+      "status": "finished",
+      "seconds": 509.9,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_001_42\\console_attempt_1796163782766066100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_024_42",
+      "status": "finished",
+      "seconds": 325.2,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_024_42\\console_attempt_1796164292680568600.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_001_42",
+      "status": "finished",
+      "seconds": 583.9,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_001_42\\console_attempt_1796164277008389300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_024_42",
+      "status": "finished",
+      "seconds": 382.4,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_024_42\\console_attempt_1796164617862337300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_024_42",
+      "status": "finished",
+      "seconds": 376.2,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_024_42\\console_attempt_1796164860949274500.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_168_42",
+      "status": "finished",
+      "seconds": 360.8,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_168_42\\console_attempt_1796165000307651200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_168_42",
+      "status": "finished",
+      "seconds": 317.7,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_168_42\\console_attempt_1796165361108060300.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_168_42",
+      "status": "finished",
+      "seconds": 478.0,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_168_42\\console_attempt_1796165237136402400.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_001_101",
+      "status": "finished",
+      "seconds": 427.6,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_001_101\\console_attempt_1796165678823421800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_001_101",
+      "status": "finished",
+      "seconds": 494.1,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_001_101\\console_attempt_1796165715137182700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_024_101",
+      "status": "finished",
+      "seconds": 383.7,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_024_101\\console_attempt_1796166209219400200.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_001_101",
+      "status": "finished",
+      "seconds": 489.9,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_001_101\\console_attempt_1796166106436461900.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_024_101",
+      "status": "finished",
+      "seconds": 381.9,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_024_101\\console_attempt_1796166592895534700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_024_101",
+      "status": "finished",
+      "seconds": 392.1,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_024_101\\console_attempt_1796166596325729700.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\AUS_168_101",
+      "status": "finished",
+      "seconds": 379.3,
+      "log": "<project>\\results\\v20_confirmation\\p4\\AUS_168_101\\console_attempt_1796166974832948800.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\UCI_168_101",
+      "status": "finished",
+      "seconds": 391.3,
+      "log": "<project>\\results\\v20_confirmation\\p4\\UCI_168_101\\console_attempt_1796166988471147100.log"
+    },
+    {
+      "output": "<project>\\results\\v20_confirmation\\p4\\EUR_168_101",
+      "status": "finished",
+      "seconds": 305.7,
+      "log": "<project>\\results\\v20_confirmation\\p4\\EUR_168_101\\console_attempt_1796167354162843400.log"
+    }
+  ],
+  "failures": []
+}

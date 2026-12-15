@@ -1,0 +1,173 @@
+{
+  "P1": {
+    "ML-Poly": true,
+    "ML-Poly+residual": true,
+    "ML-Poly per hour": true,
+    "Static ensemble": true,
+    "LightGBM": false
+  },
+  "P1_targets": 14,
+  "P2": {
+    "BOA": false,
+    "BOA+residual": true,
+    "BOA per hour": true,
+    "Fixed-share": true,
+    "Fixed-share+residual": true,
+    "Fixed-share per hour": true,
+    "DORM+": true,
+    "DORM++residual": true,
+    "DORM+ per hour": true
+  },
+  "P2_targets": 26,
+  "P3": {
+    "ML-Poly": true,
+    "ML-Poly+residual": true,
+    "Static ensemble": true
+  },
+  "P4": {
+    "ML-Poly": true,
+    "ML-Poly+residual": true,
+    "ML-Poly per hour": true,
+    "Static ensemble": true,
+    "LightGBM": true,
+    "BOA": true,
+    "BOA+residual": true,
+    "BOA per hour": true,
+    "Fixed-share": true,
+    "Fixed-share+residual": true,
+    "Fixed-share per hour": true,
+    "DORM+": true,
+    "DORM++residual": true,
+    "DORM+ per hour": true
+  },
+  "points": {
+    "ML-Poly": {
+      "overall": -1.9345834877200763,
+      "h1": -4.212353748575792,
+      "h24": -0.9861461023939033,
+      "h168": -0.5643389494132012,
+      "wins": 27,
+      "losses": 9
+    },
+    "ML-Poly+residual": {
+      "overall": -1.357057802525441,
+      "h1": -1.3875227490819486,
+      "h24": -0.876975003887992,
+      "h168": -1.804488653186176,
+      "wins": 32,
+      "losses": 4
+    },
+    "ML-Poly per hour": {
+      "overall": -2.3231671101402784,
+      "h1": -5.116708696237349,
+      "h24": -1.234163296553048,
+      "h168": -0.5560835492197547,
+      "wins": 28,
+      "losses": 8
+    },
+    "Static ensemble": {
+      "overall": -12.101273000511558,
+      "h1": -14.82174943423753,
+      "h24": -11.045726373670616,
+      "h168": -10.370242282740726,
+      "wins": 35,
+      "losses": 1
+    },
+    "LightGBM": {
+      "overall": -2.9323069160379522,
+      "h1": -10.48528228565928,
+      "h24": -0.57475288876363,
+      "h168": 2.7621067685501988,
+      "wins": 26,
+      "losses": 10
+    },
+    "BOA": {
+      "overall": -1.993847894226064,
+      "h1": -4.54127471091793,
+      "h24": -1.6108418000012725,
+      "h168": 0.22986364736499176,
+      "wins": 26,
+      "losses": 10
+    },
+    "BOA+residual": {
+      "overall": -1.3506619339695436,
+      "h1": -1.4460585744544674,
+      "h24": -1.4440936387553727,
+      "h168": -1.1615621500485118,
+      "wins": 29,
+      "losses": 7
+    },
+    "BOA per hour": {
+      "overall": -4.784596512899109,
+      "h1": -8.33665900020204,
+      "h24": -3.5755751979173134,
+      "h168": -2.3350129311593304,
+      "wins": 28,
+      "losses": 8
+    },
+    "Fixed-share": {
+      "overall": -3.7769861323244447,
+      "h1": -6.066339769636187,
+      "h24": -1.4656362906162124,
+      "h168": -3.743979005903453,
+      "wins": 33,
+      "losses": 3
+    },
+    "Fixed-share+residual": {
+      "overall": -3.301646578139106,
+      "h1": -3.4658920939623528,
+      "h24": -1.516556716818107,
+      "h168": -4.892837459067856,
+      "wins": 34,
+      "losses": 2
+    },
+    "Fixed-share per hour": {
+      "overall": -3.068042724323816,
+      "h1": -5.124436527067278,
+      "h24": -1.404255387332165,
+      "h168": -2.638241970136257,
+      "wins": 33,
+      "losses": 3
+    },
+    "DORM+": {
+      "overall": -5.964054583673817,
+      "h1": -7.697444423595245,
+      "h24": -3.4901668523386165,
+      "h168": -6.653853242957308,
+      "wins": 33,
+      "losses": 3
+    },
+    "DORM++residual": {
+      "overall": -5.291923899569206,
+      "h1": -4.734703460510003,
+      "h24": -3.4976297634517928,
+      "h168": -7.596517479001297,
+      "wins": 33,
+      "losses": 3
+    },
+    "DORM+ per hour": {
+      "overall": -6.966602287621537,
+      "h1": -12.205643778394471,
+      "h24": -3.153598968902016,
+      "h168": -5.296383919031644,
+      "wins": 32,
+      "losses": 4
+    },
+    "Chronos-Bolt alone": {
+      "overall": -14.37638565758881,
+      "h1": -23.88132548823667,
+      "h24": -6.735255495707538,
+      "h168": -11.57563555182225,
+      "wins": 32,
+      "losses": 4
+    },
+    "Weekly naive": {
+      "overall": -54.62528538400149,
+      "h1": -79.06990400156236,
+      "h24": -44.1125377908578,
+      "h168": -20.13507094924044,
+      "wins": 36,
+      "losses": 0
+    }
+  }
+}

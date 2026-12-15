@@ -1,0 +1,26 @@
+{
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "forecasts": 1710540,
+  "repeats": 5,
+  "note": "median of repeats; batch replay of stored forecasts; one process; includes scoring",
+  "microseconds_per_forecast": {
+    "AgentLoad point forecast (all modules)": 3.873923088616187,
+    "AgentLoad ranges": 0.739010663306474,
+    "ML-Poly point forecast": 0.19401323558866204
+  },
+  "total_seconds": {
+    "AgentLoad point forecast (all modules)": 6.626500400001532,
+    "AgentLoad ranges": 1.264107300012256,
+    "ML-Poly point forecast": 0.33186740000382997
+  },
+  "neural_fit_seconds_median": {
+    "ann": 28.9,
+    "cnn": 50.85,
+    "rnn": 34.599999999999994,
+    "lstm": 30.3,
+    "dlinear": 22.15,
+    "nbeats": 41.15,
+    "patchtst": 53.35
+  },
+  "neural_fit_note": "from the final-test run: laptop GPU, 4 jobs in parallel, CPU turbo off"
+}
