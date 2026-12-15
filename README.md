@@ -34,9 +34,13 @@ They are written to `outputs/figures/`. The two diagrams drawn in TikZ (framewor
 |---|---|---|---|
 | 1 | Rebuild every table, number and figure from the stored summary results | this repository, CPU | tested; `scripts/verify_reproduction.py` |
 | 2 | Re-score from the per-run forecast records | the large records deposit (about 12 GB, see below) | scripts included; not in this repository because of size |
-| 3 | Retrain everything and re-run the confirmation | GPU, about 18 hours on a laptop, source data | **not supported in this package yet**: files required by the integrity check are missing (see `docs/FULL_RERUN.md`) |
+| 3 | Retrain everything and re-run the confirmation | GPU, about 18 hours on a laptop, source data, `holidays==0.107` and the other pinned packages | the integrity check (48 of 48 frozen files) and the job plan (180 jobs) work from a clean copy; the training itself has **not** been re-run from this package (`docs/FULL_RERUN.md`) |
 
-Level 3 will not reproduce the stored numbers bit for bit on other hardware: GPU kernels and thread scheduling are nondeterministic, and the supervisor's decisions can change on tiny rounding differences. Expect values close to, but not identical to, the stored ones. The stored results are the reference.
+## Will others get the same results?
+
+- **Level 1 (stored results): yes, exactly.** `scripts/verify_reproduction.py` recomputes the reported numbers and tables from the stored forecasts and checks them byte for byte. It was tested from a fresh clone of this repository. It shows that the reported numbers follow from the stored forecasts; it does not retrain any model.
+- **Level 3 (retraining): close, not identical.** Training used GPU kernels and multi-threaded code that are not exactly repeatable, and the supervisor module can change a decision on a tiny rounding difference. Hardware, drivers, library versions and worker counts can also change results. We have not retrained on a second machine, so we cannot say how large the differences are; we expect small changes in the third decimal of nMAE, but that is an expectation, not a tested result. The stored results are the reference.
+- **Same machine, same code:** the causality audit replayed the pipeline and reproduced the forecasts within 2.4e-11 on the machine that produced them, so the replay is deterministic there.
 
 ## Layout
 

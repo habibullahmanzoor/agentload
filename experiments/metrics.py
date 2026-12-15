@@ -2,7 +2,7 @@
 
 Per case: each metric is computed per series in that series' own units, then averaged over series.
   nMAE, nRMSE  error / series training median, %
-  MAPE         mean |e| / |actual|, %   (observations with |actual| <= 1e-9 are excluded and counted; negative loads are kept)
+  MAPE         mean |e| / |actual|, %   (hours with actual <= 1e-9 are excluded and counted)
   sMAPE        mean 2|e| / (|actual| + |forecast|), %
   WAPE         sum |e| / sum |actual|, %
   MASE         MAE / in-sample weekly-naive MAE over the 2 years before the first forecast issue

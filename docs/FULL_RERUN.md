@@ -1,6 +1,8 @@
 # Full re-run (level 3)
 
-**Status: not supported by this package yet.** A clean checkout fails before training, in `experiments/confirmation_replay.py` (`verify_frozen_sources`). That check needs `results/v9_confirm/FREEZE_SHA256.txt`, `results/v19_horizon_specialists/point_source_hashes.json` and the files they list, and 13 of those files are absent from the package (among them rule documents and `experiments/screen_v5_round4.py`). The commands below are the intended order, not a tested procedure. Levels 1 and 2 are unaffected.
+**Status: partly tested.** In a clean copy of this package, `verify_frozen_sources` (`experiments/confirmation_replay.py`) verifies all 48 frozen files, and `confirmation_run.py --plan` writes the plan of 180 jobs. The training stages themselves (about 18 hours) have not been re-run from this package, so the rest of the procedure below is the intended order, not a tested one. Levels 1 and 2 are unaffected.
+
+Notes on the frozen files: `experiments/metrics.py` is the version whose checksum was recorded before the confirmation. Its docstring says MAPE excludes "hours with actual <= 1e-9"; the code excludes observations whose absolute load is at most 1e-9 and keeps negative loads. The frozen rule and source files in `results/` and `data/` are present so that their recorded checksums can be checked, and some of them use the wording of the time. Install `holidays==0.107` (it is in `requirements.txt`).
 
 This reruns the confirmation from the source data. It is documented from the project's own pipeline; an outside machine has not yet repeated it end to end. Expect about 18 hours on a laptop with a GPU and a large amount of disk space (the per-run records are about 12 GB).
 
